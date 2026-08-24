@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref } from 'vue';
 import {
+  controlDisplayLayouts,
   formatGamepadButton,
   formatKeyboardCode,
   inputCommands,
@@ -99,6 +100,14 @@ function setPlayerSide(side: PlayerSide) {
   inputSettings.setPlayerSide(side);
 }
 
+function layoutLabel(layout: string) {
+  if (layout === 'tekken') return 'Tekken';
+  if (layout === 'xbox') return 'Xbox';
+  if (layout === 'playstation') return 'PlayStation';
+  if (layout === 'arcade') return 'Arcade';
+  return 'Keyboard';
+}
+
 onBeforeUnmount(stopCapture);
 </script>
 
@@ -123,6 +132,18 @@ onBeforeUnmount(stopCapture);
         @click="setPlayerSide('P2')"
       >
         P2
+      </button>
+    </div>
+
+    <div class="layout-toggle" aria-label="Control display layout">
+      <button
+        v-for="layout in controlDisplayLayouts"
+        :key="layout"
+        type="button"
+        :class="{ active: inputSettings.controlDisplayLayout === layout }"
+        @click="inputSettings.setControlDisplayLayout(layout)"
+      >
+        {{ layoutLabel(layout) }}
       </button>
     </div>
 

@@ -2,12 +2,14 @@
 import { computed } from 'vue';
 import { useRouter } from 'vue-router';
 import { getCombosByCharacter } from '@/data/combos';
+import { getTrainingExercisesByCharacter } from '@/data/training-exercises';
 import { useTrainingStore } from '@/stores/trainingStore';
 
 const props = defineProps<{ character: string }>();
 const router = useRouter();
 const training = useTrainingStore();
 const characterCombos = computed(() => getCombosByCharacter(props.character));
+const interactiveExercises = computed(() => getTrainingExercisesByCharacter(props.character.toLowerCase()));
 
 function startCombo(comboId: string) {
   const combo = characterCombos.value.find((item) => item.id === comboId);
@@ -32,6 +34,19 @@ function startCombo(comboId: string) {
     </section>
 
     <section class="combo-list" aria-label="Combo selection">
+      <RouterLink
+        v-for="exercise in interactiveExercises"
+        :key="exercise.id"
+        class="combo-row interactive-row"
+        :to="{ name: 'interactive-training', params: { exerciseId: exercise.id } }"
+      >
+        <span>
+          <strong>{{ exercise.title }}</strong>
+          <small>{{ exercise.kind }} - {{ exercise.steps.length }} steps - {{ exercise.difficulty }}</small>
+        </span>
+        <span class="combo-preview">{{ exercise.steps.map((step) => step.command).join('  ->  ') }}</span>
+      </RouterLink>
+
       <button
         v-for="combo in characterCombos"
         :key="combo.id"

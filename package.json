@@ -6,7 +6,9 @@
   "packageManager": "pnpm@9.15.9",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
+    "test": "node --import tsx --test \"src/**/*.test.ts\"",
     "build": "vue-tsc -b && vite build",
+    "frame-data:sync": "tsx scripts/sync-frame-data.ts",
     "combos:enrich-frame-data": "tsx scripts/enrich-combos-with-frame-data.ts",
     "preview": "vite preview --host 0.0.0.0"
   },

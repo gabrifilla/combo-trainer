@@ -1,9 +1,12 @@
 import { defineStore } from 'pinia';
+import type { ControlDisplayLayout } from '@/domain/training/types';
 import type { InputBindings, LogicalInput, PlayerSide } from '@/types/combo';
 
 const storageKey = 'combo-trainer-input-bindings';
 const sideStorageKey = 'combo-trainer-player-side';
+const layoutStorageKey = 'combo-trainer-control-display-layout';
 export const inputCommands: LogicalInput[] = ['up', 'down', 'back', 'forward', '1', '2', '3', '4'];
+export const controlDisplayLayouts: ControlDisplayLayout[] = ['tekken', 'xbox', 'playstation', 'arcade', 'keyboard'];
 
 export function defaultInputBindings(): InputBindings {
   return {
@@ -74,6 +77,15 @@ function savePlayerSide(side: PlayerSide) {
   localStorage.setItem(sideStorageKey, side);
 }
 
+function loadControlDisplayLayout(): ControlDisplayLayout {
+  const savedLayout = localStorage.getItem(layoutStorageKey);
+  return controlDisplayLayouts.includes(savedLayout as ControlDisplayLayout) ? (savedLayout as ControlDisplayLayout) : 'tekken';
+}
+
+function saveControlDisplayLayout(layout: ControlDisplayLayout) {
+  localStorage.setItem(layoutStorageKey, layout);
+}
+
 export function formatKeyboardCode(code: string) {
   if (code.startsWith('Key')) return code.slice(3);
   if (code.startsWith('Digit')) return code.slice(5);
@@ -90,11 +102,16 @@ export const useInputSettingsStore = defineStore('inputSettings', {
   state: () => ({
     bindings: loadBindings(),
     playerSide: loadPlayerSide(),
+    controlDisplayLayout: loadControlDisplayLayout(),
   }),
   actions: {
     setPlayerSide(side: PlayerSide) {
       this.playerSide = side;
       savePlayerSide(side);
+    },
+    setControlDisplayLayout(layout: ControlDisplayLayout) {
+      this.controlDisplayLayout = layout;
+      saveControlDisplayLayout(layout);
     },
     setKeyboardBinding(input: LogicalInput, code: string) {
       for (const command of inputCommands) {

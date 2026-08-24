@@ -1,0 +1,30 @@
+{
+  "game": "t8",
+  "syncedAt": "2026-08-24T20:00:03.271Z",
+  "credits": [
+    {
+      "name": "TekkenDocs",
+      "url": "https://tekkendocs.com/"
+    },
+    {
+      "name": "RBNorway",
+      "url": "https://rbnorway.org/"
+    }
+  ],
+  "characters": [
+    {
+      "characterId": "steve",
+      "path": "src/data/frame-data/t8/steve.json",
+      "moveCount": 171,
+      "source": "https://tekkendocs.com/t8/steve",
+      "syncedAt": "2026-08-24T20:00:03.271Z"
+    },
+    {
+      "characterId": "kazuya",
+      "path": "src/data/frame-data/t8/kazuya.json",
+      "moveCount": 136,
+      "source": "https://tekkendocs.com/t8/kazuya",
+      "syncedAt": "2026-08-24T20:00:03.271Z"
+    }
+  ]
+}

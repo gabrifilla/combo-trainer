@@ -1,0 +1,7568 @@
+{
+  "game": "t8",
+  "characterId": "steve",
+  "source": "https://tekkendocs.com/t8/steve",
+  "syncedAt": "2026-08-24T20:00:03.271Z",
+  "credits": [
+    {
+      "name": "TekkenDocs",
+      "url": "https://tekkendocs.com/"
+    },
+    {
+      "name": "RBNorway",
+      "url": "https://rbnorway.org/"
+    }
+  ],
+  "moves": [
+    {
+      "id": "steve-2-3",
+      "moveNumber": 1,
+      "command": "2+3",
+      "name": "Heat Burst",
+      "input": {
+        "notation": "2+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2+3",
+            "buttons": [
+              "2",
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "[12;12]",
+      "startup": "i16",
+      "block": "+1",
+      "hit": "+2c",
+      "counterHit": "",
+      "notes": "* Heat Burst\n* Cancel to r45 with b,b on frame 42\n* 2 chip damage on block\n* 12 chip damage on hit\n* Only deals recoverable damage\n* Cannot cause a K.O.\n* Power crush 7~16",
+      "tags": {
+        "hb": "",
+        "chp": "2",
+        "pc": "7~16"
+      },
+      "recovery": "30",
+      "wavuId": "Steve-2+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/2%2B3"
+    },
+    {
+      "id": "steve-h-exd-1-3",
+      "moveNumber": 2,
+      "command": "H.EXD.1+3",
+      "name": "Two-Faced (TFA)",
+      "input": {
+        "notation": "H.EXD.1+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "H.EXD.1+3",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "stance": "H"
+          }
+        ]
+      },
+      "hitLevel": "h (th)",
+      "damage": "",
+      "startup": "i18~19",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Homing\n* Unbreakable\n* Transition to TFA\n* Can buffer TFA.1 or TFA.2 throw breaks from frames 20-35 of TFA recovery",
+      "tags": {
+        "hom": ""
+      },
+      "transitions": [
+        "TFA"
+      ],
+      "recovery": "26",
+      "wavuId": "Steve-H.EXD.1+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/H.EXD.1%2B3"
+    },
+    {
+      "id": "steve-h-lnh-p",
+      "moveNumber": 3,
+      "command": "H.LNH.P",
+      "name": "Two-Faced",
+      "input": {
+        "notation": "H.LNH.P",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "H.LNH.P",
+            "buttons": [],
+            "holds": [],
+            "stance": "H"
+          }
+        ]
+      },
+      "hitLevel": "m,t",
+      "damage": "15",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Parries high and mid punches and kicks?\n* Active after LNH is actionable \n* Transition to TFA after successful parry\n* Throws received are unbreakable\n* Parry state 25~95?",
+      "tags": {
+        "ps": "25~95?"
+      },
+      "transitions": [
+        "TFA"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-H.LNH.P",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/H.LNH.P"
+    },
+    {
+      "id": "steve-h-df-3-4",
+      "moveNumber": 4,
+      "command": "H.df+3+4",
+      "name": "",
+      "input": {
+        "notation": "H.df+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "H.df+3+4",
+            "direction": "df",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "stance": "H",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to r13 EXD\n* Transition to r25 FC with db\n* Consumes 150F of remaining heat time\n* Auto low parry effect\n* High crush 1~19\n* Parry state 1~14",
+      "tags": {
+        "cs": "1~19",
+        "ps": "1~14"
+      },
+      "transitions": [
+        "EXD",
+        "FC",
+        "EXD"
+      ],
+      "recovery": "13",
+      "wavuId": "Steve-H.df+3+4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/H.df%2B3%2B4"
+    },
+    {
+      "id": "steve-h-2-3",
+      "moveNumber": 5,
+      "command": "H.2+3",
+      "name": "Bretwalda",
+      "input": {
+        "notation": "H.2+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "H.2+3",
+            "buttons": [
+              "2",
+              "3"
+            ],
+            "holds": [],
+            "stance": "H",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,th",
+      "damage": "10,4,2,3,3,3,25",
+      "startup": "i16",
+      "block": "+8 LNH",
+      "hit": "+0",
+      "counterHit": "",
+      "notes": "* Heat Smash\n* Floor Break\n* Spike\n* Can cancel transition to LNH on block with B at -9\n* 7 chip damage on block\n* Alternate input: H.FLK.2+3 or H.PAB.2+3",
+      "tags": {
+        "hs": "",
+        "fbr": "",
+        "spk": "",
+        "chp": "7"
+      },
+      "transitions": [
+        "LNH"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-H.2+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/H.2%2B3"
+    },
+    {
+      "id": "steve-r-df-1-2",
+      "moveNumber": 6,
+      "command": "R.df+1+2",
+      "name": "Dear Land of Hope",
+      "input": {
+        "notation": "R.df+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "R.df+1+2",
+            "direction": "df",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "R",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,t",
+      "damage": "55+",
+      "startup": "i20",
+      "block": "-18",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Rage Art\n* Removes Recoverable Health\n* Reversal Break\n* Damage increases with lower health, maximum 82\n* Freezes match timer on activation and on hit\n* Restores recoverable health on hit\n* Transition to attack throw on hit\n* Consumes Rage\n* Power crush 8~",
+      "tags": {
+        "ra": "",
+        "rbr": "",
+        "pc": "8~"
+      },
+      "recovery": "39",
+      "wavuId": "Steve-R.df+1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/R.df%2B1%2B2"
+    },
+    {
+      "id": "steve-1",
+      "moveNumber": 7,
+      "command": "1",
+      "name": "Jab",
+      "input": {
+        "notation": "1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "5",
+      "startup": "i10",
+      "block": "+1",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "Recovers 2f faster on hit or block (t27 r17)",
+      "recovery": "19",
+      "wavuId": "Steve-1",
+      "video": "File:t8-p2-steve-1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1"
+    },
+    {
+      "id": "steve-1-1",
+      "moveNumber": 8,
+      "command": "1,1",
+      "name": "Double Jab",
+      "input": {
+        "notation": "1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "5, 7",
+      "startup": "i10, i15",
+      "block": "-3",
+      "hit": "+3",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 4F delay\n* Jails from 1st block with 2F delay\n* Move can be delayed by 4F\n* Transition to LWV with 3 (-6/+0)\n* Transition to RWV with 4 (-6/+0)\n* Transition to SWY with b+3_4 (-6/+0)\n* Transition to r20? DCK with f+3_4 (-2/+4)\n** r22? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "22",
+      "wavuId": "Steve-1,1",
+      "video": "File:t8-p2-steve-1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2C1"
+    },
+    {
+      "id": "steve-1-1-2",
+      "moveNumber": 9,
+      "command": "1,1,2",
+      "name": "Lightning Combo",
+      "input": {
+        "notation": "1,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, h",
+      "damage": "5, 7, 13",
+      "startup": "i10, ,i13-14",
+      "block": "-7",
+      "hit": "+4",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 3F delay\n* Jail from 1st block with 3F delay\n* Move can be delayed by 3F\n* Transition to LWV with 3 (-5/+6)\n* Transition to RWV with 4 (-5/+6)\n* Transition to SWY with b+3_4 (-5/+6)\n* Transition to r20? DCK with f+3_4 (-3/+8)\n** r22? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "25",
+      "wavuId": "Steve-1,1,2",
+      "video": "File:t8-p2-steve-1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2C1%2C2"
+    },
+    {
+      "id": "steve-1-1-d-1",
+      "moveNumber": 10,
+      "command": "1,1,d+1",
+      "name": "Double Jab > Body Blow",
+      "input": {
+        "notation": "1,1,d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "5, 7, 15",
+      "startup": "i10, ,i25",
+      "block": "-6",
+      "hit": "+0",
+      "counterHit": "+5",
+      "notes": "* Transition to r18? FLK with b (+0/+6/+11)\n** r18? FLK FC cancel?\n* Interrupt with i6 from 1st block\n* Move can be delayed by 3F",
+      "tags": {
+        "intr": "6"
+      },
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-1,1,d+1",
+      "video": "File:t8-p2-steve-1,1,d+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2C1%2Cd%2B1"
+    },
+    {
+      "id": "steve-1-2",
+      "moveNumber": 11,
+      "command": "1,2",
+      "name": "Left Right",
+      "input": {
+        "notation": "1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "5, 10",
+      "startup": "i10, i10",
+      "block": "-3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Jail from 1st block\n* Transition to LWV with 3 (-4/+7)\n* Transition to RWV with 4 (-4/+7)\n* Transition to SWY with b+3_4 (-4/+7)\n* Transition to r20? DCK with f+3_4 (-2/+9)\n** r22? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-1,2",
+      "video": "File:t8-p2-steve-1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2C2"
+    },
+    {
+      "id": "steve-1-2-1",
+      "moveNumber": 12,
+      "command": "1,2,1",
+      "name": "",
+      "input": {
+        "notation": "1,2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, h",
+      "damage": "5, 10, 15",
+      "startup": "i10, ,i14",
+      "block": "-3",
+      "hit": "+3",
+      "counterHit": "",
+      "notes": "* Combo from 1st CH or 2nd CH\n* Jail from 1st block\n* Transition to r19? PAB with f (-2/+4)\n* Transition to r18? FLK with b (-1/+5)\n** r18? PAB/FLK FC cancel?",
+      "transitions": [
+        "PAB",
+        "FLK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-1,2,1",
+      "video": "File:t8-p2-steve-1,2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2C2%2C1"
+    },
+    {
+      "id": "steve-1-2-1-2",
+      "moveNumber": 13,
+      "command": "1,2,1,2",
+      "name": "British Edge Combo",
+      "input": {
+        "notation": "1,2,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, h, m",
+      "damage": "5, 10, 15, 15",
+      "startup": "i10, ,i18-19",
+      "block": "-10",
+      "hit": "+16a (+7)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Combo from 3rd CH\n* Move cannot be interrupted\n* Transition to LWV with 3 (-6/+20a (+11))\n* Transition to RWV with 4 (-6/+20a (+11))\n* Transition to SWY with b+3_4 (-6/+20a (+11))\n* Transition to r20? DCK with f+3_4 (-4/+22a (+13))\n** r22? DCK FC cancel?",
+      "tags": {
+        "bbr": ""
+      },
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-1,2,1,2",
+      "video": "File:t8-p2-steve-1,2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2C2%2C1%2C2"
+    },
+    {
+      "id": "steve-1-2-1-d-2",
+      "moveNumber": 14,
+      "command": "1,2,1,d+2",
+      "name": "British Edge Combo 2",
+      "input": {
+        "notation": "1,2,1,d+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, h, h, l",
+      "damage": "5, 10, 15, 19",
+      "startup": "i10, ,i26-27",
+      "block": "-12",
+      "hit": "+1c",
+      "counterHit": "+14d",
+      "notes": "* Transition to r30 FC with d_db\n* Interrupt with i9 from 1st block\n* High crush 10~",
+      "tags": {
+        "intr": "9",
+        "cs": "10~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "30",
+      "wavuId": "Steve-1,2,1,d+2",
+      "video": "File:t8-p2-steve-1,2,1,d+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2C2%2C1%2Cd%2B2"
+    },
+    {
+      "id": "steve-1-d-1",
+      "moveNumber": 15,
+      "command": "1,d+1",
+      "name": "Jab > Body Blow",
+      "input": {
+        "notation": "1,d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, m",
+      "damage": "5, 15",
+      "startup": "i10, i25",
+      "block": "-6",
+      "hit": "+0",
+      "counterHit": "+5",
+      "notes": "* Transition to r18? FLK with b (+0/+6/+11)\n** r18? FLK FC cancel?\n* Interrupt with i7 from 1st block\n* Move can be delayed by 3F",
+      "tags": {
+        "intr": "7"
+      },
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-1,d+1",
+      "video": "File:t8-p2-steve-1,d+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2Cd%2B1"
+    },
+    {
+      "id": "steve-2",
+      "moveNumber": 16,
+      "command": "2",
+      "name": "",
+      "input": {
+        "notation": "2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "12",
+      "startup": "i12",
+      "block": "-1",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-2",
+      "video": "File:t8-p2-steve-2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/2"
+    },
+    {
+      "id": "steve-2-1",
+      "moveNumber": 17,
+      "command": "2,1",
+      "name": "",
+      "input": {
+        "notation": "2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "12, 14",
+      "startup": "i12, i19",
+      "block": "-5",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Jail from 1st block\n* Transition to r15? PAB with f (+2/+13g/+13)\n* Transition to r14? FLK with b (+3/+14g/+14)\n** r14? PAB/FLK FC cancel?",
+      "transitions": [
+        "PAB",
+        "FLK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-2,1",
+      "video": "File:t8-p2-steve-2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/2%2C1"
+    },
+    {
+      "id": "steve-2-1-2",
+      "moveNumber": 18,
+      "command": "2,1,2",
+      "name": "Vanguard Rush",
+      "input": {
+        "notation": "2,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "12, 14, 22",
+      "startup": "i12, ,i25",
+      "block": "-11",
+      "hit": "+13a (+4)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Combo from 2nd CH with 3?F delay\n* Interrupt with i6 from 1st block\n* Move can be delayed by 10?F",
+      "tags": {
+        "bbr": "",
+        "intr": "6"
+      },
+      "recovery": "",
+      "wavuId": "Steve-2,1,2",
+      "video": "File:t8-p2-steve-2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/2%2C1%2C2"
+    },
+    {
+      "id": "steve-2-2",
+      "moveNumber": 19,
+      "command": "2,2",
+      "name": "Cromwell Combination",
+      "input": {
+        "notation": "2,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, m",
+      "damage": "12, 17",
+      "startup": "i12, i22-24",
+      "block": "-14",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Tornado\n* Combo from 1st hit\n* Interrupt with i2 from 1st block",
+      "tags": {
+        "trn": "",
+        "intr": "2"
+      },
+      "recovery": "",
+      "wavuId": "Steve-2,2",
+      "video": "File:t8-p2-steve-2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/2%2C2"
+    },
+    {
+      "id": "steve-3",
+      "moveNumber": 20,
+      "command": "3",
+      "name": "Ducking Left",
+      "input": {
+        "notation": "3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "3",
+            "buttons": [
+              "3"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Actionable for 21F\n* Transition to r15 SWY with b+3_4 after 7F with 14F delay\n* Transition to r1 DCK with f+3_4 after 7F with 14F delay\n* Transition to r8 RWV with d+3_4 (steps right) after 20F\n* Can cancel into r1 block when transitioning from attacks that transition to LWV\n* SWY transition notes:\n* Transition is t45? r15 cs1~36? and actionable for 21F. \n* Can transition from SWY into LWV/RWV after 10F with 10F delay?\n* Can transition from SWY into DCK after 25F\n* DCK transition notes:\n* Transition is t60? r15 cs1~35? and actionable for 35F. \n* Can transition from DCK into LWV/RWV after 25?F\n* Can transition from DCK into SWY after 35?F",
+      "transitions": [
+        "SWY",
+        "DCK",
+        "RWV",
+        "LWV",
+        "LWV"
+      ],
+      "recovery": "8",
+      "wavuId": "Steve-3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/3"
+    },
+    {
+      "id": "steve-4",
+      "moveNumber": 21,
+      "command": "4",
+      "name": "Ducking Right",
+      "input": {
+        "notation": "4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Actionable for 21F\n* Transition to r15 SWY with b+3_4 after 7F with 14F delay\n* Transition to r1 DCK with f+3_4 after 7F with 14F delay\n* Transition to r8 LWV with u+3_4 (steps left) after 20F\n* Can cancel into r1 block when transitioning from attacks that transition to RWV\n* SWY transition notes:\n* Transition is t45? r15 cs1~36? and actionable for 21F. \n* Can transition from SWY into LWV/RWV after 10F with 10F delay?\n* Can transition from SWY into DCK after 25F\n* DCK transition notes:\n* Transition is t60? r15 cs1~35? and actionable for 35F. \n* Can transition from DCK into LWV/RWV after 25?F\n* Can transition from DCK into SWY after 35?F",
+      "transitions": [
+        "SWY",
+        "DCK",
+        "LWV",
+        "RWV",
+        "RWV"
+      ],
+      "recovery": "8",
+      "wavuId": "Steve-4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/4"
+    },
+    {
+      "id": "steve-1-2",
+      "moveNumber": 22,
+      "command": "1+2",
+      "name": "Sonic Fang",
+      "input": {
+        "notation": "1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,m",
+      "damage": "7,21",
+      "startup": "i14, i9-10",
+      "block": "-12",
+      "hit": "+18a (+11)",
+      "counterHit": "",
+      "notes": "* Heat Engager\n\n* Heat Dash +5, +43d (+35)",
+      "tags": {
+        "he": ""
+      },
+      "recovery": "31?",
+      "wavuId": "Steve-1+2",
+      "video": "File:t8-p2-steve-1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2B2"
+    },
+    {
+      "id": "steve-1-2-4",
+      "moveNumber": 23,
+      "command": "1+2+4",
+      "name": "Taunt",
+      "input": {
+        "notation": "1+2+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1+2+4",
+            "buttons": [
+              "1",
+              "2",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-1+2+4",
+      "video": "File:t8-p2-steve-1+2+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2B2%2B4"
+    },
+    {
+      "id": "steve-3-4",
+      "moveNumber": 24,
+      "command": "3+4",
+      "name": "Quick Spin",
+      "input": {
+        "notation": "3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "3+4",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition into ALB\n* Transition to r10 PAB with F after 20F\n* Transition into i13 ALB.d_u with d_u after 24F",
+      "transitions": [
+        "PAB",
+        "ALB"
+      ],
+      "recovery": "1",
+      "wavuId": "Steve-3+4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/3%2B4"
+    },
+    {
+      "id": "steve-f-2",
+      "moveNumber": 25,
+      "command": "f+2",
+      "name": "",
+      "input": {
+        "notation": "f+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "11",
+      "startup": "i21~22",
+      "block": "-6",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-f+2",
+      "video": "File:t8-p2-steve-f+2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B2"
+    },
+    {
+      "id": "steve-f-2-1",
+      "moveNumber": 26,
+      "command": "f+2,1",
+      "name": "Ducking Body Blow > Left Hook",
+      "input": {
+        "notation": "f+2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "11, 12",
+      "startup": "i21~22, i15",
+      "block": "-5",
+      "hit": "+1",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 7F delay\n* Move cannot be interrupted\n* Move can be delayed by 16F\n* Transition to r15? PAB with f (+0/+4)\n* Transition to r14? FLK with b (+1/+5)\n** r14? PAB/FLK FC cancel?",
+      "transitions": [
+        "PAB",
+        "FLK"
+      ],
+      "recovery": "21?",
+      "wavuId": "Steve-f+2,1",
+      "video": "File:t8-p2-steve-f+2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B2%2C1"
+    },
+    {
+      "id": "steve-f-2-1-2",
+      "moveNumber": 27,
+      "command": "f+2,1~2",
+      "name": "Ducking Psyche-out Body",
+      "input": {
+        "notation": "f+2,1~2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1~2",
+            "buttons": [
+              "1"
+            ],
+            "hold": "2",
+            "holds": [
+              "2"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "11, 20",
+      "startup": "i21~22, i31",
+      "block": "-10",
+      "hit": "+36d (+28)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Interrupt with i16 from 1st block\n* Whiffs vs SSR, SWR from 1st block",
+      "tags": {
+        "bbr": "",
+        "stp": "SSR",
+        "intr": "16"
+      },
+      "recovery": "",
+      "wavuId": "Steve-f+2,1~2",
+      "video": "File:t8-p2-steve-f+2,1t2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B2%2C1~2"
+    },
+    {
+      "id": "steve-f-2-2",
+      "moveNumber": 28,
+      "command": "f+2,2",
+      "name": "",
+      "input": {
+        "notation": "f+2,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "11, 15",
+      "startup": "i21~22, i16~17",
+      "block": "-6",
+      "hit": "+11g",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 6F delay\n* Jail from 1st block with ?F delay\n* Move can be delayed by 16F\n* Transition to LNH\n* Transition to r29? standing with b (-10/+7)",
+      "transitions": [
+        "LNH",
+        "LNH"
+      ],
+      "recovery": "26?",
+      "wavuId": "Steve-f+2,2",
+      "video": "File:t8-p2-steve-f+2,2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B2%2C2"
+    },
+    {
+      "id": "steve-f-2-2-1-2",
+      "moveNumber": 29,
+      "command": "f+2,2,1+2",
+      "name": "Conqueror Combination",
+      "input": {
+        "notation": "f+2,2,1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m, m, m,m,m",
+      "damage": "11, 15, 5,8,20",
+      "startup": "i21~22, ,i18~19, i7~8, i16",
+      "block": "-12",
+      "hit": "+5c",
+      "counterHit": "",
+      "notes": "* Combo from 2nd CH\n* Move cannot be interrupted\n* Spike\n* Floor Break",
+      "tags": {
+        "spk": "",
+        "fbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-f+2,2,1+2",
+      "video": "File:t8-p2-steve-f+2,2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B2%2C2%2C1%2B2"
+    },
+    {
+      "id": "steve-f-3",
+      "moveNumber": 30,
+      "command": "f+3",
+      "name": "Ducking",
+      "input": {
+        "notation": "f+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+3",
+            "direction": "f",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to DCK\n* Actionable for 19F\n* Input u+3_4 to r25 cs1~25 LWV after 9F with 10F delay\n* Input d+3_4 to r25 cs1~25  RWV after 9F with 10F delay\n* Input b+3_4 to r10 SWY after 14F with 5F delay\n* Input f+3_4 to r6 EXD after 19F\n* Transition to r15 FC with db after 9F with 10F delay\n* WV transition notes:\n* Transition is t45 r25 cs1~25 and actionable for 14F.\n* Can immediately transition into r15 SWY with 14F delay?\n* Can immediately transition into r1 DCK with 14F delay?\n* High crush 1~25",
+      "tags": {
+        "cs": "1~25"
+      },
+      "transitions": [
+        "DCK",
+        "FC",
+        "DCK"
+      ],
+      "recovery": "6",
+      "wavuId": "Steve-f+3_4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B3"
+    },
+    {
+      "id": "steve-f-1-2",
+      "moveNumber": 31,
+      "command": "f+1+2",
+      "name": "",
+      "input": {
+        "notation": "f+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+1+2",
+            "direction": "f",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,h",
+      "damage": "10,12",
+      "startup": "i15~16, i7~9",
+      "block": "-14",
+      "hit": "-3",
+      "counterHit": "",
+      "notes": "* Jail from 1st block",
+      "recovery": "",
+      "wavuId": "Steve-f+1+2",
+      "video": "File:t8-p2-steve-f+1+2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B1%2B2"
+    },
+    {
+      "id": "steve-f-1-2-2",
+      "moveNumber": 32,
+      "command": "f+1+2,2",
+      "name": "Shotgun Combination",
+      "input": {
+        "notation": "f+1+2,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+1+2",
+            "direction": "f",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m,h, m",
+      "damage": "10,12, 20",
+      "startup": "i15~16, i7~9, i18~19",
+      "block": "-13",
+      "hit": "+3d",
+      "counterHit": "",
+      "notes": "* Combo from 2nd hit\n* Move cannot be interrupted",
+      "recovery": "",
+      "wavuId": "Steve-f+1+2,2",
+      "video": "File:t8-p2-steve-f+1+2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B1%2B2%2C2"
+    },
+    {
+      "id": "steve-f-3-4",
+      "moveNumber": 33,
+      "command": "f+3+4",
+      "name": "Peekaboo",
+      "input": {
+        "notation": "f+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+3+4",
+            "direction": "f",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to PAB\n* i21? auto high/mid block \n* Can move forward with f after 20F\n* Can transition to r1 FC with db after 20F\n* Can transition to r1 standing with f+3+4 after 20F \n* Stance moves and the following transitions can be performed instantly after inputting f+3+4:\n* Transition to r7? LWV with 3 (laterally evasive)\n* Transition to r7? RWV with 4 (laterally evasive)\n* Transition to r1? ALB with 3+4\n* Transition to r6 DCK with f+3_4\n* Transition to r10 SWY with b+3_4",
+      "transitions": [
+        "PAB",
+        "FC",
+        "LWV",
+        "RWV",
+        "ALB",
+        "DCK",
+        "SWY",
+        "PAB"
+      ],
+      "recovery": "1",
+      "wavuId": "Steve-f+3+4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2B3%2B4"
+    },
+    {
+      "id": "steve-df-1",
+      "moveNumber": 34,
+      "command": "df+1",
+      "name": "Left Uppercut",
+      "input": {
+        "notation": "df+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "12",
+      "startup": "i13",
+      "block": "-2",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "* Transition to LWV with 3 (-7/0)\n* Transition to RWV with 4 (-7/0)\n* Transition to SWY with b+3_4 (-7/0)\n* Transition to r20? DCK with f+3_4 (-5/+2)\n** r22? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "19",
+      "wavuId": "Steve-df+1",
+      "video": "File:t8-p2-steve-df+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1"
+    },
+    {
+      "id": "steve-df-1-2",
+      "moveNumber": 35,
+      "command": "df+1,2",
+      "name": "Uppercut Cross Combo",
+      "input": {
+        "notation": "df+1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "12, 13",
+      "startup": "i13, i19",
+      "block": "-6",
+      "hit": "+3",
+      "counterHit": "+5",
+      "notes": "* Combo from 1st hit\n* Cancel to r16? LWV with 3 (-16/-9) at frame 17\n* Cancel to r16? RWV with 4 (-16/-9) at frame 17\n* Cancel to r16? SWY with b+3_4 (-16/-9) at frame 17\n* Cancel to r14? DCK with f+3_4 (-14/-7) at frame 17\n** r15? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "25",
+      "wavuId": "Steve-df+1,2",
+      "video": "File:t8-p2-steve-df+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2"
+    },
+    {
+      "id": "steve-df-1-2-1",
+      "moveNumber": 36,
+      "command": "df+1,2~1",
+      "name": "Uppercut Psyche-out Hook",
+      "input": {
+        "notation": "df+1,2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~1",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "12, 20",
+      "startup": "i13, i30~31",
+      "block": "-2",
+      "hit": "+2",
+      "counterHit": "+61a",
+      "notes": "* Transition to r14? FLK with b (+0/+4/+63a)\n** r14? FLK FC cancel?\n* Interrupt with i11 from 1st block\n* Interrupt with i4 from 1st hit",
+      "tags": {
+        "intr": "11"
+      },
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "17?",
+      "wavuId": "Steve-df+1,2~1",
+      "video": "File:t8-p2-steve-df+1,2t1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2~1"
+    },
+    {
+      "id": "steve-df-1-2-2",
+      "moveNumber": 37,
+      "command": "df+1,2~2",
+      "name": "Uppercut Psyche-out Body",
+      "input": {
+        "notation": "df+1,2~2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~2",
+            "buttons": [
+              "2"
+            ],
+            "hold": "2",
+            "holds": [
+              "2"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "12, 12",
+      "startup": "i13, i37",
+      "block": "-10",
+      "hit": "+36d (+28)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Interrupt with i18 from 1st block\n* Interrupt with i11 from 1st hit\n* Whiffs vs SSR, SWR from 1st block or hit",
+      "tags": {
+        "bbr": "",
+        "stp": "SSR",
+        "intr": "18"
+      },
+      "recovery": "",
+      "wavuId": "Steve-df+1,2~2",
+      "video": "File:t8-p2-steve-df+1,2t2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2~2"
+    },
+    {
+      "id": "steve-df-1-2-f-1-2",
+      "moveNumber": 38,
+      "command": "df+1,2~f+1+2",
+      "name": "Uppercut Psyche-out Left Right Combo",
+      "input": {
+        "notation": "df+1,2~f+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~f+1+2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h,h",
+      "damage": "12, 8,12",
+      "startup": "i13, i34, i9",
+      "block": "-3",
+      "hit": "+0",
+      "counterHit": "+3",
+      "notes": "* Interrupt with i15 from 1st block\n* Interrupt with i8 from 1st hit\n* Whiffs vs SW from 1st block\n* Transition to r22? LWV with 3 (-4/-1/+2)\n* Transition to r22? RWV with 4 (-4/-1/+2)\n* Transition to r22? SWY with b+3_4 (-4/-1/+2)\n* Transition to r20? DCK with f+3_4 (-2/+1/+4)\n** r22? DCK FC cancel?",
+      "tags": {
+        "intr": "15"
+      },
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "22",
+      "wavuId": "Steve-df+1,2~f+1+2",
+      "video": "File:t8-p2-steve-df+1,2tf+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2~f%2B1%2B2"
+    },
+    {
+      "id": "steve-df-1-2-f-1-2-1",
+      "moveNumber": 39,
+      "command": "df+1,2~f+1+2,1",
+      "name": "3rd hit",
+      "input": {
+        "notation": "df+1,2~f+1+2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~f+1+2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h,h, m",
+      "damage": "12, 8,12, 7",
+      "startup": "i13, ,i17~18",
+      "block": "-19",
+      "hit": "-8",
+      "counterHit": "",
+      "notes": "* Combo from 2nd CH",
+      "recovery": "",
+      "wavuId": "Steve-df+1,2~f+1+2,1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2~f%2B1%2B2%2C1"
+    },
+    {
+      "id": "steve-df-1-2-f-1-2-1-1",
+      "moveNumber": 40,
+      "command": "df+1,2~f+1+2,1,1",
+      "name": "4th hit",
+      "input": {
+        "notation": "df+1,2~f+1+2,1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~f+1+2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h,h, m, m",
+      "damage": "12, 8,12, 7, 8",
+      "startup": "i13, ,i23~26",
+      "block": "-25",
+      "hit": "-17",
+      "counterHit": "",
+      "notes": "* Combo from 3rd hit",
+      "recovery": "",
+      "wavuId": "Steve-df+1,2~f+1+2,1,1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2~f%2B1%2B2%2C1%2C1"
+    },
+    {
+      "id": "steve-df-1-2-f-1-2-1-1-2",
+      "moveNumber": 41,
+      "command": "df+1,2~f+1+2,1,1,2",
+      "name": "5th hit",
+      "input": {
+        "notation": "df+1,2~f+1+2,1,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~f+1+2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-5",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h,h, m, m, m",
+      "damage": "12, 8,12, 7, 8, 8",
+      "startup": "i13, ,i22~23",
+      "block": "",
+      "hit": "-8",
+      "counterHit": "",
+      "notes": "* Combo from 4th hit",
+      "recovery": "",
+      "wavuId": "Steve-df+1,2~f+1+2,1,1,2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2~f%2B1%2B2%2C1%2C1%2C2"
+    },
+    {
+      "id": "steve-df-1-2-f-1-2-1-1-2-1",
+      "moveNumber": 42,
+      "command": "df+1,2~f+1+2,1,1,2,1",
+      "name": "6th hit",
+      "input": {
+        "notation": "df+1,2~f+1+2,1,1,2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~f+1+2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-5",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-6",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h,h, m, m, m, h",
+      "damage": "12, 8,12, 7, 8, 8, 8",
+      "startup": "i13, ,i15~15",
+      "block": "-9",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-df+1,2~f+1+2,1,1,2,1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B1%2C2~f%2B1%2B2%2C1%2C1%2C2%2C1"
+    },
+    {
+      "id": "steve-df-2",
+      "moveNumber": 43,
+      "command": "df+2",
+      "name": "Crescent Hook",
+      "input": {
+        "notation": "df+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+2",
+            "direction": "df",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "10",
+      "startup": "i16~17",
+      "block": "-11",
+      "hit": "+6",
+      "counterHit": "+10c",
+      "notes": "* Transition to r22? LWV with 3 (-7/+10/+14c)\n* Transition to r22? RWV with 4 (-7/+10/+14c)\n* Transition to r22? SWY with b+3_4 (-7/+10/+14c)\n* Transition to r18? DCK with f+3_4 (-3/+14g/+18c~+19c)\n** r19? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "30",
+      "wavuId": "Steve-df+2",
+      "video": "File:t8-p2-steve-df+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/df%2B2"
+    },
+    {
+      "id": "steve-d-1",
+      "moveNumber": 44,
+      "command": "d+1",
+      "name": "Knee Blaster",
+      "input": {
+        "notation": "d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "12",
+      "startup": "i16",
+      "block": "-13",
+      "hit": "-2",
+      "counterHit": "",
+      "notes": "* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "31",
+      "wavuId": "Steve-d+1",
+      "video": "File:t8-p2-steve-d+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/d%2B1"
+    },
+    {
+      "id": "steve-d-2",
+      "moveNumber": 45,
+      "command": "d+2",
+      "name": "",
+      "input": {
+        "notation": "d+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "11",
+      "startup": "i17",
+      "block": "-18",
+      "hit": "-5",
+      "counterHit": "",
+      "notes": "* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "recovery": "",
+      "wavuId": "Steve-d+2",
+      "video": "File:t8-p2-steve-d+2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/d%2B2"
+    },
+    {
+      "id": "steve-d-2-1",
+      "moveNumber": 46,
+      "command": "d+2,1",
+      "name": "",
+      "input": {
+        "notation": "d+2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "l, m",
+      "damage": "11, 8",
+      "startup": "i17, i14~15",
+      "block": "-11",
+      "hit": "-5",
+      "counterHit": "+0",
+      "notes": "* Combo from 1st CH with 13F delay\n* Move can be delayed by 13F\n* Transition to r22 LWV with 3 (-6/+0/+5)\n* Transition to r22 RWV with 4 (-6/+0/+5)\n* Transition to r22 SWY with b+3_4 (-6/+0/+5)\n* Transition to r20 DCK with f+3_4 (-4/+2/+7)\n* r22? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "29",
+      "wavuId": "Steve-d+2,1",
+      "video": "File:t8-p2-steve-d+2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/d%2B2%2C1"
+    },
+    {
+      "id": "steve-d-2-1-2",
+      "moveNumber": 47,
+      "command": "d+2,1,2",
+      "name": "Wildman Combo",
+      "input": {
+        "notation": "d+2,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "l, m, h",
+      "damage": "11, 8, 17",
+      "startup": "i17, ,i24~25",
+      "block": "-2",
+      "hit": "+27a (+18)",
+      "counterHit": "+56a",
+      "notes": "* Balcony Break\n* Combo from 2nd CH\n* Interrupt with i6 from 2nd block",
+      "tags": {
+        "bbr": "",
+        "intr": "6"
+      },
+      "recovery": "22",
+      "wavuId": "Steve-d+2,1,2",
+      "video": "File:t8-p2-steve-d+2,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/d%2B2%2C1%2C2"
+    },
+    {
+      "id": "steve-db-1",
+      "moveNumber": 48,
+      "command": "db+1",
+      "name": "Crouch Jab",
+      "input": {
+        "notation": "db+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+1",
+            "direction": "db",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sl",
+      "damage": "5",
+      "startup": "i10",
+      "block": "-5",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Transition to standing with f\n* High crush 4~",
+      "tags": {
+        "cs": "4~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "24",
+      "wavuId": "Steve-db+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/db%2B1"
+    },
+    {
+      "id": "steve-db-2",
+      "moveNumber": 49,
+      "command": "db+2",
+      "name": "Knee Clipper",
+      "input": {
+        "notation": "db+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+2",
+            "direction": "db",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "21",
+      "startup": "i26",
+      "block": "-12",
+      "hit": "+1c",
+      "counterHit": "+14d",
+      "notes": "* Transition to r30 FC with d_db\n* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "30",
+      "wavuId": "Steve-db+2",
+      "video": "File:t8-p2-steve-db+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/db%2B2"
+    },
+    {
+      "id": "steve-db-3",
+      "moveNumber": 50,
+      "command": "db+3",
+      "name": "",
+      "input": {
+        "notation": "db+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+3",
+            "direction": "db",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "10",
+      "startup": "i16",
+      "block": "-13",
+      "hit": "+0",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-db+3",
+      "video": "File:t8-p2-steve-db+3,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/db%2B3"
+    },
+    {
+      "id": "steve-db-3-2",
+      "moveNumber": 51,
+      "command": "db+3,2",
+      "name": "Foot Stomp Right Hook",
+      "input": {
+        "notation": "db+3,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+3",
+            "direction": "db",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "l, h",
+      "damage": "10, 10",
+      "startup": "i16, i15~16",
+      "block": "-6",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* -27 on block after blocking first hit\n* Transition to LNH\n* Transition to r34 standing with b (-31/-10/+4)",
+      "transitions": [
+        "LNH",
+        "LNH"
+      ],
+      "recovery": "30",
+      "wavuId": "Steve-db+3,2",
+      "video": "File:t8-p2-steve-db+3,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/db%2B3%2C2"
+    },
+    {
+      "id": "steve-db-1-2",
+      "moveNumber": 52,
+      "command": "db+1+2",
+      "name": "Stun Gun",
+      "input": {
+        "notation": "db+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+1+2",
+            "direction": "db",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i28~29",
+      "block": "-13",
+      "hit": "+29a (+21)",
+      "counterHit": "",
+      "notes": "* -9 frame advantage and 8 chip damage on block after absorbing an attack in power crush state\n* Power crush 7~27",
+      "tags": {
+        "pc": "7~27"
+      },
+      "recovery": "38?",
+      "wavuId": "Steve-db+1+2",
+      "video": "File:t8-p2-steve-db+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/db%2B1%2B2"
+    },
+    {
+      "id": "steve-b-1",
+      "moveNumber": 53,
+      "command": "b+1",
+      "name": "Quick Hook",
+      "input": {
+        "notation": "b+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "10",
+      "startup": "i13",
+      "block": "-14",
+      "hit": "+2",
+      "counterHit": "+61a",
+      "notes": "* Transition to r16? FLK with B (-1/+10/+69)\n** r16? FLK FC cancel?",
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "38?",
+      "wavuId": "Steve-b+1",
+      "video": "File:t8-p2-steve-b+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B1"
+    },
+    {
+      "id": "steve-b-1-2",
+      "moveNumber": 54,
+      "command": "b+1,2",
+      "name": "Quick Draw",
+      "input": {
+        "notation": "b+1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "10, 17",
+      "startup": "i13, i17~18",
+      "block": "+3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Homing\n* Strong Aerial Tailspin\n* Combo from 1st hit\n* Interrupt with i1 from 1st block\n* Transition to LNH\n* Transition to r34? standing with b (-1/+4)",
+      "tags": {
+        "hom": "",
+        "intr": "1"
+      },
+      "transitions": [
+        "LNH",
+        "LNH"
+      ],
+      "recovery": "30?",
+      "wavuId": "Steve-b+1,2",
+      "video": "File:t8-p2-steve-b+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B1%2C2"
+    },
+    {
+      "id": "steve-b-1-2-1",
+      "moveNumber": 55,
+      "command": "b+1,2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "b+1,2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~1",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "h, m",
+      "damage": "10, 17",
+      "startup": "i13, i30~31",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "* Interrupt with i13 from 1st block\n* Interrupt with i3 from 1st hit",
+      "tags": {
+        "intr": "13"
+      },
+      "recovery": "",
+      "wavuId": "Steve-b+1,2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B1%2C2~1"
+    },
+    {
+      "id": "steve-b-1-d-2",
+      "moveNumber": 56,
+      "command": "b+1,d+2",
+      "name": "",
+      "input": {
+        "notation": "b+1,d+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, l",
+      "damage": "10, 10",
+      "startup": "i13, i27~28",
+      "block": "-11",
+      "hit": "+0",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Interrupt with i8 from 1st block\n* Transition to r25? PAB with f (-9/+2)\n* r25? PAB FC cancel?\n* High crush 13~",
+      "tags": {
+        "intr": "8",
+        "cs": "13~"
+      },
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-b+1,d+2",
+      "video": "File:t8-p2-steve-b+1,d+2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B1%2Cd%2B2"
+    },
+    {
+      "id": "steve-b-1-d-2-1",
+      "moveNumber": 57,
+      "command": "b+1,d+2,1",
+      "name": "Frigate Combo",
+      "input": {
+        "notation": "b+1,d+2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, l, m",
+      "damage": "10, 10, 10",
+      "startup": "i13, ,i25~27",
+      "block": "-9",
+      "hit": "+35a (+20a)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Combo from 2nd CH\n* Interrupt with i6 from 2nd block",
+      "tags": {
+        "trn": "",
+        "intr": "6"
+      },
+      "recovery": "",
+      "wavuId": "Steve-b+1,d+2,1",
+      "video": "File:t8-p2-steve-b+1,d+2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B1%2Cd%2B2%2C1"
+    },
+    {
+      "id": "steve-b-1-3",
+      "moveNumber": 58,
+      "command": "b+1+3",
+      "name": "Parry",
+      "input": {
+        "notation": "b+1+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1+3",
+            "direction": "b",
+            "buttons": [
+              "1",
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Parry h and m punches\n* +7? on successful parry\n* Press 1 on successful parry for follow-up\n** i14,30dmg (-12/+24a (+18)/+26a (+16))\n* Parry state 5~12",
+      "tags": {
+        "ps": "5~12"
+      },
+      "recovery": "23",
+      "wavuId": "Steve-b+1+3",
+      "video": "File:t8-p2-steve-b+1+3_b+2+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B1%2B3"
+    },
+    {
+      "id": "steve-b-2",
+      "moveNumber": 59,
+      "command": "b+2",
+      "name": "Body Bomb",
+      "input": {
+        "notation": "b+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i17",
+      "block": "-13",
+      "hit": "+14",
+      "counterHit": "",
+      "notes": "* Can evade highs",
+      "recovery": "32?",
+      "wavuId": "Steve-b+2",
+      "video": "File:t8-p2-steve-b+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B2"
+    },
+    {
+      "id": "steve-b-3",
+      "moveNumber": 60,
+      "command": "b+3",
+      "name": "Swaying",
+      "input": {
+        "notation": "b+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+3",
+            "direction": "b",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to SWY\n* Actionable for 15F\n* Transition to r25 cs1?~25? LWV with u+3_4 after 5F with 10F delay\n* Transition to r25 cs1?~25? RWV with d+3_4 after 5F with 10F delay\n* Transition to r6 DCK with f+3_4 after 20F in SWY \n* WV transition notes:\n* Transition is t45 r25 cs1~25 and actionable for 14F.\n* Can immediately transition into r15 SWY with 14F delay?\n* Can immediately transition into r1 DCK with 14F delay?\n* High crush 1~25",
+      "tags": {
+        "cs": "1~25"
+      },
+      "transitions": [
+        "SWY",
+        "LWV",
+        "RWV",
+        "DCK",
+        "SWY"
+      ],
+      "recovery": "10",
+      "wavuId": "Steve-b+3_4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B3"
+    },
+    {
+      "id": "steve-b-1-2",
+      "moveNumber": 61,
+      "command": "b+1+2",
+      "name": "Fox Fury",
+      "input": {
+        "notation": "b+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1+2",
+            "direction": "b",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,h",
+      "damage": "8,20",
+      "startup": "i16,i12",
+      "block": "-8",
+      "hit": "+19d",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Jail from 1st attack",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "29",
+      "wavuId": "Steve-b+1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B1%2B2"
+    },
+    {
+      "id": "steve-h-b-1-2-1-2",
+      "moveNumber": 62,
+      "command": "H.b+1+2,1+2",
+      "name": "Five Fox Fury",
+      "input": {
+        "notation": "H.b+1+2,1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "H.b+1+2",
+            "direction": "b",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "H",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,h,m,h,m",
+      "damage": "8,4,3,3,20",
+      "startup": "i16,i12,i12,i12,i19",
+      "block": "-4",
+      "hit": "+36a (+10)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Jails from 1st block\n* Combo from 1st hit\n* Transition to FLK r22 with B (+3/+43a (+17))\n* Consumes 300F of remaining heat time",
+      "tags": {
+        "bbr": ""
+      },
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "29",
+      "wavuId": "Steve-b+1+2,H.1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/H.b%2B1%2B2%2C1%2B2"
+    },
+    {
+      "id": "steve-b-3-4",
+      "moveNumber": 63,
+      "command": "b+3+4",
+      "name": "Flicker Stance",
+      "input": {
+        "notation": "b+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+3+4",
+            "direction": "b",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to FLK\n* Actionable for 64F\n* Auto i5? high and mid neutral block high and mid?\n* Can cancel immediately into FC with db after b+3+4 input (3F iWS)\n* Can cancel immediately into r6 DCK with f+3_4\n* Can cancel immediately into r10 SWY with b+3_4\n* Transition to r8 LWV with 3 (steps left)\n* Transition to r8 RWV with 4 (steps right)",
+      "transitions": [
+        "FLK",
+        "LWV",
+        "RWV",
+        "FLK"
+      ],
+      "recovery": "5",
+      "wavuId": "Steve-b+3+4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/b%2B3%2B4"
+    },
+    {
+      "id": "steve-ub-2",
+      "moveNumber": 64,
+      "command": "ub+2",
+      "name": "Bounty Hunter",
+      "input": {
+        "notation": "ub+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ub+2",
+            "direction": "ub",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "17",
+      "startup": "i17",
+      "block": "+5",
+      "hit": "+14c",
+      "counterHit": "",
+      "notes": "* Strong Aerial Tailspin\n* Homing\n* 5 chip damage on block\n* Transition into LNH\n* Transition to r30 standing with b (+1/+10c)",
+      "tags": {
+        "hom": "",
+        "chp": "5"
+      },
+      "transitions": [
+        "LNH"
+      ],
+      "recovery": "30?",
+      "wavuId": "Steve-ub+2",
+      "video": "File:t8-p2-steve-ub+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ub%2B2"
+    },
+    {
+      "id": "steve-ub-2-1",
+      "moveNumber": 65,
+      "command": "ub+2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "ub+2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ub+2~1",
+            "direction": "ub",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "17",
+      "startup": "i30~31",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-ub+2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ub%2B2~1"
+    },
+    {
+      "id": "steve-ub-3",
+      "moveNumber": 66,
+      "command": "ub+3",
+      "name": "Lion Heart",
+      "input": {
+        "notation": "ub+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ub+3",
+            "direction": "ub",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to LNH\n* Actionable for 120F\n* Transition to LWV with 3 (steps left)\n* Transition to RWV with 4 (steps right)\n* Transition to DCK with f+3_4\n* Transition to SWY b+3_4",
+      "transitions": [
+        "LNH",
+        "LWV",
+        "RWV",
+        "DCK",
+        "SWY",
+        "LNH"
+      ],
+      "recovery": "24",
+      "wavuId": "Steve-ub+3",
+      "video": "File:t8-p2-steve-ub+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ub%2B3"
+    },
+    {
+      "id": "steve-ub-1-2",
+      "moveNumber": 67,
+      "command": "ub+1+2",
+      "name": "Hellfire",
+      "input": {
+        "notation": "ub+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ub+1+2",
+            "direction": "ub",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "ub(m)",
+      "damage": "70",
+      "startup": "i66~69",
+      "block": "",
+      "hit": "+12a (+1)",
+      "counterHit": "",
+      "notes": "* Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-ub+1+2",
+      "video": "File:t8-p2-steve-ub+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ub%2B1%2B2"
+    },
+    {
+      "id": "steve-u-2",
+      "moveNumber": 68,
+      "command": "u+2",
+      "name": "Dreadnought Uppercut",
+      "input": {
+        "notation": "u+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "u+2",
+            "direction": "u",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "14",
+      "startup": "i17~19",
+      "block": "-15",
+      "hit": "+34a (+24)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Low crush 12~32",
+      "tags": {
+        "trn": "",
+        "js": "12~32"
+      },
+      "recovery": "34",
+      "wavuId": "Steve-u+2",
+      "video": "File:t8-p2-steve-pab.uf+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/u%2B2"
+    },
+    {
+      "id": "steve-uf-1",
+      "moveNumber": 69,
+      "command": "uf+1",
+      "name": "Over the Top",
+      "input": {
+        "notation": "uf+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+1",
+            "direction": "uf",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "18",
+      "startup": "i19~21",
+      "block": "-6",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "* Spike\n* Low crush 9~",
+      "tags": {
+        "spk": "",
+        "js": "9~"
+      },
+      "recovery": "23",
+      "wavuId": "Steve-uf+1",
+      "video": "File:t8-p2-steve-uf+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/uf%2B1"
+    },
+    {
+      "id": "steve-uf-2",
+      "moveNumber": 70,
+      "command": "uf+2",
+      "name": "Burst Hammer",
+      "input": {
+        "notation": "uf+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+2",
+            "direction": "uf",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i22~25",
+      "block": "-14",
+      "hit": "+52a",
+      "counterHit": "",
+      "notes": "* Spike\n* Low crush 9~",
+      "tags": {
+        "spk": "",
+        "js": "9~"
+      },
+      "recovery": "31",
+      "wavuId": "Steve-uf+2",
+      "video": "File:t8-p2-steve-uf+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/uf%2B2"
+    },
+    {
+      "id": "steve-uf-3",
+      "moveNumber": 71,
+      "command": "uf+3",
+      "name": "",
+      "input": {
+        "notation": "uf+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+3",
+            "direction": "uf",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "20",
+      "startup": "i36~37",
+      "block": "-12",
+      "hit": "+9",
+      "counterHit": "",
+      "notes": "* Low crush 9~",
+      "tags": {
+        "js": "9~"
+      },
+      "recovery": "",
+      "wavuId": "Steve-uf+3",
+      "video": "File:t8-p2-steve-uf+3,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/uf%2B3"
+    },
+    {
+      "id": "steve-uf-3-2",
+      "moveNumber": 72,
+      "command": "uf+3,2",
+      "name": "Jump-in Foot Stomp Right Hook",
+      "input": {
+        "notation": "uf+3,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+3",
+            "direction": "uf",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "l, h",
+      "damage": "20, 10",
+      "startup": "i36~37, i15~16",
+      "block": "-6",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* -27 on block after blocking 1st hit\n* Transition to r34? standing with b (-31/-10/+4)",
+      "transitions": [
+        "LNH"
+      ],
+      "recovery": "30?",
+      "wavuId": "Steve-uf+3,2",
+      "video": "File:t8-p2-steve-uf+3,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/uf%2B3%2C2"
+    },
+    {
+      "id": "steve-uf-4",
+      "moveNumber": 73,
+      "command": "uf+4",
+      "name": "Jumping Duck Kick",
+      "input": {
+        "notation": "uf+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+4",
+            "direction": "uf",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i23",
+      "block": "-9",
+      "hit": "+22a (+5)",
+      "counterHit": "+36a (+26)",
+      "notes": "*\nBalcony Break\n* Low crush 9~",
+      "tags": {
+        "bbr": "",
+        "js": "9~"
+      },
+      "recovery": "",
+      "wavuId": "Steve-uf+4",
+      "video": "File:t8-p2-steve-uf+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/uf%2B4"
+    },
+    {
+      "id": "steve-1-2-3-4",
+      "moveNumber": 74,
+      "command": "1+2+3+4",
+      "name": "Ki Charge",
+      "input": {
+        "notation": "1+2+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1+2+3+4",
+            "buttons": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-1+2+3+4",
+      "video": "File:t8-p2-steve-1+2+3+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2B2%2B3%2B4"
+    },
+    {
+      "id": "steve-afters-1",
+      "moveNumber": 75,
+      "command": "afters+1",
+      "name": "Sliding Low Punch",
+      "input": {
+        "notation": "afters+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "afters+1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "23",
+      "startup": "i16",
+      "block": "-12",
+      "hit": "+17d",
+      "counterHit": "",
+      "notes": "* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "recovery": "",
+      "wavuId": "Steve-after-2steps+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/afters%2B1"
+    },
+    {
+      "id": "steve-f-f-2",
+      "moveNumber": 76,
+      "command": "f,F+2",
+      "name": "Beat Down",
+      "input": {
+        "notation": "f,F+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "F+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "24",
+      "startup": "i14~17",
+      "block": "-13c",
+      "hit": "+12d",
+      "counterHit": "",
+      "notes": "* Spike",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "40",
+      "wavuId": "Steve-f,F+2",
+      "video": "File:t8-p2-steve-f,f+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2CF%2B2"
+    },
+    {
+      "id": "steve-qcf-1",
+      "moveNumber": 77,
+      "command": "qcf+1",
+      "name": "Rocket Launcher",
+      "input": {
+        "notation": "qcf+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "qcf+1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i16",
+      "block": "-10",
+      "hit": "+16a (+7)",
+      "counterHit": "",
+      "notes": "Heat Engager\n\nHeat Dash (+5, +36a (+26)\n\n* Balcony Break\n* Transition to r18? FLK with B (-3/+23a (+14)/+23a (+14))\n** r18? FLK FC cancel?",
+      "tags": {
+        "he": "",
+        "bbr": ""
+      },
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "29?",
+      "wavuId": "Steve-qcf+1",
+      "video": "File:t8-p2-steve-qcf+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/qcf%2B1"
+    },
+    {
+      "id": "steve-qcf-2",
+      "moveNumber": 78,
+      "command": "qcf+2",
+      "name": "Low Cross Blaster",
+      "input": {
+        "notation": "qcf+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "qcf+2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "18",
+      "startup": "i19",
+      "block": "-18",
+      "hit": "+2c",
+      "counterHit": "",
+      "notes": "* Transition to r36? PAB with F (-18/+2c)\n** r36? FC cancel?\n* High crush 10~",
+      "tags": {
+        "cs": "10~"
+      },
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "37?",
+      "wavuId": "Steve-qcf+2",
+      "video": "File:t8-p2-steve-qcf+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/qcf%2B2"
+    },
+    {
+      "id": "steve-f-f-f-2",
+      "moveNumber": 79,
+      "command": "f,f,F+2",
+      "name": "Eraser",
+      "input": {
+        "notation": "f,f,F+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "N",
+            "direction": "N",
+            "buttons": []
+          },
+          {
+            "id": "step-3",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "F+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "30",
+      "startup": "i20~24",
+      "block": "+6",
+      "hit": "+10d",
+      "counterHit": "",
+      "notes": "Heat Engager\n\nHeat Dash (+5, +67a (+50))\n\n* Balcony Break\n* Spike\n* 9 chip damage on block\n* Low crush 9~",
+      "tags": {
+        "he": "",
+        "bbr": "",
+        "spk": "",
+        "chp": "9",
+        "js": "9~"
+      },
+      "recovery": "36?",
+      "wavuId": "Steve-f,f,F+2",
+      "video": "File:t8-p2-steve-f,f,f+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/f%2Cf%2CF%2B2"
+    },
+    {
+      "id": "steve-ws-1",
+      "moveNumber": 80,
+      "command": "WS.1",
+      "name": "",
+      "input": {
+        "notation": "WS.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "WS.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "condition": "whileStanding",
+            "stance": ""
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "12",
+      "startup": "i11~12",
+      "block": "-3",
+      "hit": "+3",
+      "counterHit": "+8",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-WS.1",
+      "video": "File:t8-p2-steve-ws.1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/WS.1"
+    },
+    {
+      "id": "steve-ws-1-1",
+      "moveNumber": 81,
+      "command": "WS.1,1",
+      "name": "Eagle Jab",
+      "input": {
+        "notation": "WS.1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "WS.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "condition": "whileStanding",
+            "stance": ""
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "12, 7",
+      "startup": "i11~12, i15",
+      "block": "-3",
+      "hit": "+3",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Combo from 1st CH with 11F delay\n* Move can be delayed by 11F\n* Jails attack inputs with ?F from 1st block (movement bufferable)\n* Duckable\n* Transition to r22? LWV with 3 (-6/+0)\n* Transition to r22? RWV with 4 (-6/+0)\n* Transition to r22? SWY with b+3_4 (-6/+0)\n* Transition to r20? DCK with f+3_4 (-2/+4)\n* r22? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "22?",
+      "wavuId": "Steve-WS.1,1",
+      "video": "File:t8-p2-steve-ws.1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/WS.1%2C1"
+    },
+    {
+      "id": "steve-ws-1-2",
+      "moveNumber": 82,
+      "command": "WS.1,2",
+      "name": "Wildman",
+      "input": {
+        "notation": "WS.1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "WS.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "condition": "whileStanding",
+            "stance": ""
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "12, 17",
+      "startup": "i11~12, i13~14",
+      "block": "-13",
+      "hit": "+3c",
+      "counterHit": "+23d",
+      "notes": "* Spike\n* Combo from 1st hit with 1F delay\n* Combo from 1st CH with 11F delay\n* Jail from 1st block with 3F delay\n* Move can be delayed by 11F",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-WS.1,2",
+      "video": "File:t8-p2-steve-ws.1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/WS.1%2C2"
+    },
+    {
+      "id": "steve-ws-2",
+      "moveNumber": 83,
+      "command": "WS.2",
+      "name": "",
+      "input": {
+        "notation": "WS.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "WS.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "condition": "whileStanding",
+            "stance": ""
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "17",
+      "startup": "i13~15",
+      "block": "-7",
+      "hit": "+4",
+      "counterHit": "",
+      "notes": "* Transition to r22? LWV with 3 (-7/+4)\n* Transition to r22? RWV with 4 (-7/+4)\n* Transition to r22? SWY with b+3_4 (-7/+4)\n* Transition to r20? DCK with f+3_4 (-5/+6)\n* r22? DCK FC cancel?",
+      "transitions": [
+        "LWV",
+        "RWV",
+        "SWY",
+        "DCK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-WS.2",
+      "video": "File:t8-p2-steve-ws.2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/WS.2"
+    },
+    {
+      "id": "steve-ws-2-2",
+      "moveNumber": 84,
+      "command": "WS.2,2",
+      "name": "Nighthawk Combination",
+      "input": {
+        "notation": "WS.2,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "WS.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "condition": "whileStanding",
+            "stance": ""
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "17, 15",
+      "startup": "i13~15, i16~17",
+      "block": "-6",
+      "hit": "+11",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 5F delay\n* Jail from 1st block with no delay\n* Move can be delayed by 5F\n* Transition to LNH\n* Input b to cancel LNH at r29? (-10/+7)",
+      "transitions": [
+        "LNH",
+        "LNH"
+      ],
+      "recovery": "24?",
+      "wavuId": "Steve-WS.2,2",
+      "video": "File:t8-p2-steve-ws.2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/WS.2%2C2"
+    },
+    {
+      "id": "steve-fc-df-2",
+      "moveNumber": 85,
+      "command": "FC.df+2",
+      "name": "Finishing Blow",
+      "input": {
+        "notation": "FC.df+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FC.df+2",
+            "direction": "df",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "FC",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i16~17",
+      "block": "-15",
+      "hit": "+34a (+24)",
+      "counterHit": "",
+      "notes": "Tornado",
+      "tags": {
+        "trn": ""
+      },
+      "recovery": "35",
+      "wavuId": "Steve-FC.df+2",
+      "video": "File:t8-p2-steve-fc.df+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FC.df%2B2"
+    },
+    {
+      "id": "steve-alb-2",
+      "moveNumber": 86,
+      "command": "ALB.2",
+      "name": "Cyclone Punch",
+      "input": {
+        "notation": "ALB.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ALB.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "ALB"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "22",
+      "startup": "i23",
+      "block": "-3",
+      "hit": "+16a (+7)",
+      "counterHit": "",
+      "notes": "Heat Engager\n\nHeat Dash (+5, +36a (+26))\n\n* Balcony Break",
+      "tags": {
+        "he": "",
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-ALB.2",
+      "video": "File:t8-p2-steve-alb.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ALB.2"
+    },
+    {
+      "id": "steve-alb-d",
+      "moveNumber": 87,
+      "command": "ALB.d",
+      "name": "Cyclone Left (Right)",
+      "input": {
+        "notation": "ALB.d",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ALB.d",
+            "direction": "d",
+            "buttons": [],
+            "holds": [],
+            "stance": "ALB"
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "i13",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to r10 PAB with F after 20F",
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "31",
+      "wavuId": "Steve-ALB.d",
+      "video": "File:t8-p2-steve-alb.d_u.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ALB.d"
+    },
+    {
+      "id": "steve-alb-d-1",
+      "moveNumber": 88,
+      "command": "ALB.d,1",
+      "name": "Double Cyclone Punch",
+      "input": {
+        "notation": "ALB.d,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ALB.d",
+            "direction": "d",
+            "buttons": [],
+            "holds": [],
+            "stance": "ALB"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "sp, m",
+      "damage": "34",
+      "startup": "i13, i12",
+      "block": "-3",
+      "hit": "+16a (+7)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* ALB.d_u takes 37 frames, effective startup time is i49",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-ALB.d,1",
+      "video": "File:t8-p2-steve-alb.d_u,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ALB.d%2C1"
+    },
+    {
+      "id": "steve-alb-d-d-1",
+      "moveNumber": 89,
+      "command": "ALB.d,d+1",
+      "name": "Double Cyclone Knee Punch",
+      "input": {
+        "notation": "ALB.d,d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ALB.d",
+            "direction": "d",
+            "buttons": [],
+            "holds": [],
+            "stance": "ALB"
+          },
+          {
+            "id": "step-2",
+            "notation": "d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp, l",
+      "damage": "30",
+      "startup": "i13, i22",
+      "block": "-12",
+      "hit": "+14d",
+      "counterHit": "",
+      "notes": "* ALB.d_u takes 37 frames, effective startup time is i59\n* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "recovery": "",
+      "wavuId": "Steve-ALB.d,d+1",
+      "video": "File:t8-p2-steve-alb.d_u,d+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ALB.d%2Cd%2B1"
+    },
+    {
+      "id": "steve-alb-d-2",
+      "moveNumber": 90,
+      "command": "ALB.d+2",
+      "name": "Cyclone Knee Clip",
+      "input": {
+        "notation": "ALB.d+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ALB.d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "ALB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "17",
+      "startup": "i34",
+      "block": "-12",
+      "hit": "+1c",
+      "counterHit": "+14d",
+      "notes": "* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "recovery": "",
+      "wavuId": "Steve-ALB.d+2",
+      "video": "File:t8-p2-steve-alb.d+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/ALB.d%2B2"
+    },
+    {
+      "id": "steve-dck-1",
+      "moveNumber": 91,
+      "command": "DCK.1",
+      "name": "Fox Hunt",
+      "input": {
+        "notation": "DCK.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "DCK"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "17",
+      "startup": "i19",
+      "block": "-7",
+      "hit": "+58a (+27)",
+      "counterHit": "+34a (+24)",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-DCK.1",
+      "video": "File:t8-p2-steve-dck.1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.1"
+    },
+    {
+      "id": "steve-dck-2",
+      "moveNumber": 92,
+      "command": "DCK.2",
+      "name": "Skyscraper",
+      "input": {
+        "notation": "DCK.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "DCK"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "15",
+      "startup": "i19",
+      "block": "-14",
+      "hit": "+35a (+25)",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-DCK.2",
+      "video": "File:t8-p2-steve-dck.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.2"
+    },
+    {
+      "id": "steve-dck-1-2",
+      "moveNumber": 93,
+      "command": "DCK.1+2",
+      "name": "",
+      "input": {
+        "notation": "DCK.1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "DCK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,m",
+      "damage": "3,3",
+      "startup": "i16, i7",
+      "block": "-9",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-DCK.1+2",
+      "video": "File:t8-p2-steve-dck.1+2,1+2,1+2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.1%2B2"
+    },
+    {
+      "id": "steve-dck-1-2-1-2",
+      "moveNumber": 94,
+      "command": "DCK.1+2,1+2",
+      "name": "",
+      "input": {
+        "notation": "DCK.1+2,1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "DCK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,m, m,m",
+      "damage": "3,3, 3,3",
+      "startup": "i16, i7, i5, i2",
+      "block": "-9",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Jail from 1st block?",
+      "recovery": "",
+      "wavuId": "Steve-DCK.1+2,1+2",
+      "video": "File:t8-p2-steve-dck.1+2,1+2,1+2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.1%2B2%2C1%2B2"
+    },
+    {
+      "id": "steve-dck-1-2-1-2-1-2",
+      "moveNumber": 95,
+      "command": "DCK.1+2,1+2,1+2",
+      "name": "",
+      "input": {
+        "notation": "DCK.1+2,1+2,1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "DCK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-3",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,m, m,m, m,m",
+      "damage": "3,3, 3,3, 2,2",
+      "startup": "i16, i7, ,i5, i2",
+      "block": "-9",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Jail from 1st block?",
+      "recovery": "",
+      "wavuId": "Steve-DCK.1+2,1+2,1+2",
+      "video": "File:t8-p2-steve-dck.1+2,1+2,1+2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.1%2B2%2C1%2B2%2C1%2B2"
+    },
+    {
+      "id": "steve-dck-1-2-1-2-1-2-1-2",
+      "moveNumber": 96,
+      "command": "DCK.1+2,1+2,1+2,1+2",
+      "name": "Gatling Gun",
+      "input": {
+        "notation": "DCK.1+2,1+2,1+2,1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "DCK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-3",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-4",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,m, m,m, m,m, m,m",
+      "damage": "3,3, 3,3, 2,2, 2,12",
+      "startup": "i16, i7, ,i7, i9",
+      "block": "-12",
+      "hit": "+32a (+22)",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Jail from 1st block?",
+      "recovery": "",
+      "wavuId": "Steve-DCK.1+2,1+2,1+2,1+2",
+      "video": "File:t8-p2-steve-dck.1+2,1+2,1+2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.1%2B2%2C1%2B2%2C1%2B2%2C1%2B2"
+    },
+    {
+      "id": "steve-dck-f-2",
+      "moveNumber": 97,
+      "command": "DCK.f+2",
+      "name": "Punisher",
+      "input": {
+        "notation": "DCK.f+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "DCK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "21",
+      "startup": "i15~16",
+      "block": "+5",
+      "hit": "+14c",
+      "counterHit": "+55a",
+      "notes": "* Strong Aerial Tailspin\n* Transition to standing (+1/+10c/+51a) with B\n* 6 chip damage on block",
+      "tags": {
+        "chp": "6"
+      },
+      "transitions": [
+        "LNH"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-DCK.f+2",
+      "video": "File:t8-p2-steve-dck.f+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.f%2B2"
+    },
+    {
+      "id": "steve-dck-f-2-1",
+      "moveNumber": 98,
+      "command": "DCK.f+2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "DCK.f+2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.f+2~1",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ],
+            "stance": "DCK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "17",
+      "startup": "i28~29",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-DCK.f+2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.f%2B2~1"
+    },
+    {
+      "id": "steve-dck-f-3",
+      "moveNumber": 99,
+      "command": "DCK.f+3",
+      "name": "Ducking In",
+      "input": {
+        "notation": "DCK.f+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DCK.f+3",
+            "direction": "f",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "stance": "DCK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Transition to EXD\n* Actionable for 19F\n* Input u+3_4 to r18 cs1~25 LWV after 9F with 10F delay\n* Input d+3_4 to r18 cs1~25 RWV after 9F with 10F delay\n* Input b+3_4 to r10 SWY after 14F with 5F delay \n* Input db to r15 FC with db after 9F with 10F delay\n* WV transition notes:\n* Transition is t38 r18 cs1~18 and actionable for 14F.\n* Can immediately transition into r15 SWY with 14F delay?\n* Can immediately transition into r1 DCK with 14F delay?",
+      "transitions": [
+        "EXD",
+        "EXD"
+      ],
+      "recovery": "6",
+      "wavuId": "Steve-DCK.f+3_4",
+      "video": "File:t8-p2-steve-dck.f+3_4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/DCK.f%2B3"
+    },
+    {
+      "id": "steve-exd-1",
+      "moveNumber": 100,
+      "command": "EXD.1",
+      "name": "Power Fox Hunt",
+      "input": {
+        "notation": "EXD.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "EXD.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "EXD"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i19",
+      "block": "-7",
+      "hit": "+44d (+36)",
+      "counterHit": "+41a (+31)",
+      "notes": "* 8 chip damage on block",
+      "tags": {
+        "chp": "8"
+      },
+      "recovery": "",
+      "wavuId": "Steve-EXD.1",
+      "video": "File:t8-p2-steve-exd.1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/EXD.1"
+    },
+    {
+      "id": "steve-exd-2",
+      "moveNumber": 101,
+      "command": "EXD.2",
+      "name": "Power Skyscraper",
+      "input": {
+        "notation": "EXD.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "EXD.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "EXD"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i19",
+      "block": "-14",
+      "hit": "+61a (+51)",
+      "counterHit": "",
+      "notes": "* 6 chip damage on block",
+      "tags": {
+        "chp": "6"
+      },
+      "recovery": "",
+      "wavuId": "Steve-EXD.2",
+      "video": "File:t8-p2-steve-exd.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/EXD.2"
+    },
+    {
+      "id": "steve-exd-f-2",
+      "moveNumber": 102,
+      "command": "EXD.f+2",
+      "name": "Power Punisher",
+      "input": {
+        "notation": "EXD.f+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "EXD.f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "EXD",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "28",
+      "startup": "i15~16",
+      "block": "+5",
+      "hit": "+56a",
+      "counterHit": "",
+      "notes": "* Strong Aerial Tailspin\n* Transition to standing (+1/+52a) with B\n* 11 chip damage on block",
+      "tags": {
+        "chp": "11"
+      },
+      "transitions": [
+        "LNH"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-EXD.f+2",
+      "video": "File:t8-p2-steve-exd.f+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/EXD.f%2B2"
+    },
+    {
+      "id": "steve-exd-f-2-1",
+      "moveNumber": 103,
+      "command": "EXD.f+2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "EXD.f+2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "EXD.f+2~1",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ],
+            "stance": "EXD",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "17",
+      "startup": "i28~29",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-EXD.f+2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/EXD.f%2B2~1"
+    },
+    {
+      "id": "steve-flk-1",
+      "moveNumber": 104,
+      "command": "FLK.1",
+      "name": "",
+      "input": {
+        "notation": "FLK.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "14",
+      "startup": "i12",
+      "block": "-4",
+      "hit": "+7",
+      "counterHit": "",
+      "notes": "* Transition to r18? FLK with b (-1/+10/+10)\n* Transition to r1? ALB with 3+4 with 2?F delay (+17g/+28g/+28) \n* r18? FLK FC cancel?",
+      "transitions": [
+        "FLK",
+        "ALB"
+      ],
+      "recovery": "23",
+      "wavuId": "Steve-FLK.1",
+      "video": "File:t8-p2-steve-flk.1,1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1"
+    },
+    {
+      "id": "steve-flk-1-1",
+      "moveNumber": 105,
+      "command": "FLK.1,1",
+      "name": "",
+      "input": {
+        "notation": "FLK.1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "14, 8",
+      "startup": "i12, i15",
+      "block": "-9",
+      "hit": "+0",
+      "counterHit": "",
+      "notes": "* Combo from 1st CH with 3F delay\n* Move can be delayed by 3F\n* Jail from 1st block with ?F delay\n* Duckable on block\n* Transition to r18? FLK with b (-4/+5/+5)\n* Transition to r1? ALB with 3+4 (+14g/+23g/+23)\n* r18? FLK FC cancel?",
+      "transitions": [
+        "FLK",
+        "ALB"
+      ],
+      "recovery": "25",
+      "wavuId": "Steve-FLK.1,1",
+      "video": "File:t8-p2-steve-flk.1,1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2C1"
+    },
+    {
+      "id": "steve-flk-1-1-1",
+      "moveNumber": 106,
+      "command": "FLK.1,1,1",
+      "name": "",
+      "input": {
+        "notation": "FLK.1,1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, h",
+      "damage": "14, 8, 8",
+      "startup": "i12, ,i15",
+      "block": "-9",
+      "hit": "+0",
+      "counterHit": "",
+      "notes": "* Combo from 2nd CH with 1F delay\n* Jail from 2nd block with 1F delay\n* Duckable on block\n* Move can be delayed by 1F\n* Transition to r18? FLK with b (-4/+5/+5)\n* Transition to r1? ALB with 3+4 (+14g/+23g/+23)",
+      "transitions": [
+        "FLK",
+        "ALB"
+      ],
+      "recovery": "25",
+      "wavuId": "Steve-FLK.1,1,1",
+      "video": "File:t8-p2-steve-flk.1,1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2C1%2C1"
+    },
+    {
+      "id": "steve-flk-1-1-1-2",
+      "moveNumber": 107,
+      "command": "FLK.1,1,1,2",
+      "name": "Spiteful Combination",
+      "input": {
+        "notation": "FLK.1,1,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, h, m",
+      "damage": "14, 8, 8, 22",
+      "startup": "i12, ,i20~22",
+      "block": "-12",
+      "hit": "+17a (+0)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Combo from 3rd hit\n* Interrupt with i4 from 3rd block",
+      "tags": {
+        "trn": "",
+        "intr": "4"
+      },
+      "recovery": "",
+      "wavuId": "Steve-FLK.1,1,1,2",
+      "video": "File:t8-p2-steve-flk.1,1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2C1%2C1%2C2"
+    },
+    {
+      "id": "steve-flk-1-1-2",
+      "moveNumber": 108,
+      "command": "FLK.1,1,2",
+      "name": "",
+      "input": {
+        "notation": "FLK.1,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "14, 8, 22",
+      "startup": "i12, ,i20~22",
+      "block": "-12",
+      "hit": "+17a (+0)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Combo from 2nd CH\n* Same hit as (FLK.1,1,1),2\n* Interrupt with i3 from 2nd block",
+      "tags": {
+        "trn": "",
+        "intr": "3"
+      },
+      "recovery": "",
+      "wavuId": "Steve-FLK.1,1,2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2C1%2C2"
+    },
+    {
+      "id": "steve-flk-1-1-d-1",
+      "moveNumber": 109,
+      "command": "FLK.1,1,d+1",
+      "name": "",
+      "input": {
+        "notation": "FLK.1,1,d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, h, h",
+      "damage": "14, 8, 23",
+      "startup": "i12, ,i15~17",
+      "block": "+0",
+      "hit": "+18g",
+      "counterHit": "+42a",
+      "notes": "* Balcony Break\n* Combo from 2nd CH with 9F delay\n* Jail from 2nd block with no delay\n* Duckable on block\n* Move can be delayed by 11F\n* Same hit as (FLK.1),d+1",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "23",
+      "wavuId": "Steve-FLK.1,1,d+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2C1%2Cd%2B1"
+    },
+    {
+      "id": "steve-flk-1-1-f-1",
+      "moveNumber": 110,
+      "command": "FLK.1,1,f+1",
+      "name": "",
+      "input": {
+        "notation": "FLK.1,1,f+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "f+1",
+            "direction": "f",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "14, 8, 17",
+      "startup": "i12, ,i15",
+      "block": "-5",
+      "hit": "+0c",
+      "counterHit": "+10d",
+      "notes": "* Spike\n* Combo from 2nd CH with 9F delay\n* Jail from 2nd block with no delay\n* Move can be delayed by 11F\n* Same hit as (FLK.1),f+1",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-FLK.1,1,f+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2C1%2Cf%2B1"
+    },
+    {
+      "id": "steve-flk-1-2",
+      "moveNumber": 111,
+      "command": "FLK.1,2",
+      "name": "",
+      "input": {
+        "notation": "FLK.1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, m",
+      "damage": "14, 22",
+      "startup": "i12, i20~22",
+      "block": "-12",
+      "hit": "+17a (+0)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Combo from 1st CH\n* Same hit as (FLK.1,1,1),2",
+      "tags": {
+        "trn": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-FLK.1,2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2C2"
+    },
+    {
+      "id": "steve-flk-1-d-1",
+      "moveNumber": 112,
+      "command": "FLK.1,d+1",
+      "name": "Power Hook Combo",
+      "input": {
+        "notation": "FLK.1,d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "14, 23",
+      "startup": "i12, i15~17",
+      "block": "+0",
+      "hit": "+18g",
+      "counterHit": "+42a",
+      "notes": "* Balcony Break\n* Combo from 1st CH with 14F delay\n* Jail from 1st block with ?F delay (crouch assist bufferable)\n* Duckable on block\n* Move can be delayed by 14F",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "23",
+      "wavuId": "Steve-FLK.1,d+1",
+      "video": "File:t8-p2-steve-flk.1,d+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2Cd%2B1"
+    },
+    {
+      "id": "steve-flk-1-f-1",
+      "moveNumber": 113,
+      "command": "FLK.1,f+1",
+      "name": "Tempest Combo",
+      "input": {
+        "notation": "FLK.1,f+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          },
+          {
+            "id": "step-2",
+            "notation": "f+1",
+            "direction": "f",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h, m",
+      "damage": "14, 17",
+      "startup": "i12, i15",
+      "block": "-5",
+      "hit": "+0c",
+      "counterHit": "+10d",
+      "notes": "* Spike\n* Combo from 1st CH with 14F delay\n* Jail from 1st block with 3F delay\n* Move can be delayed by 14F",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-FLK.1,f+1",
+      "video": "File:t8-p2-steve-flk.1,f+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2Cf%2B1"
+    },
+    {
+      "id": "steve-flk-2",
+      "moveNumber": 114,
+      "command": "FLK.2",
+      "name": "Fly Swatter",
+      "input": {
+        "notation": "FLK.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "FLK"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i18~19",
+      "block": "-5c",
+      "hit": "+7d",
+      "counterHit": "+42a",
+      "notes": "* Spike\n* 6 chip damage on block",
+      "tags": {
+        "spk": "",
+        "chp": "6"
+      },
+      "recovery": "",
+      "wavuId": "Steve-FLK.2",
+      "video": "File:t8-p2-steve-flk.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.2"
+    },
+    {
+      "id": "steve-flk-b-2",
+      "moveNumber": 115,
+      "command": "FLK.b+2",
+      "name": "British Lancer",
+      "input": {
+        "notation": "FLK.b+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "FLK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "21",
+      "startup": "i14~15",
+      "block": "-9",
+      "hit": "+35d (+27)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Balcony Break\n* +0 frame advantage and 8 chip damage on block after absorbing an attack in power crush state\n* Power crush 8~13",
+      "tags": {
+        "trn": "",
+        "bbr": "",
+        "pc": "8~13"
+      },
+      "recovery": "",
+      "wavuId": "Steve-FLK.b+2",
+      "video": "File:t8-p2-steve-flk.b+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.b%2B2"
+    },
+    {
+      "id": "steve-flk-u-2",
+      "moveNumber": 116,
+      "command": "FLK.u+2",
+      "name": "Dreadnought Uppercut",
+      "input": {
+        "notation": "FLK.u+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.u+2",
+            "direction": "u",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "FLK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "14",
+      "startup": "i17~19",
+      "block": "-15",
+      "hit": "+34a (+24)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Low crush 12~32",
+      "tags": {
+        "trn": "",
+        "js": "12~32"
+      },
+      "recovery": "34",
+      "wavuId": "Steve-FLK.u+2",
+      "video": "File:t8-p2-steve-pab.uf+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.u%2B2"
+    },
+    {
+      "id": "steve-lnh-1",
+      "moveNumber": 117,
+      "command": "LNH.1",
+      "name": "Vigilant Blow",
+      "input": {
+        "notation": "LNH.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LNH.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "LNH"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i14-15",
+      "block": "-9",
+      "hit": "+15g",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Heat Engager\n\n* Heat Dash +5, +43d (+35)\n\n* Homing\n* Transition to r18 FLK (-3/+21g) with B",
+      "tags": {
+        "bbr": "",
+        "he": "",
+        "hom": ""
+      },
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "27",
+      "wavuId": "Steve-LNH.1",
+      "video": "File:t8-p2-steve-lnh.1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LNH.1"
+    },
+    {
+      "id": "steve-lnh-2",
+      "moveNumber": 118,
+      "command": "LNH.2",
+      "name": "Bloodhound",
+      "input": {
+        "notation": "LNH.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LNH.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "LNH"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "22",
+      "startup": "i16-17",
+      "block": "-13",
+      "hit": "+61a (+51)",
+      "counterHit": "",
+      "notes": "* Tornado",
+      "tags": {
+        "trn": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-LNH.2",
+      "video": "File:t8-p2-steve-lnh.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LNH.2"
+    },
+    {
+      "id": "steve-lnh-1-2",
+      "moveNumber": 119,
+      "command": "LNH.1+2",
+      "name": "Swingfire Advance",
+      "input": {
+        "notation": "LNH.1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LNH.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "LNH",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "24",
+      "startup": "i18-19",
+      "block": "+12",
+      "hit": "+51a (+31)",
+      "counterHit": "",
+      "notes": "* Guard Break\n* Reversal Break\n* Balcony Break\n* 9 chip damage on block",
+      "tags": {
+        "rbr": "",
+        "bbr": "",
+        "chp": "9"
+      },
+      "recovery": "42?",
+      "wavuId": "Steve-LNH.1+2",
+      "video": "File:t8-p2-steve-lnh.1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LNH.1%2B2"
+    },
+    {
+      "id": "steve-lwv-1",
+      "moveNumber": 120,
+      "command": "LWV.1",
+      "name": "",
+      "input": {
+        "notation": "LWV.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "14",
+      "startup": "i14",
+      "block": "-10",
+      "hit": "+1",
+      "counterHit": "",
+      "notes": "* Input b to r18? FLK (-3/+8/+8)",
+      "recovery": "",
+      "wavuId": "Steve-LWV.1",
+      "video": "File:t8-p2-steve-lwv.1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.1"
+    },
+    {
+      "id": "steve-lwv-1-1",
+      "moveNumber": 121,
+      "command": "LWV.1,1",
+      "name": "Double Stinger",
+      "input": {
+        "notation": "LWV.1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "14, 22",
+      "startup": "i14, i24~26",
+      "block": "-13",
+      "hit": "+28a (+19)",
+      "counterHit": "",
+      "notes": "* Strong Aerial Tailspin\n* Balcony Break\n* Combo from 1st hit with 5F delay\n* Interrupt with i4 from 1st block\n* Move can be delayed by 10F",
+      "tags": {
+        "bbr": "",
+        "intr": "4"
+      },
+      "recovery": "",
+      "wavuId": "Steve-LWV.1,1",
+      "video": "File:t8-p2-steve-lwv.1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.1%2C1"
+    },
+    {
+      "id": "steve-lwv-1-2",
+      "moveNumber": 122,
+      "command": "LWV.1,2",
+      "name": "Bee Sting Combo",
+      "input": {
+        "notation": "LWV.1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "14, 14",
+      "startup": "i14, i22~23",
+      "block": "+3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Strong Aerial Tailspin\n* Homing\n* Combo from 1st hit with 7F delay\n* Interrupt with i2 from 1st block\n* Move can be delayed by 10F\n* Transition to LNH\n* Input b to cancel LNH at r34? (-1/+4/+4)",
+      "tags": {
+        "hom": "",
+        "intr": "2"
+      },
+      "transitions": [
+        "LNH",
+        "LNH"
+      ],
+      "recovery": "30?",
+      "wavuId": "Steve-LWV.1,2",
+      "video": "File:t8-p2-steve-lwv.1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.1%2C2"
+    },
+    {
+      "id": "steve-lwv-1-2-1",
+      "moveNumber": 123,
+      "command": "LWV.1,2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "LWV.1,2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "2~1",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "14, 17",
+      "startup": "i14, i30~31",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "* Input 1 at frame 17 of LWV.1,2\n* Interrupt with i15 from 1st block\n* Interrupt with i4 from 1st hit\n* Whiffs vs SWL from 1st block (must perform delayed sidewalk by performing SSL -> SWL)",
+      "tags": {
+        "stp": "SWL",
+        "intr": "15"
+      },
+      "recovery": "",
+      "wavuId": "Steve-LWV.1,2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.1%2C2~1"
+    },
+    {
+      "id": "steve-lwv-1-f-1",
+      "moveNumber": 124,
+      "command": "LWV.1,f+1",
+      "name": "",
+      "input": {
+        "notation": "LWV.1,f+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "f+1",
+            "direction": "f",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "14, 9",
+      "startup": "i14, i17",
+      "block": "-3",
+      "hit": "+3",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 10F delay\n* Jail from 1st block with 1F delay\n* Move can be delayed by 10F",
+      "recovery": "",
+      "wavuId": "Steve-LWV.1,f+1",
+      "video": "File:t8-p2-steve-lwv.1,f+1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.1%2Cf%2B1"
+    },
+    {
+      "id": "steve-lwv-1-f-1-1",
+      "moveNumber": 125,
+      "command": "LWV.1,f+1,1",
+      "name": "Centurion Rush",
+      "input": {
+        "notation": "LWV.1,f+1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "f+1",
+            "direction": "f",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m, h",
+      "damage": "14, 9, 8",
+      "startup": "i14, ,i16",
+      "block": "+3",
+      "hit": "+7",
+      "counterHit": "+68a",
+      "notes": "* Combo from 1st or 2nd hit\n* Transition to r14? FLK with b (+4/+8/+69a)\n* r14? FLK FC cancel?\n* Move cannot be interrupted",
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "18?",
+      "wavuId": "Steve-LWV.1,f+1,1",
+      "video": "File:t8-p2-steve-lwv.1,f+1,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.1%2Cf%2B1%2C1"
+    },
+    {
+      "id": "steve-lwv-2",
+      "moveNumber": 126,
+      "command": "LWV.2",
+      "name": "",
+      "input": {
+        "notation": "LWV.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "13",
+      "startup": "i14~16",
+      "block": "-5",
+      "hit": "+4",
+      "counterHit": "",
+      "notes": "* Transition to r10? PAB with f (-1/+8)\n* r10? PAB FC cancel?",
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-LWV.2",
+      "video": "File:t8-p2-steve-lwv.2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.2"
+    },
+    {
+      "id": "steve-lwv-2-1",
+      "moveNumber": 127,
+      "command": "LWV.2,1",
+      "name": "Right Shoulder Rush > Billy Club",
+      "input": {
+        "notation": "LWV.2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "LWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "13, 21",
+      "startup": "i14~16, i19",
+      "block": "-8",
+      "hit": "+4c",
+      "counterHit": "+7d",
+      "notes": "* Spike\n* Combo from 1st CH with 5F delay\n* Interrupt with i2 from 1st block\n* Move can be delayed by 11F",
+      "tags": {
+        "spk": "",
+        "intr": "2"
+      },
+      "recovery": "",
+      "wavuId": "Steve-LWV.2,1",
+      "video": "File:t8-p2-steve-lwv.2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.2%2C1"
+    },
+    {
+      "id": "steve-lwv-1-2",
+      "moveNumber": 128,
+      "command": "LWV.1+2",
+      "name": "Nemesis Hook",
+      "input": {
+        "notation": "LWV.1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "LWV.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "LWV",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "20",
+      "startup": "i14",
+      "block": "-9",
+      "hit": "+8",
+      "counterHit": "+35d (+27)",
+      "notes": "* Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-LWV.1+2",
+      "video": "File:t8-p2-steve-lwv.1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/LWV.1%2B2"
+    },
+    {
+      "id": "steve-otg-d-1-2",
+      "moveNumber": 129,
+      "command": "OTG.d+1+2",
+      "name": "Cheapshot",
+      "input": {
+        "notation": "OTG.d+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "OTG.d+1+2",
+            "direction": "d",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "OTG",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "16",
+      "startup": "i17",
+      "block": "-11c",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "* Recovers in crouch\n* +0d (-8) on grounded hit",
+      "recovery": "30",
+      "wavuId": "Steve-OTG.d+1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/OTG.d%2B1%2B2"
+    },
+    {
+      "id": "steve-pab-1",
+      "moveNumber": 130,
+      "command": "PAB.1",
+      "name": "",
+      "input": {
+        "notation": "PAB.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB"
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "10",
+      "startup": "i12~13",
+      "block": "-2",
+      "hit": "+9",
+      "counterHit": "",
+      "notes": "",
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.1",
+      "video": "File:t8-p2-steve-pab.1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.1"
+    },
+    {
+      "id": "steve-pab-1-2",
+      "moveNumber": 131,
+      "command": "PAB.1,2",
+      "name": "",
+      "input": {
+        "notation": "PAB.1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB"
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "10, 14",
+      "startup": "i12~13, i15~16",
+      "block": "+0",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Jail from 1st block",
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.1,2",
+      "video": "File:t8-p2-steve-pab.1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.1%2C2"
+    },
+    {
+      "id": "steve-pab-1-2-1",
+      "moveNumber": 132,
+      "command": "PAB.1,2,1",
+      "name": "Albion Combination",
+      "input": {
+        "notation": "PAB.1,2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB"
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "10, 14, 21",
+      "startup": "i12~13, ,i18~20",
+      "block": "-13",
+      "hit": "+8c",
+      "counterHit": "+44a",
+      "notes": "* Spike\n* Combo from 2nd CH with 8F delay\n* Jail from 1st block with no delay\n* Move can be delayed by 10F",
+      "tags": {
+        "spk": ""
+      },
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.1,2,1",
+      "video": "File:t8-p2-steve-pab.1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.1%2C2%2C1"
+    },
+    {
+      "id": "steve-pab-2",
+      "moveNumber": 133,
+      "command": "PAB.2",
+      "name": "Spite Hook",
+      "input": {
+        "notation": "PAB.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB"
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "19",
+      "startup": "i14",
+      "block": "+5",
+      "hit": "+14c",
+      "counterHit": "",
+      "notes": "* Homing\n* Transition to standing with B (+1/+10c)\n* Punch parry\n** +0d and 25 damage on a successful parry\n* 5 chip damage on block\n* Parry state 7?-13",
+      "tags": {
+        "hom": "",
+        "chp": "5",
+        "ps": "7?-13"
+      },
+      "transitions": [
+        "LNH"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.2",
+      "video": "File:t8-p2-steve-pab.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.2"
+    },
+    {
+      "id": "steve-pab-2-1",
+      "moveNumber": 134,
+      "command": "PAB.2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "PAB.2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.2~1",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ],
+            "stance": "PAB"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "17",
+      "startup": "i27~28",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-PAB.2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.2~1"
+    },
+    {
+      "id": "steve-pab-b-1",
+      "moveNumber": 135,
+      "command": "PAB.b+1",
+      "name": "",
+      "input": {
+        "notation": "PAB.b+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "15",
+      "startup": "i17~18",
+      "block": "-19",
+      "hit": "-6",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Steve-PAB.b+1",
+      "video": "File:t8-p2-steve-pab.b+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.b%2B1"
+    },
+    {
+      "id": "steve-pab-b-1-1",
+      "moveNumber": 136,
+      "command": "PAB.b+1,1",
+      "name": "",
+      "input": {
+        "notation": "PAB.b+1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "15, 10",
+      "startup": "i17~18, i18~19",
+      "block": "-7",
+      "hit": "-1",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 11F delay\n* Move cannot be interrupted\n* Move can be delayed by 13F",
+      "recovery": "25?",
+      "wavuId": "Steve-PAB.b+1,1",
+      "video": "File:t8-p2-steve-pab.b+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.b%2B1%2C1"
+    },
+    {
+      "id": "steve-pab-b-1-1-2",
+      "moveNumber": 137,
+      "command": "PAB.b+1,1,2",
+      "name": "",
+      "input": {
+        "notation": "PAB.b+1,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h, m",
+      "damage": "15, 10, 12",
+      "startup": "i17~18, ,i18~20",
+      "block": "-11",
+      "hit": "-5",
+      "counterHit": "",
+      "notes": "* Combo from 2nd CH with 4F delay\n* Move cannot be interrupted\n* Move can be delayed by 10F",
+      "recovery": "",
+      "wavuId": "Steve-PAB.b+1,1,2",
+      "video": "File:t8-p2-steve-pab.b+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.b%2B1%2C1%2C2"
+    },
+    {
+      "id": "steve-pab-b-1-1-2-1",
+      "moveNumber": 138,
+      "command": "PAB.b+1,1,2,1",
+      "name": "Lancaster Combination",
+      "input": {
+        "notation": "PAB.b+1,1,2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h, m, m",
+      "damage": "15, 10, 12, 21",
+      "startup": "i17~18, ,i21",
+      "block": "-10",
+      "hit": "+16a (+7)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Combo from 3rd hit\n* Jails attack inputs from 3rd block\n* Transition to r18? FLK with b (-3/+23a (+14))\n** r18? FLK FC cancel?",
+      "tags": {
+        "bbr": ""
+      },
+      "transitions": [
+        "FLK"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.b+1,1,2,1",
+      "video": "File:t8-p2-steve-pab.b+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.b%2B1%2C1%2C2%2C1"
+    },
+    {
+      "id": "steve-pab-b-2",
+      "moveNumber": 139,
+      "command": "PAB.b+2",
+      "name": "Swaying Hook",
+      "input": {
+        "notation": "PAB.b+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "25",
+      "startup": "i28~29",
+      "block": "-13",
+      "hit": "+11a (+2)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Backswing Blow",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-PAB.b+2",
+      "video": "File:t8-p2-steve-pab.b+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.b%2B2"
+    },
+    {
+      "id": "steve-pab-df-1",
+      "moveNumber": 140,
+      "command": "PAB.df+1",
+      "name": "",
+      "input": {
+        "notation": "PAB.df+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "12",
+      "startup": "i15~16",
+      "block": "-9",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "",
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.df+1",
+      "video": "File:t8-p2-steve-pab.df+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.df%2B1"
+    },
+    {
+      "id": "steve-pab-df-1-1",
+      "moveNumber": 141,
+      "command": "PAB.df+1,1",
+      "name": "",
+      "input": {
+        "notation": "PAB.df+1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "12, 14",
+      "startup": "i15~16, i19~20",
+      "block": "-10",
+      "hit": "+1",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 7F delay\n* Interrupt with i2 from 1st block\n* Move can be delayed by 12f",
+      "tags": {
+        "intr": "2"
+      },
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.df+1,1",
+      "video": "File:t8-p2-steve-pab.df+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.df%2B1%2C1"
+    },
+    {
+      "id": "steve-pab-df-1-1-2",
+      "moveNumber": 142,
+      "command": "PAB.df+1,1,2",
+      "name": "",
+      "input": {
+        "notation": "PAB.df+1,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m, m",
+      "damage": "12, 14, 12",
+      "startup": "i15~16, ,i22",
+      "block": "-11",
+      "hit": "-3",
+      "counterHit": "",
+      "notes": "* Combo from 2nd CH with 5F delay\n* Interrupt with i4 from 2nd block\n* Whiffs vs SSR, SWR from 2nd block\n* Move can be delayed by 10F",
+      "tags": {
+        "stp": "SSR",
+        "intr": "4"
+      },
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.df+1,1,2",
+      "video": "File:t8-p2-steve-pab.df+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.df%2B1%2C1%2C2"
+    },
+    {
+      "id": "steve-pab-df-1-1-2-1",
+      "moveNumber": 143,
+      "command": "PAB.df+1,1,2,1",
+      "name": "Argos Rush",
+      "input": {
+        "notation": "PAB.df+1,1,2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m, m, m",
+      "damage": "12, 14, 12, 20",
+      "startup": "i15~16, ,i16",
+      "block": "-13",
+      "hit": "+17d",
+      "counterHit": "",
+      "notes": "* Spike\n* Combo from 3rd hit with 2F delay\n* Jail from 3rd block with no delay\n* Move can be delayed by 2F",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-PAB.df+1,1,2,1",
+      "video": "File:t8-p2-steve-pab.df+1,1,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.df%2B1%2C1%2C2%2C1"
+    },
+    {
+      "id": "steve-pab-df-1-2",
+      "moveNumber": 144,
+      "command": "PAB.df+1,2",
+      "name": "Cross Cut",
+      "input": {
+        "notation": "PAB.df+1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "12, 20",
+      "startup": "i15~16, i17-18",
+      "block": "+3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Strong Aerial Tailspin\n* Homing\n* Combo from 1st hit with 8F delay\n* Transition to LNH\n* Transition to standing with B (-1/+4)",
+      "tags": {
+        "hom": ""
+      },
+      "transitions": [
+        "LNH",
+        "LNH"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.df+1,2",
+      "video": "File:t8-p2-steve-pab.df+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.df%2B1%2C2"
+    },
+    {
+      "id": "steve-pab-df-1-2-1",
+      "moveNumber": 145,
+      "command": "PAB.df+1,2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "PAB.df+1,2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2~1",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "12, 17",
+      "startup": "i15~16, i30~31",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "Move cannot be interrupted",
+      "recovery": "",
+      "wavuId": "Steve-PAB.df+1,2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.df%2B1%2C2~1"
+    },
+    {
+      "id": "steve-pab-df-2",
+      "moveNumber": 146,
+      "command": "PAB.df+2",
+      "name": "Cutting Elbow",
+      "input": {
+        "notation": "PAB.df+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.df+2",
+            "direction": "df",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "16",
+      "startup": "i16~17",
+      "block": "-10",
+      "hit": "+31a (+21)",
+      "counterHit": "",
+      "notes": "* Elbow",
+      "tags": {
+        "elb": ""
+      },
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.df+2",
+      "video": "File:t8-p2-steve-pab.df+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.df%2B2"
+    },
+    {
+      "id": "steve-pab-d-1",
+      "moveNumber": 147,
+      "command": "PAB.d+1",
+      "name": "Patella Smash",
+      "input": {
+        "notation": "PAB.d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "11",
+      "startup": "i15~16",
+      "block": "-12",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "* Alternate input: FC df1\n* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.d+1",
+      "video": "File:t8-p2-steve-pab.d+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.d%2B1"
+    },
+    {
+      "id": "steve-pab-d-2",
+      "moveNumber": 148,
+      "command": "PAB.d+2",
+      "name": "Knuckle Plow",
+      "input": {
+        "notation": "PAB.d+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "25",
+      "startup": "i28~29",
+      "block": "-12",
+      "hit": "+7",
+      "counterHit": "+32a",
+      "notes": "* Cancel into FC with DB\n* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.d+2",
+      "video": "File:t8-p2-steve-pab.d+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.d%2B2"
+    },
+    {
+      "id": "steve-pab-f-2",
+      "moveNumber": 149,
+      "command": "PAB.f+2",
+      "name": "",
+      "input": {
+        "notation": "PAB.f+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "18",
+      "startup": "i18~19",
+      "block": "-13",
+      "hit": "+31a (+16)",
+      "counterHit": "",
+      "notes": "",
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-PAB.f+2",
+      "video": "File:t8-p2-steve-pab.f+2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.f%2B2"
+    },
+    {
+      "id": "steve-pab-f-2-1",
+      "moveNumber": 150,
+      "command": "PAB.f+2,1",
+      "name": "Straight Punch Combination",
+      "input": {
+        "notation": "PAB.f+2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "18, 24",
+      "startup": "i18~19, i34~35",
+      "block": "+1",
+      "hit": "+24a (+14)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Combo from 1st hit\n* Interrupt with i15 from 1st block",
+      "tags": {
+        "bbr": "",
+        "intr": "15"
+      },
+      "recovery": "",
+      "wavuId": "Steve-PAB.f+2,1",
+      "video": "File:t8-p2-steve-pab.f+2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.f%2B2%2C1"
+    },
+    {
+      "id": "steve-pab-f-1-2",
+      "moveNumber": 151,
+      "command": "PAB.f+1+2",
+      "name": "Nimrod Combination",
+      "input": {
+        "notation": "PAB.f+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.f+1+2",
+            "direction": "f",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h,h",
+      "damage": "12,23",
+      "startup": "i12, i15~16",
+      "block": "-5",
+      "hit": "+24a (+15)",
+      "counterHit": "",
+      "notes": "* Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-PAB.f+1+2",
+      "video": "File:t8-p2-steve-pab.f+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.f%2B1%2B2"
+    },
+    {
+      "id": "steve-pab-uf-2",
+      "moveNumber": 152,
+      "command": "PAB.uf+2",
+      "name": "Dreadnought Uppercut",
+      "input": {
+        "notation": "PAB.uf+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.uf+2",
+            "direction": "uf",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "23",
+      "startup": "i17~19",
+      "block": "-15",
+      "hit": "+34a (+24)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Low crush 9~",
+      "tags": {
+        "trn": "",
+        "js": "9~"
+      },
+      "recovery": "34",
+      "wavuId": "Steve-PAB.uf+2",
+      "video": "File:t8-p2-steve-pab.uf+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.uf%2B2"
+    },
+    {
+      "id": "steve-rwv-1",
+      "moveNumber": 153,
+      "command": "RWV.1",
+      "name": "",
+      "input": {
+        "notation": "RWV.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "RWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "RWV"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "13",
+      "startup": "i14~16",
+      "block": "-5~-3",
+      "hit": "+4~+6",
+      "counterHit": "",
+      "notes": "* Transition to r10? PAB with f (-1~+1/+8~+10)\n* r10? PAB FC cancel?",
+      "transitions": [
+        "PAB"
+      ],
+      "recovery": "",
+      "wavuId": "Steve-RWV.1",
+      "video": "File:t8-p2-steve-rwv.1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/RWV.1"
+    },
+    {
+      "id": "steve-rwv-1-2",
+      "moveNumber": 154,
+      "command": "RWV.1,2",
+      "name": "Hawk Swoop Combo",
+      "input": {
+        "notation": "RWV.1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "RWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "RWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "13, 17",
+      "startup": "i14~16, i22~23",
+      "block": "+3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Strong Aerial Tailspin\n* Homing\n* Combo from 1st hit with 2F delay\n* Interrupt with i5 from 1st block\n* Move can be delayed by 11F\n* Transition into LNH\n* Input b to cancel LNH at r34? (-1/+4/+4)",
+      "tags": {
+        "hom": "",
+        "intr": "5"
+      },
+      "transitions": [
+        "LNH"
+      ],
+      "recovery": "30?",
+      "wavuId": "Steve-RWV.1,2",
+      "video": "File:t8-p2-steve-rwv.1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/RWV.1%2C2"
+    },
+    {
+      "id": "steve-rwv-1-2-1",
+      "moveNumber": 155,
+      "command": "RWV.1,2~1",
+      "name": "Swindler",
+      "input": {
+        "notation": "RWV.1,2~1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "RWV.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "RWV"
+          },
+          {
+            "id": "step-2",
+            "notation": "2~1",
+            "buttons": [
+              "2"
+            ],
+            "hold": "1",
+            "holds": [
+              "1"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "13, 17",
+      "startup": "i14~16, i30~31",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "+63a",
+      "notes": "* Input 1 at frame 17 of RWV.1,2\n* Interrupt with i18 from 1st block\n* Interrupt with i9 from 1st hit\n* Whiffs vs SSL, SWL from 1st block",
+      "tags": {
+        "stp": "SSL",
+        "intr": "18"
+      },
+      "recovery": "",
+      "wavuId": "Steve-RWV.1,2~1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/RWV.1%2C2~1"
+    },
+    {
+      "id": "steve-rwv-2",
+      "moveNumber": 156,
+      "command": "RWV.2",
+      "name": "Gut Drill",
+      "input": {
+        "notation": "RWV.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "RWV.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "RWV"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "22",
+      "startup": "i14",
+      "block": "-13",
+      "hit": "+10a (+1)",
+      "counterHit": "+31a (+5)",
+      "notes": "*\nBalcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Steve-RWV.2",
+      "video": "File:t8-p2-steve-rwv.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/RWV.2"
+    },
+    {
+      "id": "steve-swy-1",
+      "moveNumber": 157,
+      "command": "SWY.1",
+      "name": "Billy Club",
+      "input": {
+        "notation": "SWY.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SWY.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "SWY"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "26",
+      "startup": "i16~17",
+      "block": "-1c~+0c",
+      "hit": "+14c~+15c",
+      "counterHit": "",
+      "notes": "* Can be +15c at farther ranges\n* 10 chip damage on block",
+      "tags": {
+        "chp": "10"
+      },
+      "recovery": "",
+      "wavuId": "Steve-SWY.1",
+      "video": "File:t8-p2-steve-swy.1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/SWY.1"
+    },
+    {
+      "id": "steve-swy-2",
+      "moveNumber": 158,
+      "command": "SWY.2",
+      "name": "Snake Charmer",
+      "input": {
+        "notation": "SWY.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SWY.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "SWY"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "30",
+      "startup": "i17~18",
+      "block": "-18",
+      "hit": "+36a",
+      "counterHit": "",
+      "notes": "* High crush 1~",
+      "tags": {
+        "cs": "1~"
+      },
+      "recovery": "",
+      "wavuId": "Steve-SWY.2",
+      "video": "File:t8-p2-steve-swy.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/SWY.2"
+    },
+    {
+      "id": "steve-1-3",
+      "moveNumber": 159,
+      "command": "1+3",
+      "name": "Gut Wrencher",
+      "input": {
+        "notation": "1+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1+3",
+            "buttons": [
+              "1",
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "t",
+      "damage": "35",
+      "startup": "i12~14",
+      "block": "-6",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Homing\n* Throw break 1 or 2\n* Opponent left FUFA",
+      "tags": {
+        "hom": ""
+      },
+      "recovery": "31",
+      "wavuId": "Steve-1+3",
+      "video": "File:t8-p2-steve-1+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/1%2B3"
+    },
+    {
+      "id": "steve-2-4",
+      "moveNumber": 160,
+      "command": "2+4",
+      "name": "Brain Pulverizer",
+      "input": {
+        "notation": "2+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2+4",
+            "buttons": [
+              "2",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "t",
+      "damage": "35",
+      "startup": "i12~14",
+      "block": "-3",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "*\nHoming\n* Floor Break\n* Throw break 1 or 2\n* Sideswitch\n* Opponent left FDFT",
+      "tags": {
+        "hom": "",
+        "fbr": ""
+      },
+      "recovery": "31",
+      "wavuId": "Steve-2+4",
+      "video": "File:t8-p2-steve-2+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/2%2B4"
+    },
+    {
+      "id": "steve-back-throw",
+      "moveNumber": 161,
+      "command": "Back throw",
+      "name": "Schoolyard Bully",
+      "input": {
+        "notation": "Back throw",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "Back throw",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "t",
+      "damage": "55",
+      "startup": "",
+      "block": "",
+      "hit": "+5d",
+      "counterHit": "",
+      "notes": "* Unbreakable\n* Sideswitch\n* Opponent left FUFT",
+      "recovery": "",
+      "wavuId": "Steve-Back throw",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/Back%20throw"
+    },
+    {
+      "id": "steve-flk-1-2",
+      "moveNumber": 162,
+      "command": "FLK.1+2",
+      "name": "Griffin Throw",
+      "input": {
+        "notation": "FLK.1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FLK.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "FLK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th",
+      "damage": "40",
+      "startup": "i12~14",
+      "block": "-6",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* 1+2 for throw break",
+      "recovery": "",
+      "wavuId": "Steve-FLK.1+2",
+      "video": "File:t8-p2-steve-flk.1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/FLK.1%2B2"
+    },
+    {
+      "id": "steve-left-throw",
+      "moveNumber": 163,
+      "command": "Left throw",
+      "name": "Choke Slam",
+      "input": {
+        "notation": "Left throw",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "Left throw",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "t",
+      "damage": "40",
+      "startup": "",
+      "block": "-3",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Throw break 1\n* Opponent left FUFR?",
+      "recovery": "",
+      "wavuId": "Steve-Left throw",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/Left%20throw"
+    },
+    {
+      "id": "steve-pab-1-2",
+      "moveNumber": 164,
+      "command": "PAB.1+2",
+      "name": "Ten Count",
+      "input": {
+        "notation": "PAB.1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "PAB.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "PAB",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th",
+      "damage": "45",
+      "startup": "i11",
+      "block": "0",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* 1+2 for throw break",
+      "recovery": "",
+      "wavuId": "Steve-PAB.1+2",
+      "video": "File:t8-p2-steve-pab.1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/PAB.1%2B2"
+    },
+    {
+      "id": "steve-right-throw",
+      "moveNumber": 165,
+      "command": "Right throw",
+      "name": "Throw Down",
+      "input": {
+        "notation": "Right throw",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "Right throw",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "t",
+      "damage": "40",
+      "startup": "",
+      "block": "-3",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Throw break 2\n* Opponent left FUFL?",
+      "recovery": "",
+      "wavuId": "Steve-Right throw",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/Right%20throw"
+    },
+    {
+      "id": "steve-swy-1-2",
+      "moveNumber": 166,
+      "command": "SWY.1+2",
+      "name": "Position Change",
+      "input": {
+        "notation": "SWY.1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SWY.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "SWY",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th",
+      "damage": "",
+      "startup": "i10~15",
+      "block": "-2",
+      "hit": "+1 / +10~17wc",
+      "counterHit": "",
+      "notes": "* 3 damage on wall crush\n* +10 when opponent hits the wall, if the throw is successful\n* Frame advantage on wall crush increases up to +17 the further the opponent is from the wall\n* Throw break 1+2\n* 10F throw break window for NH and CH SWY.1+2",
+      "recovery": "",
+      "wavuId": "Steve-SWY.1+2",
+      "video": "File:t8-p2-steve-swy.1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/SWY.1%2B2"
+    },
+    {
+      "id": "steve-swy-1-2-b",
+      "moveNumber": 167,
+      "command": "SWY.1+2~b",
+      "name": "",
+      "input": {
+        "notation": "SWY.1+2~b",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SWY.1+2~b",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "hold": "b",
+            "holds": [
+              "b"
+            ],
+            "stance": "SWY",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th",
+      "damage": "",
+      "startup": "i10~15",
+      "block": "-2",
+      "hit": "+1 / +13~23?wc",
+      "counterHit": "",
+      "notes": "* 3 damage on wall crush\n* +13 when opponent hits the wall after being rotated by < 90 degrees\n* +17 when opponent hits the wall after being rotated by > 90 degrees\n* +23? when opponent hits the wall after being rotated by 180 degrees?\n* Frame advantage on wall crush increases up to +23? the further the opponent is from the wall\n* Throw break 1+2\n* 14F? throw break window for NH and CH SWY.1+2",
+      "recovery": "",
+      "wavuId": "Steve-SWY.1+2~b_u_d",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/SWY.1%2B2~b"
+    },
+    {
+      "id": "steve-tfa-1",
+      "moveNumber": 168,
+      "command": "TFA.1",
+      "name": "Dominion Rush",
+      "input": {
+        "notation": "TFA.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "TFA.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "TFA"
+          }
+        ]
+      },
+      "hitLevel": "th",
+      "damage": "15",
+      "startup": "",
+      "block": "+0",
+      "hit": "+14",
+      "counterHit": "",
+      "notes": "* Press 1 for throw break\n* 15F throw break window\n* 10F throw break window on CH\n* Consumes 240F of remaining heat time on successful throw\n* Consumes 120F of Heat time on break",
+      "recovery": "",
+      "wavuId": "Steve-H.EXDThrow.1",
+      "video": "File:t8-p2-steve-h.exdthrow.1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/TFA.1"
+    },
+    {
+      "id": "steve-tfa-2",
+      "moveNumber": 169,
+      "command": "TFA.2",
+      "name": "Debutante Ball",
+      "input": {
+        "notation": "TFA.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "TFA.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "TFA"
+          }
+        ]
+      },
+      "hitLevel": "th",
+      "damage": "50 (60)",
+      "startup": "",
+      "block": "+0",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Press 2 for throw break\n* 15F throw break window\n* 1F throw break window on CH (bug)\n* Consumes 480F of remaining heat time on successful throw\n* Consumes 240F of Heat time on break\n* 60 damage on wall splat",
+      "recovery": "",
+      "wavuId": "Steve-H.EXDThrow.2",
+      "video": "File:t8-p2-steve-h.exdthrow.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/TFA.2"
+    },
+    {
+      "id": "steve-qcb-2-4",
+      "moveNumber": 170,
+      "command": "qcb+2+4",
+      "name": "Spinning Elbow Drop",
+      "input": {
+        "notation": "qcb+2+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "qcb+2+4",
+            "buttons": [
+              "2",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "t",
+      "damage": "40",
+      "startup": "i12~14",
+      "block": "-2",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* 2 Throw break\n* Opponent left FUFA",
+      "recovery": "25",
+      "wavuId": "Steve-qcb+2+4",
+      "video": "File:t8-p2-steve-qcb+2+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/qcb%2B2%2B4"
+    },
+    {
+      "id": "steve-uf-1-2",
+      "moveNumber": 171,
+      "command": "uf+1+2",
+      "name": "Armlock Throw",
+      "input": {
+        "notation": "uf+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+1+2",
+            "direction": "uf",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "t",
+      "damage": "40",
+      "startup": "i12~13",
+      "block": "+0",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* 1+2 Throw break\n* Sideswitch\n* Opponent left FUFA",
+      "recovery": "26",
+      "wavuId": "Steve-uf+1+2",
+      "video": "File:t8-p2-steve-uf+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/steve/uf%2B1%2B2"
+    }
+  ]
+}

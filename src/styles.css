@@ -15,8 +15,8 @@ body {
   min-width: 320px;
   min-height: 100vh;
   background:
-    radial-gradient(circle at 12% 4%, rgba(45, 212, 191, 0.16), transparent 28rem),
-    linear-gradient(145deg, #08090d 0%, #14151a 52%, #0b0f12 100%);
+    linear-gradient(180deg, rgba(45, 212, 191, 0.08), transparent 22rem),
+    linear-gradient(145deg, #08090d 0%, #14151a 56%, #0d1110 100%);
 }
 
 button,
@@ -30,8 +30,9 @@ a {
 }
 
 .screen,
-.training-layout {
-  width: min(1180px, calc(100vw - 32px));
+.training-layout,
+.interactive-layout {
+  width: min(1360px, calc(100vw - 32px));
   margin: 0 auto;
   padding: 32px 0;
 }
@@ -47,6 +48,51 @@ a {
 
 .app-header.compact {
   margin-bottom: 18px;
+}
+
+.trainer-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+  padding: 12px 0 16px;
+  background: linear-gradient(180deg, rgba(8, 9, 13, 0.98), rgba(8, 9, 13, 0.82));
+  backdrop-filter: blur(10px);
+}
+
+.trainer-title {
+  min-width: 0;
+}
+
+.trainer-title h1 {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: clamp(1.35rem, 3vw, 2.35rem);
+  line-height: 1.05;
+}
+
+.trainer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 9px;
+}
+
+.trainer-meta span {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 4px 7px;
+  color: #aeb9c5;
+  background: rgba(255, 255, 255, 0.045);
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
 }
 
 .eyebrow,
@@ -93,11 +139,21 @@ h1 {
 .input-display,
 .settings-panel,
 .empty-panel,
-.stats-panel {
+.stats-panel,
+.step-card,
+.step-detail,
+.segment-strip,
+.feedback-panel,
+.target-panel,
+.report-panel,
+.frame-data-panel,
+.context-panel,
+.command-history-panel,
+.current-input-panel {
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 8px;
-  background: rgba(17, 20, 25, 0.78);
-  box-shadow: 0 16px 50px rgba(0, 0, 0, 0.24);
+  background: rgba(17, 20, 25, 0.82);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
 }
 
 .fighter-card {
@@ -123,6 +179,7 @@ h1 {
 
 .fighter-card:hover,
 .combo-row:hover,
+.step-card:hover,
 .primary-button:hover,
 .ghost-button:hover {
   border-color: rgba(255, 255, 255, 0.28);
@@ -177,7 +234,7 @@ h1 {
 
 .combo-list {
   display: grid;
-  gap: 12px;
+  gap: 10px;
 }
 
 .empty-panel {
@@ -188,12 +245,12 @@ h1 {
 
 .combo-row {
   width: 100%;
-  min-height: 88px;
+  min-height: 82px;
   display: grid;
   grid-template-columns: minmax(160px, 260px) 1fr;
   gap: 18px;
   align-items: center;
-  padding: 18px;
+  padding: 16px;
   color: #f7fafc;
   cursor: pointer;
   text-align: left;
@@ -208,6 +265,13 @@ h1 {
   color: #dbeafe;
   font-family: "SFMono-Regular", Consolas, monospace;
   overflow-wrap: anywhere;
+}
+
+.interactive-row {
+  border-color: rgba(45, 212, 191, 0.52);
+  background:
+    linear-gradient(90deg, rgba(45, 212, 191, 0.12), rgba(255, 255, 255, 0.03)),
+    rgba(18, 35, 34, 0.82);
 }
 
 .training-layout {
@@ -229,7 +293,8 @@ h1 {
 }
 
 .primary-button,
-.ghost-button {
+.ghost-button,
+.mode-tabs button {
   min-height: 42px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 8px;
@@ -244,6 +309,439 @@ h1 {
   background: #2dd4bf;
   color: #071012;
   font-weight: 900;
+}
+
+.mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(88px, 1fr));
+  gap: 6px;
+  padding: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.mode-tabs button {
+  min-height: 38px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+}
+
+.mode-tabs button.active {
+  border-color: #2dd4bf;
+  color: #071012;
+  background: #2dd4bf;
+  font-weight: 900;
+}
+
+.exercise-shell {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr) 280px;
+  gap: 16px;
+  align-items: start;
+}
+
+.step-flow {
+  position: sticky;
+  top: 112px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.rail-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 0 2px 4px;
+}
+
+.rail-header strong {
+  color: #cbd5e1;
+  font-size: 0.9rem;
+}
+
+.step-card {
+  width: 100%;
+  min-height: 66px;
+  display: grid;
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 8px 12px;
+  align-items: center;
+  padding: 11px;
+  color: #f7fafc;
+  cursor: pointer;
+  text-align: left;
+}
+
+.step-index {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  color: #d7dee8;
+  background: rgba(100, 116, 139, 0.34);
+  font-size: 0.76rem;
+  font-weight: 900;
+}
+
+.step-copy {
+  min-width: 0;
+  display: grid;
+  gap: 5px;
+}
+
+.step-card strong,
+.parsed-command strong {
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.step-card strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.step-card small {
+  color: #9aa7b5;
+}
+
+.step-card.status-active {
+  border-color: #2dd4bf;
+  background: rgba(18, 35, 34, 0.82);
+}
+
+.step-card.status-target {
+  border-color: rgba(147, 197, 253, 0.36);
+  background: rgba(29, 45, 69, 0.72);
+}
+
+.step-card.status-active .step-index,
+.step-card.status-done .step-index {
+  color: #071012;
+  background: #2dd4bf;
+}
+
+.step-detail {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.command-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(240px, 0.72fr);
+  gap: 14px;
+  align-items: stretch;
+  padding: 18px;
+  border: 1px solid rgba(45, 212, 191, 0.22);
+  border-radius: 8px;
+  background:
+    linear-gradient(135deg, rgba(45, 212, 191, 0.11), rgba(249, 115, 22, 0.06)),
+    rgba(17, 20, 25, 0.9);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.24);
+}
+
+.detail-header strong {
+  display: block;
+  margin-bottom: 8px;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: clamp(2.4rem, 7vw, 5.4rem);
+  line-height: 1;
+}
+
+.detail-header p,
+.step-explanation {
+  color: #cbd5e1;
+  line-height: 1.55;
+}
+
+.segment-strip,
+.parsed-command,
+.feedback-panel,
+.target-panel,
+.report-panel,
+.frame-data-panel,
+.context-panel,
+.current-input-panel,
+.command-history-panel {
+  padding: 14px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.feedback-panel strong,
+.current-input-panel strong {
+  display: block;
+  color: #fed7aa;
+  line-height: 1.35;
+}
+
+.command-hero .feedback-panel {
+  border: 0;
+  background: rgba(0, 0, 0, 0.18);
+  box-shadow: none;
+}
+
+.feedback-panel.success strong {
+  color: #5eead4;
+}
+
+.feedback-panel small,
+.current-input-panel small {
+  display: block;
+  margin-top: 8px;
+  color: #9aa7b5;
+}
+
+.diagnostic-grid {
+  display: grid;
+  grid-template-columns: 78px 1fr;
+  gap: 6px 10px;
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.diagnostic-grid span {
+  color: #9aa7b5;
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.diagnostic-grid code {
+  color: #f7fafc;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+
+.frame-data-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.frame-data-header a {
+  color: #5eead4;
+  font-size: 0.82rem;
+  font-weight: 900;
+}
+
+.frame-data-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.frame-data-grid div {
+  display: grid;
+  gap: 5px;
+  padding: 9px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.frame-data-grid span {
+  color: #9aa7b5;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.frame-data-grid strong {
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.frame-data-notes {
+  margin-top: 10px;
+  color: #cbd5e1;
+  white-space: pre-line;
+  line-height: 1.45;
+}
+
+.stance-flow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  color: #dbeafe;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-weight: 900;
+}
+
+.context-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.context-grid div {
+  display: grid;
+  gap: 5px;
+  padding: 9px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.context-grid span {
+  color: #9aa7b5;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.context-grid strong {
+  color: #dbeafe;
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.input-steps {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.input-steps div {
+  display: grid;
+  grid-template-columns: minmax(88px, 132px) 1fr;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.input-steps span {
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-weight: 900;
+}
+
+.input-steps small {
+  color: #9aa7b5;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-row span {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 6px 8px;
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 0.84rem;
+}
+
+.target-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.target-list span {
+  border: 1px solid rgba(147, 197, 253, 0.24);
+  border-radius: 6px;
+  padding: 6px 8px;
+  color: #dbeafe;
+  background: rgba(59, 130, 246, 0.11);
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.report-panel strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #5eead4;
+  font-size: 2rem;
+}
+
+.report-list {
+  display: grid;
+  gap: 8px;
+}
+
+.report-list div {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.report-list span {
+  color: #5eead4;
+  font-weight: 900;
+}
+
+.report-list small {
+  color: #cbd5e1;
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.step-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.command-history-panel {
+  position: sticky;
+  top: 112px;
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.current-input-panel {
+  background:
+    linear-gradient(135deg, rgba(249, 115, 22, 0.12), rgba(255, 255, 255, 0.04)),
+    rgba(17, 20, 25, 0.88);
+}
+
+.history-list {
+  display: grid;
+  gap: 7px;
+  padding: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  background: rgba(17, 20, 25, 0.82);
+}
+
+.history-list div {
+  display: grid;
+  grid-template-columns: 1fr 42px;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.history-list span,
+.history-list small {
+  font-family: "SFMono-Regular", Consolas, monospace;
+}
+
+.history-list small {
+  color: #9aa7b5;
+  text-align: right;
 }
 
 .game-stage {
@@ -410,14 +908,23 @@ kbd {
   gap: 8px;
 }
 
-.side-toggle {
+.side-toggle,
+.layout-toggle {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: 6px;
   margin-bottom: 12px;
 }
 
-.side-toggle button {
+.side-toggle {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.layout-toggle {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.side-toggle button,
+.layout-toggle button {
   min-height: 34px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 6px;
@@ -427,7 +934,8 @@ kbd {
   font-weight: 900;
 }
 
-.side-toggle button.active {
+.side-toggle button.active,
+.layout-toggle button.active {
   border-color: #2dd4bf;
   color: #071012;
   background: #2dd4bf;
@@ -503,8 +1011,29 @@ kbd {
 
 @media (max-width: 900px) {
   .fighter-grid,
-  .training-layout {
+  .training-layout,
+  .exercise-shell {
     grid-template-columns: 1fr;
+  }
+
+  .trainer-topbar {
+    position: static;
+    grid-template-columns: 1fr;
+  }
+
+  .trainer-title h1 {
+    white-space: normal;
+  }
+
+  .mode-tabs,
+  .command-hero,
+  .frame-data-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .step-flow,
+  .command-history-panel {
+    position: static;
   }
 
   .training-side {

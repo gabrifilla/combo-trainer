@@ -1,0 +1,6105 @@
+{
+  "game": "t8",
+  "characterId": "kazuya",
+  "source": "https://tekkendocs.com/t8/kazuya",
+  "syncedAt": "2026-08-24T20:00:03.271Z",
+  "credits": [
+    {
+      "name": "TekkenDocs",
+      "url": "https://tekkendocs.com/"
+    },
+    {
+      "name": "RBNorway",
+      "url": "https://rbnorway.org/"
+    }
+  ],
+  "moves": [
+    {
+      "id": "kazuya-2-3",
+      "moveNumber": 1,
+      "command": "2+3",
+      "name": "Heat Burst",
+      "input": {
+        "notation": "2+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2+3",
+            "buttons": [
+              "2",
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "[12;12]",
+      "startup": "i16",
+      "block": "+1",
+      "hit": "+2c",
+      "counterHit": "",
+      "notes": "* Heat Burst\n* Cancel to r45 with b,b on frame 42\n* 2 chip damage on block\n* 12 chip damage on hit\n* Only deals recoverable damage\n* Cannot cause a K.O.\n* Power crush 7~16",
+      "tags": {
+        "hb": "",
+        "chp": "2",
+        "pc": "7~16"
+      },
+      "recovery": "30",
+      "wavuId": "Kazuya-2+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/2%2B3"
+    },
+    {
+      "id": "kazuya-h-2-3",
+      "moveNumber": 2,
+      "command": "H.2+3",
+      "name": "Omega Crash",
+      "input": {
+        "notation": "H.2+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "H.2+3",
+            "buttons": [
+              "2",
+              "3"
+            ],
+            "holds": [],
+            "stance": "H",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L,m,th",
+      "damage": "9,14 (20),17 (34)",
+      "startup": "i18, i27",
+      "block": "-14",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Heat Smash\n* Balcony Break\n* 8 chip damage",
+      "tags": {
+        "hs": "",
+        "bbr": "",
+        "chp": "8"
+      },
+      "recovery": "35",
+      "wavuId": "Kazuya-H.2+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/H.2%2B3"
+    },
+    {
+      "id": "kazuya-r-df-1-2",
+      "moveNumber": 3,
+      "command": "R.df+1+2",
+      "name": "Demonic Catastrophe",
+      "input": {
+        "notation": "R.df+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "R.df+1+2",
+            "direction": "df",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "R",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,t",
+      "damage": "55+",
+      "startup": "i20",
+      "block": "-18",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Rage Art\n* Removes Recoverable Health\n* Reversal Break\n* Damage increases with lower health, maximum 82\n* Freezes match timer on activation and on hit\n* Restores recoverable health on hit\n* Transition to attack throw on hit\n* Consumes Rage\n* Power crush 8~",
+      "tags": {
+        "ra": "",
+        "rbr": "",
+        "pc": "8~"
+      },
+      "recovery": "39",
+      "wavuId": "Kazuya-R.df+1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/R.df%2B1%2B2"
+    },
+    {
+      "id": "kazuya-1",
+      "moveNumber": 4,
+      "command": "1",
+      "name": "Jab",
+      "input": {
+        "notation": "1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "5",
+      "startup": "i10",
+      "block": "+1",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "Recovers 2f faster on hit or block (t27 r17)",
+      "recovery": "19",
+      "wavuId": "Kazuya-1",
+      "video": "File:t8-p2-kazuya-1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1"
+    },
+    {
+      "id": "kazuya-1-1",
+      "moveNumber": 5,
+      "command": "1,1",
+      "name": "",
+      "input": {
+        "notation": "1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "5, 6",
+      "startup": "i10, i15",
+      "block": "-1",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Jail from 1st block with 3f delay\n* Combo from 1st hit with 3f delay",
+      "recovery": "34",
+      "wavuId": "Kazuya-1,1",
+      "video": "File:t8-p2-kazuya-1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2C1"
+    },
+    {
+      "id": "kazuya-1-1-2",
+      "moveNumber": 6,
+      "command": "1,1,2",
+      "name": "Flash Punch Combo",
+      "input": {
+        "notation": "1,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "5, 6, 14",
+      "startup": "i10, ,i13",
+      "block": "-17",
+      "hit": "+20a (+15)",
+      "counterHit": "",
+      "notes": "* Balcony Break (airborne)\n* Combo from 1st hit\n* Combo from 2nd hit with 11f delay\n* Move can be delayed 11f",
+      "recovery": "36",
+      "wavuId": "Kazuya-1,1,2",
+      "video": "File:t8-p2-kazuya-1,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2C1%2C2"
+    },
+    {
+      "id": "kazuya-dvk-1-1-2-d",
+      "moveNumber": 7,
+      "command": "DVK.1,1,2,D",
+      "name": "Devil Inferno",
+      "input": {
+        "notation": "DVK.1,1,2,D",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "DVK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "D",
+            "direction": "d",
+            "buttons": [],
+            "hold": "d",
+            "holds": [
+              "d"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "h, h, m, t",
+      "damage": "5, 6, 14, 8",
+      "startup": "i10, ,i42,i4, i4, i4",
+      "block": "",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Consumes 150 of remaining Heat time\n* Opponent recovers FUFT\n* Available only on 3rd hit",
+      "recovery": "59",
+      "wavuId": "Kazuya-1,1,2,DVK.D",
+      "video": "File:t8-p2-kazuya-1,1,2,dvk.d.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.1%2C1%2C2%2CD"
+    },
+    {
+      "id": "kazuya-dvk-1-1-2-f",
+      "moveNumber": 8,
+      "command": "DVK.1,1,2,F",
+      "name": "Devil Break",
+      "input": {
+        "notation": "DVK.1,1,2,F",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "DVK"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "F",
+            "direction": "f",
+            "buttons": [],
+            "hold": "f",
+            "holds": [
+              "f"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "h, h, m, t",
+      "damage": "5, 6, 14, 8",
+      "startup": "i10, ,i30?,i5,i5,i5?",
+      "block": "",
+      "hit": "+5d BT",
+      "counterHit": "",
+      "notes": "* Consumes 120F of remaining Heat time\n* Opponent recovers FDFT\n* Available only on 3rd hit",
+      "transitions": [
+        "BT"
+      ],
+      "recovery": "20?",
+      "wavuId": "Kazuya-1,1,2,DVK.F",
+      "video": "File:t8-p2-kazuya-1,1,2,dvk.f.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.1%2C1%2C2%2CF"
+    },
+    {
+      "id": "kazuya-1-2",
+      "moveNumber": 9,
+      "command": "1,2",
+      "name": "One Two Strike",
+      "input": {
+        "notation": "1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "5, 8",
+      "startup": "i10, i10",
+      "block": "-3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Jail from 1st block with 4f delay\n* Combo from 1st hit with 4f delay\n* Move can be delayed 4f",
+      "recovery": "32",
+      "wavuId": "Kazuya-1,2",
+      "video": "File:t8-p2-kazuya-1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2C2"
+    },
+    {
+      "id": "kazuya-1-2-2",
+      "moveNumber": 10,
+      "command": "1,2,2",
+      "name": "Back Fist Combo",
+      "input": {
+        "notation": "1,2,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, h",
+      "damage": "5, 8, 12",
+      "startup": "i10, ,i17",
+      "block": "-12",
+      "hit": "+4",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Combo from 2nd hit with 2f delay\n* Jail from 1st block with 2f delay\n* Input can be delayed 2f\n* Move cannot be delayed",
+      "recovery": "31",
+      "wavuId": "Kazuya-1,2,2",
+      "video": "File:t8-p2-kazuya-1,2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2C2%2C2"
+    },
+    {
+      "id": "kazuya-1-2-2-3",
+      "moveNumber": 11,
+      "command": "1,2,2~3",
+      "name": "Twin Fang Shattered Spine",
+      "input": {
+        "notation": "1,2,2~3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2~3",
+            "buttons": [
+              "2"
+            ],
+            "hold": "3",
+            "holds": [
+              "3"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "5, 8, 23",
+      "startup": "i10, ,i23",
+      "block": "-9",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Input 3 at frame 16\n* Interrupt with i21 from 2nd block\n* Interrupt with i10 from 2nd hit\n* Whiffs vs SS from 2nd block\n* Whiffs vs SSL, SWL from 2nd hit\n* i39 effective startup",
+      "tags": {
+        "stp": "SSL",
+        "intr": "21"
+      },
+      "recovery": "31",
+      "wavuId": "Kazuya-1,2,2~3",
+      "video": "File:t8-p2-kazuya-1,2,2t3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2C2%2C2~3"
+    },
+    {
+      "id": "kazuya-1-2-4",
+      "moveNumber": 12,
+      "command": "1,2,4",
+      "name": "Twin Fang Stature Smash",
+      "input": {
+        "notation": "1,2,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, L",
+      "damage": "5, 8, 18",
+      "startup": "i10, ,i23~24",
+      "block": "-14c",
+      "hit": "-3",
+      "counterHit": "+0c",
+      "notes": "* Combo from 2nd CH with 7f delay\n* Interrupt with i3 from 1st block\n* -3c on crouching hit",
+      "tags": {
+        "intr": "3"
+      },
+      "recovery": "32",
+      "wavuId": "Kazuya-1,2,4",
+      "video": "File:t8-p2-kazuya-1,2,4,3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2C2%2C4"
+    },
+    {
+      "id": "kazuya-1-2-4-3",
+      "moveNumber": 13,
+      "command": "1,2,4,3",
+      "name": "Twin Fang Double Kick",
+      "input": {
+        "notation": "1,2,4,3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "3",
+            "buttons": [
+              "3"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, L, m",
+      "damage": "5, 8, 18, 25",
+      "startup": "i10, ,i32",
+      "block": "-2",
+      "hit": "+24a (+15)",
+      "counterHit": "+69a",
+      "notes": "* Balcony Break\n* Combo from 3rd CH with no delay\n* Interrupt with i13 from 3rd block\n* Interrupt with i2 from 3rd hit\n* Whiffs vs SSL from 3rd block\n* Move can be delayed 11f",
+      "tags": {
+        "bbr": "",
+        "stp": "SSL",
+        "intr": "13"
+      },
+      "recovery": "21",
+      "wavuId": "Kazuya-1,2,4,3",
+      "video": "File:t8-p2-kazuya-1,2,4,3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2C2%2C4%2C3"
+    },
+    {
+      "id": "kazuya-2",
+      "moveNumber": 14,
+      "command": "2",
+      "name": "Right Jab",
+      "input": {
+        "notation": "2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "12",
+      "startup": "i12",
+      "block": "-3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "22",
+      "wavuId": "Kazuya-2",
+      "video": "File:t8-p2-kazuya-2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/2"
+    },
+    {
+      "id": "kazuya-2-2",
+      "moveNumber": 15,
+      "command": "2,2",
+      "name": "Double Back Fist",
+      "input": {
+        "notation": "2,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, m",
+      "damage": "12, 24",
+      "startup": "i12, i24~25",
+      "block": "-8",
+      "hit": "+7",
+      "counterHit": "+50a",
+      "notes": "* Balcony Break (airborne)\n* Combo from 1st CH\n* Interrupt with i4 from 1st block",
+      "tags": {
+        "intr": "4"
+      },
+      "recovery": "29",
+      "wavuId": "Kazuya-2,2",
+      "video": "File:t8-p2-kazuya-2,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/2%2C2"
+    },
+    {
+      "id": "kazuya-3",
+      "moveNumber": 16,
+      "command": "3",
+      "name": "Face Kick",
+      "input": {
+        "notation": "3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "3",
+            "buttons": [
+              "3"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "12",
+      "startup": "i14",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "26",
+      "wavuId": "Kazuya-3",
+      "video": "File:t8-p2-kazuya-3,1,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/3"
+    },
+    {
+      "id": "kazuya-3-1",
+      "moveNumber": 17,
+      "command": "3,1",
+      "name": "Face Kick to Jab",
+      "input": {
+        "notation": "3,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "3",
+            "buttons": [
+              "3"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "12, 10",
+      "startup": "i14, i19",
+      "block": "-1",
+      "hit": "+7",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Transition to CD r16?~r25? with df (+2 +10)\n** CD recovery depends on input\n** r24 forward dash with df,n,f,n,f\n** Cannot buffer attack inputs or sidewalks during forward dash transition",
+      "transitions": [
+        "CD"
+      ],
+      "recovery": "20",
+      "wavuId": "Kazuya-3,1",
+      "video": "File:t8-p2-kazuya-3,1,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/3%2C1"
+    },
+    {
+      "id": "kazuya-3-1-4",
+      "moveNumber": 18,
+      "command": "3,1,4",
+      "name": "Agony Spear",
+      "input": {
+        "notation": "3,1,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "3",
+            "buttons": [
+              "3"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, m",
+      "damage": "12, 10, 17",
+      "startup": "i14, ,i21~22",
+      "block": "-6",
+      "hit": "+8",
+      "counterHit": "+40d (+32)",
+      "notes": "* Knee\n* Combo from 2nd CH with 6f delay\n* Move can be delayed 14f",
+      "tags": {
+        "kne": ""
+      },
+      "recovery": "23",
+      "wavuId": "Kazuya-3,1,4",
+      "video": "File:t8-p2-kazuya-3,1,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/3%2C1%2C4"
+    },
+    {
+      "id": "kazuya-4",
+      "moveNumber": 19,
+      "command": "4",
+      "name": "Roundhouse",
+      "input": {
+        "notation": "4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "18",
+      "startup": "i12",
+      "block": "-9",
+      "hit": "+2",
+      "counterHit": "+27d",
+      "notes": "Balcony Break (CH)",
+      "recovery": "28",
+      "wavuId": "Kazuya-4",
+      "video": "File:t8-p2-kazuya-4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/4"
+    },
+    {
+      "id": "kazuya-4-3",
+      "moveNumber": 20,
+      "command": "4~3",
+      "name": "Demon Scissors",
+      "input": {
+        "notation": "4~3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "4~3",
+            "buttons": [
+              "4"
+            ],
+            "hold": "3",
+            "holds": [
+              "3"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "m,M",
+      "damage": "18,17",
+      "startup": "i31~33 i2~4",
+      "block": "-11a",
+      "hit": "-1a",
+      "counterHit": "",
+      "notes": "* Floor Break\n* +21a on hit if the 1st hit whiffs\n* Low crush 10~37\n* Floating state 38~40",
+      "tags": {
+        "fbr": "",
+        "js": "10~37",
+        "fs": "38~40"
+      },
+      "transitions": [
+        "FUFT"
+      ],
+      "recovery": "28",
+      "wavuId": "Kazuya-4~3",
+      "video": "File:t8-p2-kazuya-4t3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/4~3"
+    },
+    {
+      "id": "kazuya-1-2",
+      "moveNumber": 21,
+      "command": "1+2",
+      "name": "Acute Pain",
+      "input": {
+        "notation": "1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,m",
+      "damage": "5,20",
+      "startup": "i12 i15",
+      "block": "-13",
+      "hit": "+13a",
+      "counterHit": "",
+      "notes": "Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "32",
+      "wavuId": "Kazuya-1+2",
+      "video": "File:t8-p2-kazuya-1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2B2"
+    },
+    {
+      "id": "kazuya-f-2",
+      "moveNumber": 22,
+      "command": "f+2",
+      "name": "Soul Thrust",
+      "input": {
+        "notation": "f+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "23",
+      "startup": "i20",
+      "block": "-12",
+      "hit": "+13a(+4)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Balcony Break\n* Reversal break and -8 on block if an attack is absorbed\n* 9 chip damage on block after absorbing an attack in power crush state\n* Power crush 7~19",
+      "tags": {
+        "trn": "",
+        "bbr": "",
+        "pc": "7~19"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-f+2",
+      "video": "File:t8-p2-kazuya-f+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2B2"
+    },
+    {
+      "id": "kazuya-f-3",
+      "moveNumber": 23,
+      "command": "f+3",
+      "name": "Oni Front Kick",
+      "input": {
+        "notation": "f+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+3",
+            "direction": "f",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "22",
+      "startup": "i17",
+      "block": "-13",
+      "hit": "+5",
+      "counterHit": "+54a(+23)",
+      "notes": "Balcony Break on air hit",
+      "recovery": "",
+      "wavuId": "Kazuya-f+3",
+      "video": "File:t8-p2-kazuya-f+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2B3"
+    },
+    {
+      "id": "kazuya-f-4",
+      "moveNumber": 24,
+      "command": "f+4",
+      "name": "Right Splits Kick",
+      "input": {
+        "notation": "f+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+4",
+            "direction": "f",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i19~20",
+      "block": "+4c",
+      "hit": "+7c",
+      "counterHit": "+31d",
+      "notes": "Spike",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-f+4",
+      "video": "File:t8-p2-kazuya-f+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2B4"
+    },
+    {
+      "id": "kazuya-f-1-2",
+      "moveNumber": 25,
+      "command": "f+1+2",
+      "name": "Glorious Demon God Fist",
+      "input": {
+        "notation": "f+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f+1+2",
+            "direction": "f",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i25",
+      "block": "-9",
+      "hit": "+11a(+2)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Parries high and mid punches\n* 25 damage, +38d (+17) on successful parry\n* Parry state 3?~10?",
+      "tags": {
+        "bbr": "",
+        "ps": "3?~10?"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-f+1+2",
+      "video": "File:t8-p2-kazuya-f+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2B1%2B2"
+    },
+    {
+      "id": "kazuya-df-1",
+      "moveNumber": 26,
+      "command": "df+1",
+      "name": "Entrails Smash",
+      "input": {
+        "notation": "df+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "11",
+      "startup": "i15~16",
+      "block": "-7",
+      "hit": "+9",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "25",
+      "wavuId": "Kazuya-df+1",
+      "video": "File:t8-p2-kazuya-df+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B1"
+    },
+    {
+      "id": "kazuya-df-1-2",
+      "moveNumber": 27,
+      "command": "df+1,2",
+      "name": "Slaughter Hook",
+      "input": {
+        "notation": "df+1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "11, 20",
+      "startup": "i15~16, i18",
+      "block": "+0c",
+      "hit": "+9c",
+      "counterHit": "",
+      "notes": "* Heat Engager\n\n* Heat Dash +67a (+50a) on hit, +5 on block\n\n* Combo from 1st hit with 4F delay\n* Interrupt with i3\n* Move cannot be delayed\n* Input can be delayed by 4F\n* 6 chip damage on block",
+      "tags": {
+        "he": "",
+        "intr": "3",
+        "chp": "6"
+      },
+      "recovery": "27",
+      "wavuId": "Kazuya-df+1,2",
+      "video": "File:t8-p2-kazuya-df+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B1%2C2"
+    },
+    {
+      "id": "kazuya-df-1-4",
+      "moveNumber": 28,
+      "command": "df+1,4",
+      "name": "Slaughter High Kick",
+      "input": {
+        "notation": "df+1,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "11, 20",
+      "startup": "i15~16, i16~17",
+      "block": "-11",
+      "hit": "+42a",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Combo from 1st hit with 4F delay\n* Interrupt with i1\n* Move cannot be delayed\n* Input can be delayed by 4F",
+      "tags": {
+        "bbr": "",
+        "intr": "1"
+      },
+      "recovery": "30",
+      "wavuId": "Kazuya-df+1,4",
+      "video": "File:t8-p2-kazuya-df+1,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B1%2C4"
+    },
+    {
+      "id": "kazuya-df-1-df-2",
+      "moveNumber": 29,
+      "command": "df+1,df+2",
+      "name": "Slaughter Uppercut",
+      "input": {
+        "notation": "df+1,df+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "df+2",
+            "direction": "df",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "11, 22",
+      "startup": "i15~16, i22~23",
+      "block": "-8",
+      "hit": "+18cg",
+      "counterHit": "+32a (+22)",
+      "notes": "* Tornado\n* Balcony Break\n* Combo from 1st CH with 4F delay\n* Interrupt with i5\n* Move can be delayed by 2F\n* Input can be delayed by 4F",
+      "tags": {
+        "trn": "",
+        "bbr": "",
+        "intr": "5"
+      },
+      "recovery": "31",
+      "wavuId": "Kazuya-df+1,df+2",
+      "video": "File:t8-p2-kazuya-df+1,df+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B1%2Cdf%2B2"
+    },
+    {
+      "id": "kazuya-df-2",
+      "moveNumber": 30,
+      "command": "df+2",
+      "name": "Abolishing Fist",
+      "input": {
+        "notation": "df+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+2",
+            "direction": "df",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "22",
+      "startup": "i14",
+      "block": "-12",
+      "hit": "+5",
+      "counterHit": "+59a",
+      "notes": "* Homing\n* Balcony Break on air hit\n* Crumple stun +13F after CH",
+      "tags": {
+        "hom": ""
+      },
+      "recovery": "32",
+      "wavuId": "Kazuya-df+2",
+      "video": "File:t8-p2-kazuya-df+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B2"
+    },
+    {
+      "id": "kazuya-df-3",
+      "moveNumber": 31,
+      "command": "df+3",
+      "name": "Impaling Knee",
+      "input": {
+        "notation": "df+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3",
+            "direction": "df",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "13",
+      "startup": "i18~19",
+      "block": "-7",
+      "hit": "+9",
+      "counterHit": "",
+      "notes": "Knee",
+      "tags": {
+        "kne": ""
+      },
+      "recovery": "25",
+      "wavuId": "Kazuya-df+3",
+      "video": "File:t8-p2-kazuya-df+3,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3"
+    },
+    {
+      "id": "kazuya-df-3-1",
+      "moveNumber": 32,
+      "command": "df+3,1",
+      "name": "Impaling Knee Elbow Slash",
+      "input": {
+        "notation": "df+3,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3",
+            "direction": "df",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "13, 17",
+      "startup": "i18~19, i22~23",
+      "block": "-7",
+      "hit": "+15g",
+      "counterHit": "+13c",
+      "notes": "* Balcony Break\n* Elbow\n* Combo from 1st hit with 7F delay\n* Interrupt with i2",
+      "tags": {
+        "bbr": "",
+        "elb": "",
+        "intr": "2"
+      },
+      "recovery": "27",
+      "wavuId": "Kazuya-df+3,1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3%2C1"
+    },
+    {
+      "id": "kazuya-df-3-2",
+      "moveNumber": 33,
+      "command": "df+3,2",
+      "name": "",
+      "input": {
+        "notation": "df+3,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3",
+            "direction": "df",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "13, 13",
+      "startup": "i18~19, i20",
+      "block": "-11",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit with 9F delay",
+      "recovery": "30",
+      "wavuId": "Kazuya-df+3,2",
+      "video": "File:t8-p2-kazuya-df+3,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3%2C2"
+    },
+    {
+      "id": "kazuya-df-3-2-1",
+      "moveNumber": 34,
+      "command": "df+3,2,1",
+      "name": "Impaling Knee Twin Thrust",
+      "input": {
+        "notation": "df+3,2,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3",
+            "direction": "df",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m, m",
+      "damage": "13, 13, 21",
+      "startup": "i18~19, ,i25",
+      "block": "-14",
+      "hit": "+8a (-1)",
+      "counterHit": "+25",
+      "notes": "* Tornado\n* Balcony Break\n* Combo from 2nd CH with 10F delay\n* Interrupt with i6\n* Move can be delayed by 15F\n* Input can be delayed by 16F",
+      "tags": {
+        "trn": "",
+        "bbr": "",
+        "intr": "6"
+      },
+      "recovery": "37",
+      "wavuId": "Kazuya-df+3,2,1",
+      "video": "File:t8-p2-kazuya-df+3,2,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3%2C2%2C1"
+    },
+    {
+      "id": "kazuya-df-3-2-1",
+      "moveNumber": 35,
+      "command": "df+3,2,1*",
+      "name": "Impaling Knee Twin Skewer",
+      "input": {
+        "notation": "df+3,2,1*",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3",
+            "direction": "df",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1*",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m, m",
+      "damage": "13, 13, 25",
+      "startup": "i18~19, ,i46",
+      "block": "+11g",
+      "hit": "+10a (+1)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Balcony Break\n* Interrupt with i27\n* 10 chip damage on block",
+      "tags": {
+        "trn": "",
+        "bbr": "",
+        "intr": "27",
+        "chp": "10"
+      },
+      "recovery": "34",
+      "wavuId": "Kazuya-df+3,2,1*",
+      "video": "File:t8-p2-kazuya-df+3,2,1s.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3%2C2%2C1*"
+    },
+    {
+      "id": "kazuya-df-4",
+      "moveNumber": 36,
+      "command": "df+4",
+      "name": "",
+      "input": {
+        "notation": "df+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+4",
+            "direction": "df",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "10",
+      "startup": "i13~14",
+      "block": "-9",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "27",
+      "wavuId": "Kazuya-df+4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B4"
+    },
+    {
+      "id": "kazuya-df-4-4",
+      "moveNumber": 37,
+      "command": "df+4,4",
+      "name": "Tsunami Kick",
+      "input": {
+        "notation": "df+4,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+4",
+            "direction": "df",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "10, 16",
+      "startup": "i13~14, i15~16",
+      "block": "-15",
+      "hit": "+0c",
+      "counterHit": "",
+      "notes": "* Spike\n* Combo from 1st hit with 10f delay\n* Jail from 1st block with 3f delay\n* Move can be delayed 10f",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "33",
+      "wavuId": "Kazuya-df+4,4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B4%2C4"
+    },
+    {
+      "id": "kazuya-df-3-4",
+      "moveNumber": 38,
+      "command": "df+3+4",
+      "name": "",
+      "input": {
+        "notation": "df+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3+4",
+            "direction": "df",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,h",
+      "damage": "7,9",
+      "startup": "i18, i13~14",
+      "block": "-8",
+      "hit": "+0",
+      "counterHit": "",
+      "notes": "* Does not jail on block \n* Duckable on 1st block",
+      "recovery": "26",
+      "wavuId": "Kazuya-df+3+4",
+      "video": "File:t8-p2-kazuya-df+3+4,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3%2B4"
+    },
+    {
+      "id": "kazuya-df-3-4-1",
+      "moveNumber": 39,
+      "command": "df+3+4,1",
+      "name": "",
+      "input": {
+        "notation": "df+3+4,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3+4",
+            "direction": "df",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m,h, m",
+      "damage": "7,9, 15",
+      "startup": "i18, i13~14, i11~12",
+      "block": "-11",
+      "hit": "+1",
+      "counterHit": "",
+      "notes": "Jail from 1st block",
+      "recovery": "30",
+      "wavuId": "Kazuya-df+3+4,1",
+      "video": "File:t8-p2-kazuya-df+3+4,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3%2B4%2C1"
+    },
+    {
+      "id": "kazuya-df-3-4-1-2",
+      "moveNumber": 40,
+      "command": "df+3+4,1,2",
+      "name": "Kyogeki Goutsuiken",
+      "input": {
+        "notation": "df+3+4,1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "df+3+4",
+            "direction": "df",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m,h, m, M,M",
+      "damage": "7,9, 15, 14,25",
+      "startup": "i18, i13~14, ,i20~21, i7~9",
+      "block": "-19",
+      "hit": "+7a (-10)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Projectile\n* Combo from 3rd hit\n* Interrupt with i1\n* 7 chip damage on block\n* +5a (-4) on wall hit",
+      "tags": {
+        "bbr": "",
+        "intr": "1",
+        "chp": "7"
+      },
+      "recovery": "41?",
+      "wavuId": "Kazuya-df+3+4,1,2",
+      "video": "File:t8-p2-kazuya-df+3+4,1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/df%2B3%2B4%2C1%2C2"
+    },
+    {
+      "id": "kazuya-d-1",
+      "moveNumber": 41,
+      "command": "d+1",
+      "name": "Crouch Jab",
+      "input": {
+        "notation": "d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sl",
+      "damage": "5",
+      "startup": "i10",
+      "block": "-5",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Returns to standing when input F\n* High crush 4~",
+      "tags": {
+        "cs": "4~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-d+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/d%2B1"
+    },
+    {
+      "id": "kazuya-d-2",
+      "moveNumber": 42,
+      "command": "d+2",
+      "name": "Crouch Straight",
+      "input": {
+        "notation": "d+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+2",
+            "direction": "d",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sl",
+      "damage": "8",
+      "startup": "i11",
+      "block": "-4",
+      "hit": "+7",
+      "counterHit": "",
+      "notes": "* High crush 4~",
+      "tags": {
+        "cs": "4~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-d+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/d%2B2"
+    },
+    {
+      "id": "kazuya-d-3",
+      "moveNumber": 43,
+      "command": "d+3",
+      "name": "Crouch Spin Kick",
+      "input": {
+        "notation": "d+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+3",
+            "direction": "d",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "10",
+      "startup": "i16",
+      "block": "-17",
+      "hit": "-6",
+      "counterHit": "",
+      "notes": "* High crush 4~",
+      "tags": {
+        "cs": "4~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-d+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/d%2B3"
+    },
+    {
+      "id": "kazuya-d-4",
+      "moveNumber": 44,
+      "command": "d+4",
+      "name": "Crouch Chin Kick",
+      "input": {
+        "notation": "d+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+4",
+            "direction": "d",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "6",
+      "startup": "i12",
+      "block": "-15",
+      "hit": "-4",
+      "counterHit": "",
+      "notes": "* High crush 4~",
+      "tags": {
+        "cs": "4~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-d+4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/d%2B4"
+    },
+    {
+      "id": "kazuya-d-1-2",
+      "moveNumber": 45,
+      "command": "d+1+2",
+      "name": "Nejiri Uraken",
+      "input": {
+        "notation": "d+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+1+2",
+            "direction": "d",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "20",
+      "startup": "i23",
+      "block": "-14c",
+      "hit": "+3c",
+      "counterHit": "+27a",
+      "notes": "* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-d+1+2",
+      "video": "File:t8-p2-kazuya-d+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/d%2B1%2B2"
+    },
+    {
+      "id": "kazuya-d-1-2-b",
+      "moveNumber": 46,
+      "command": "d+1+2,B",
+      "name": "Nejiri Uraken to Cancel",
+      "input": {
+        "notation": "d+1+2,B",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "d+1+2",
+            "direction": "d",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "B",
+            "direction": "b",
+            "buttons": [],
+            "hold": "b",
+            "holds": [
+              "b"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "L, sp",
+      "damage": "20, 0",
+      "startup": "i23, ",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-d+1+2,B",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/d%2B1%2B2%2CB"
+    },
+    {
+      "id": "kazuya-db-1",
+      "moveNumber": 47,
+      "command": "db+1",
+      "name": "",
+      "input": {
+        "notation": "db+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+1",
+            "direction": "db",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "7",
+      "startup": "i13",
+      "block": "-10",
+      "hit": "+0",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "31",
+      "wavuId": "Kazuya-db+1",
+      "video": "File:t8-p2-kazuya-db+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/db%2B1"
+    },
+    {
+      "id": "kazuya-db-1-2",
+      "moveNumber": 48,
+      "command": "db+1,2",
+      "name": "Goutsuiken",
+      "input": {
+        "notation": "db+1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+1",
+            "direction": "db",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, M,M",
+      "damage": "7, 8,15",
+      "startup": "i13, i20",
+      "block": "-19",
+      "hit": "+9a (-8)",
+      "counterHit": "",
+      "notes": "* Heat Engager\n\n* Heat Dash +5, +43d (+35)\n\n* Balcony Break\n* 4 chip damage on block\n* Combo from 1st hit with 2F delay\n* Move cannot be delayed\n* Input can be delayed by 2F",
+      "tags": {
+        "he": "",
+        "bbr": "",
+        "chp": "4"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-db+1,2",
+      "video": "File:t8-p2-kazuya-db+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/db%2B1%2C2"
+    },
+    {
+      "id": "kazuya-db-2",
+      "moveNumber": 49,
+      "command": "db+2",
+      "name": "Lion Slayer",
+      "input": {
+        "notation": "db+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+2",
+            "direction": "db",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "23",
+      "startup": "i18",
+      "block": "-4",
+      "hit": "+7c",
+      "counterHit": "+27d",
+      "notes": "Spike",
+      "tags": {
+        "spk": ""
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-db+2",
+      "video": "File:t8-p2-kazuya-db+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/db%2B2"
+    },
+    {
+      "id": "kazuya-db-3",
+      "moveNumber": 50,
+      "command": "db+3",
+      "name": "Sliding Low Kick",
+      "input": {
+        "notation": "db+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+3",
+            "direction": "db",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "14",
+      "startup": "i19~20",
+      "block": "-12c",
+      "hit": "-1",
+      "counterHit": "+7c",
+      "notes": "* High crush 6~",
+      "tags": {
+        "cs": "6~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "",
+      "wavuId": "Kazuya-db+3",
+      "video": "File:t8-p2-kazuya-db+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/db%2B3"
+    },
+    {
+      "id": "kazuya-db-4",
+      "moveNumber": 51,
+      "command": "db+4",
+      "name": "Stature Smash",
+      "input": {
+        "notation": "db+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "db+4",
+            "direction": "db",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "18",
+      "startup": "i20",
+      "block": "-12",
+      "hit": "+4",
+      "counterHit": "+17g",
+      "notes": "Flips over on grounded hit",
+      "recovery": "",
+      "wavuId": "Kazuya-db+4",
+      "video": "File:t8-p2-kazuya-db+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/db%2B4"
+    },
+    {
+      "id": "kazuya-b-1",
+      "moveNumber": 52,
+      "command": "b+1",
+      "name": "",
+      "input": {
+        "notation": "b+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "10",
+      "startup": "i11",
+      "block": "-10",
+      "hit": "+1",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "29",
+      "wavuId": "Kazuya-b+1",
+      "video": "File:t8-p2-kazuya-b+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B1"
+    },
+    {
+      "id": "kazuya-b-1-2",
+      "moveNumber": 53,
+      "command": "b+1,2",
+      "name": "Sokushitsu Goda",
+      "input": {
+        "notation": "b+1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1",
+            "direction": "b",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, m",
+      "damage": "10, 20",
+      "startup": "i11, i20",
+      "block": "-14",
+      "hit": "+9 (+0)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Combo from 1st hit\n* Can be delayed 14F\n* Combo can be delayed 10F from hit",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-b+1,2",
+      "video": "File:t8-p2-kazuya-b+1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B1%2C2"
+    },
+    {
+      "id": "kazuya-b-2",
+      "moveNumber": 54,
+      "command": "b+2",
+      "name": "",
+      "input": {
+        "notation": "b+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "12",
+      "startup": "i14",
+      "block": "-8",
+      "hit": "+4",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-b+2",
+      "video": "File:t8-p2-kazuya-b+2,2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B2"
+    },
+    {
+      "id": "kazuya-b-2-2",
+      "moveNumber": 55,
+      "command": "b+2,2",
+      "name": "",
+      "input": {
+        "notation": "b+2,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "12, 14",
+      "startup": "i14, i25",
+      "block": "-10",
+      "hit": "+1",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-b+2,2",
+      "video": "File:t8-p2-kazuya-b+2,2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B2%2C2"
+    },
+    {
+      "id": "kazuya-b-2-2-1-2",
+      "moveNumber": 56,
+      "command": "b+2,2,1+2",
+      "name": "Danzui Raizanba",
+      "input": {
+        "notation": "b+2,2,1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m, m, h",
+      "damage": "12, 14, 20",
+      "startup": "i14, ,i28~32",
+      "block": "-8",
+      "hit": "+38d (-20)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Chip damage when guarded",
+      "tags": {
+        "bbr": "",
+        "chp": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-b+2,2,1+2",
+      "video": "File:t8-p2-kazuya-b+2,2,1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B2%2C2%2C1%2B2"
+    },
+    {
+      "id": "kazuya-b-2-4",
+      "moveNumber": 57,
+      "command": "b+2,4",
+      "name": "",
+      "input": {
+        "notation": "b+2,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h",
+      "damage": "12, 12",
+      "startup": "i14, i22",
+      "block": "-3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "* Combo from 1st hit\n* Can be delayed 10F\n* Combo can be delayed 5F from hit",
+      "recovery": "",
+      "wavuId": "Kazuya-b+2,4",
+      "video": "File:t8-p2-kazuya-b+2,4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B2%2C4"
+    },
+    {
+      "id": "kazuya-b-2-4-1",
+      "moveNumber": 58,
+      "command": "b+2,4,1",
+      "name": "Rampaging Demon",
+      "input": {
+        "notation": "b+2,4,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+2",
+            "direction": "b",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, h, m",
+      "damage": "12, 12, 22",
+      "startup": "i14, ,i19",
+      "block": "-14",
+      "hit": "+11a (+2)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Combo from 2nd CH",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-b+2,4,1",
+      "video": "File:t8-p2-kazuya-b+2,4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B2%2C4%2C1"
+    },
+    {
+      "id": "kazuya-b-3",
+      "moveNumber": 59,
+      "command": "b+3",
+      "name": "",
+      "input": {
+        "notation": "b+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+3",
+            "direction": "b",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "15",
+      "startup": "i18",
+      "block": "-8",
+      "hit": "+3",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-b+3",
+      "video": "File:t8-p2-kazuya-b+3,1,4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B3"
+    },
+    {
+      "id": "kazuya-b-3-1",
+      "moveNumber": 60,
+      "command": "b+3,1",
+      "name": "",
+      "input": {
+        "notation": "b+3,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+3",
+            "direction": "b",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h",
+      "damage": "15, 10",
+      "startup": "i18, i12",
+      "block": "+0",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Jails\n* Combo from 1st hit",
+      "recovery": "",
+      "wavuId": "Kazuya-b+3,1",
+      "video": "File:t8-p2-kazuya-b+3,1,4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B3%2C1"
+    },
+    {
+      "id": "kazuya-b-3-1-4",
+      "moveNumber": 61,
+      "command": "b+3,1,4",
+      "name": "",
+      "input": {
+        "notation": "b+3,1,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+3",
+            "direction": "b",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, l",
+      "damage": "15, 10, 10",
+      "startup": "i18, ,i16",
+      "block": "-10c",
+      "hit": "+7",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-b+3,1,4",
+      "video": "File:t8-p2-kazuya-b+3,1,4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B3%2C1%2C4"
+    },
+    {
+      "id": "kazuya-b-3-1-4-1",
+      "moveNumber": 62,
+      "command": "b+3,1,4,1",
+      "name": "Demon's Wrath",
+      "input": {
+        "notation": "b+3,1,4,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+3",
+            "direction": "b",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, l, m",
+      "damage": "15, 10, 10, 15",
+      "startup": "i18, ,i15",
+      "block": "-14",
+      "hit": "+15a (+6)",
+      "counterHit": "",
+      "notes": "Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-b+3,1,4,1",
+      "video": "File:t8-p2-kazuya-b+3,1,4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B3%2C1%2C4%2C1"
+    },
+    {
+      "id": "kazuya-b-3-1-4-3",
+      "moveNumber": 63,
+      "command": "b+3,1,4,3",
+      "name": "Reign of Terror",
+      "input": {
+        "notation": "b+3,1,4,3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+3",
+            "direction": "b",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "3",
+            "buttons": [
+              "3"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h, h, l, l",
+      "damage": "15, 10, 10, 12",
+      "startup": "i18, ,i20",
+      "block": "-13c",
+      "hit": "+1",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-b+3,1,4,3",
+      "video": "File:t8-p2-kazuya-b+3,1,4,3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B3%2C1%2C4%2C3"
+    },
+    {
+      "id": "kazuya-b-4",
+      "moveNumber": 64,
+      "command": "b+4",
+      "name": "Flash Tornado",
+      "input": {
+        "notation": "b+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+4",
+            "direction": "b",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "20",
+      "startup": "i17",
+      "block": "-5",
+      "hit": "+16g",
+      "counterHit": "",
+      "notes": "* Heat Engager\n\n* Heat Dash +5, +43d (+35)\n\n* Homing\n* 6 chip damage on block",
+      "tags": {
+        "he": "",
+        "hom": "",
+        "chp": "6"
+      },
+      "recovery": "29",
+      "wavuId": "Kazuya-b+4",
+      "video": "File:t8-p2-kazuya-b+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B4"
+    },
+    {
+      "id": "kazuya-b-1-2",
+      "moveNumber": 65,
+      "command": "b+1+2",
+      "name": "Kumo Kiri",
+      "input": {
+        "notation": "b+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1+2",
+            "direction": "b",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i22",
+      "block": "-8",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "* Heat Engager\n\n* Heat Dash +5, +43d (+35)\n\n* 6 chip damage on block",
+      "tags": {
+        "he": "",
+        "chp": "6"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-b+1+2",
+      "video": "File:t8-p2-kazuya-b+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B1%2B2"
+    },
+    {
+      "id": "kazuya-b-1-4",
+      "moveNumber": 66,
+      "command": "b+1+4",
+      "name": "Lightning Screw Uppercut",
+      "input": {
+        "notation": "b+1+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "b+1+4",
+            "direction": "b",
+            "buttons": [
+              "1",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m!",
+      "damage": "60",
+      "startup": "i63",
+      "block": "",
+      "hit": "+20a(+10)",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-b+1+4",
+      "video": "File:t8-p2-kazuya-b+1+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/b%2B1%2B4"
+    },
+    {
+      "id": "kazuya-ub-1",
+      "moveNumber": 67,
+      "command": "ub+1",
+      "name": "",
+      "input": {
+        "notation": "ub+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ub+1",
+            "direction": "ub",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "12",
+      "startup": "i18",
+      "block": "-12",
+      "hit": "-1",
+      "counterHit": "-1",
+      "notes": "* Spike\n* Low crush ~9",
+      "tags": {
+        "spk": "",
+        "js9": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-ub+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ub%2B1"
+    },
+    {
+      "id": "kazuya-ub-1-2",
+      "moveNumber": 68,
+      "command": "ub+1+2",
+      "name": "Inferno",
+      "input": {
+        "notation": "ub+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ub+1+2",
+            "direction": "ub",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "32",
+      "startup": "i41~56",
+      "block": "",
+      "hit": "-7c~+8c",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* 9 chip damage on block\n* Forces tech backroll on hit\n** Opponent recovers crouching",
+      "tags": {
+        "bbr": "",
+        "chp": "9"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-ub+1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ub%2B1%2B2"
+    },
+    {
+      "id": "kazuya-uf-1",
+      "moveNumber": 69,
+      "command": "uf+1",
+      "name": "Raijen Uraken",
+      "input": {
+        "notation": "uf+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+1",
+            "direction": "uf",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "16",
+      "startup": "i20",
+      "block": "-7",
+      "hit": "+3",
+      "counterHit": "+3",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-uf+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B1"
+    },
+    {
+      "id": "kazuya-dvk-uf-1-3",
+      "moveNumber": 70,
+      "command": "DVK.uf+1,3",
+      "name": "Devil Trample",
+      "input": {
+        "notation": "DVK.uf+1,3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.uf+1",
+            "direction": "uf",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "DVK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "3",
+            "buttons": [
+              "3"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, M",
+      "damage": "16, 20",
+      "startup": "i20, i30",
+      "block": "-9",
+      "hit": "+17a (+0)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Consumes 180F? of remaining Heat time\n* Jail from 1st block\n* Combo from 1st hit\n* Available only on 1st hit or block\n* Low crush 9~27\n* Floating state 28~30",
+      "tags": {
+        "bbr": "",
+        "js": "9~27",
+        "fs": "28~30"
+      },
+      "recovery": "33",
+      "wavuId": "Kazuya-DVK.uf+1,3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.uf%2B1%2C3"
+    },
+    {
+      "id": "kazuya-uf-2",
+      "moveNumber": 71,
+      "command": "uf+2",
+      "name": "Hook",
+      "input": {
+        "notation": "uf+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+2",
+            "direction": "uf",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "17",
+      "startup": "i15",
+      "block": "-12",
+      "hit": "+9",
+      "counterHit": "",
+      "notes": "* Balcony Break on air hit",
+      "recovery": "",
+      "wavuId": "Kazuya-uf+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B2"
+    },
+    {
+      "id": "kazuya-uf-3",
+      "moveNumber": 72,
+      "command": "uf+3",
+      "name": "Searing Edge",
+      "input": {
+        "notation": "uf+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+3",
+            "direction": "uf",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "25",
+      "startup": "i19",
+      "block": "-9",
+      "hit": "+17(+9)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Low crush 9~",
+      "tags": {
+        "bbr": "",
+        "js": "9~"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-uf+3",
+      "video": "File:t8-p2-kazuya-uf+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B3"
+    },
+    {
+      "id": "kazuya-uf-4",
+      "moveNumber": 73,
+      "command": "uf+4",
+      "name": "",
+      "input": {
+        "notation": "uf+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+4",
+            "direction": "uf",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "16",
+      "startup": "i25",
+      "block": "-12",
+      "hit": "-1",
+      "counterHit": "",
+      "notes": "* Balcony Break on air hit\n* Low crush 9~",
+      "tags": {
+        "js": "9~"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-uf+4",
+      "video": "File:t8-p2-kazuya-uf+4,4,4,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B4"
+    },
+    {
+      "id": "kazuya-uf-4-4",
+      "moveNumber": 74,
+      "command": "uf+4,4",
+      "name": "",
+      "input": {
+        "notation": "uf+4,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+4",
+            "direction": "uf",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, l",
+      "damage": "16, 12",
+      "startup": "i25, ",
+      "block": "-23",
+      "hit": "+29a",
+      "counterHit": "",
+      "notes": "Combo from 1st CH",
+      "recovery": "",
+      "wavuId": "Kazuya-uf+4,4",
+      "video": "File:t8-p2-kazuya-uf+4,4,4,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B4%2C4"
+    },
+    {
+      "id": "kazuya-uf-4-4-4",
+      "moveNumber": 75,
+      "command": "uf+4,4,4",
+      "name": "",
+      "input": {
+        "notation": "uf+4,4,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+4",
+            "direction": "uf",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, l, l",
+      "damage": "16, 12, 10",
+      "startup": "i25, ",
+      "block": "-23",
+      "hit": "+17a (+10)",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-uf+4,4,4",
+      "video": "File:t8-p2-kazuya-uf+4,4,4,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B4%2C4%2C4"
+    },
+    {
+      "id": "kazuya-uf-4-4-4-4",
+      "moveNumber": 76,
+      "command": "uf+4,4,4,4",
+      "name": "Roundhouse > Triple Spin Kick",
+      "input": {
+        "notation": "uf+4,4,4,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+4",
+            "direction": "uf",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, l, l, m",
+      "damage": "16, 12, 10, 20",
+      "startup": "i25, ",
+      "block": "-17",
+      "hit": "+19a (+12)",
+      "counterHit": "",
+      "notes": "Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-uf+4,4,4,4",
+      "video": "File:t8-p2-kazuya-uf+4,4,4,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B4%2C4%2C4%2C4"
+    },
+    {
+      "id": "kazuya-1-2-3-4",
+      "moveNumber": 77,
+      "command": "1+2+3+4",
+      "name": "Ki Charge",
+      "input": {
+        "notation": "1+2+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1+2+3+4",
+            "buttons": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "-",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Shift to charging",
+      "recovery": "",
+      "wavuId": "Kazuya-1+2+3+4",
+      "video": "File:t8-p2-kazuya-1+2+3+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2B2%2B3%2B4"
+    },
+    {
+      "id": "kazuya-f-f-2",
+      "moveNumber": 78,
+      "command": "f,F+2",
+      "name": "Devil Fist",
+      "input": {
+        "notation": "f,F+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "F+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i16",
+      "block": "-9",
+      "hit": "+13cg",
+      "counterHit": "",
+      "notes": "* Heat Engager\n\n* Heat Dash +36a (+26a)\n\n* Balcony Break\n* 6 chip damage on block\n* Forces tech back roll on hit",
+      "tags": {
+        "he": "",
+        "bbr": "",
+        "chp": "6"
+      },
+      "recovery": "35",
+      "wavuId": "Kazuya-f,F+2",
+      "video": "File:t8-p2-kazuya-f,f+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2CF%2B2"
+    },
+    {
+      "id": "kazuya-f-f-3",
+      "moveNumber": 79,
+      "command": "f,F+3",
+      "name": "Left Splits Kick",
+      "input": {
+        "notation": "f,F+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "F+3",
+            "direction": "f",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "21",
+      "startup": "i20~22",
+      "block": "-3c",
+      "hit": "+46a",
+      "counterHit": "",
+      "notes": "* Spike",
+      "tags": {
+        "spk": ""
+      },
+      "recovery": "28",
+      "wavuId": "Kazuya-f,F+3",
+      "video": "File:t8-p2-kazuya-f,f+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2CF%2B3"
+    },
+    {
+      "id": "kazuya-f-f-4",
+      "moveNumber": 80,
+      "command": "f,F+4",
+      "name": "Devil's Steel Pedal",
+      "input": {
+        "notation": "f,F+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "F+4",
+            "direction": "f",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "M",
+      "damage": "22",
+      "startup": "i17~18",
+      "block": "-9",
+      "hit": "+5",
+      "counterHit": "+29a(+23)",
+      "notes": "",
+      "recovery": "29",
+      "wavuId": "Kazuya-f,F+4",
+      "video": "File:t8-p2-kazuya-f,f+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2CF%2B4"
+    },
+    {
+      "id": "kazuya-f-n-df",
+      "moveNumber": 81,
+      "command": "f,n,DF",
+      "name": "Mist Step to Wind God Step",
+      "input": {
+        "notation": "f,n,DF",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "DF",
+            "direction": "df",
+            "buttons": [],
+            "hold": "df",
+            "holds": [
+              "df"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Cannot be buffered\n* Connect to Wind God Step\n* Cost: 2F",
+      "recovery": "",
+      "wavuId": "Kazuya-f,n,DF",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2CDF"
+    },
+    {
+      "id": "kazuya-f-n-d-df",
+      "moveNumber": 82,
+      "command": "f,n,d,DF",
+      "name": "Wind God Step",
+      "input": {
+        "notation": "f,n,d,DF",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "DF",
+            "direction": "df",
+            "buttons": [],
+            "hold": "df",
+            "holds": [
+              "df"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Cannot be buffered\n* Stance moves can be buffered out of heat engager or heat dash\n* Recovers in FC at frame 20\n* Cancel to sidestep with u\n* Cancel to block with b from frames 1 to 6\n* Cancel to t1~t3 hFC with b from frames 7 to 9",
+      "transitions": [
+        "sidestep",
+        "hFC",
+        "CD"
+      ],
+      "recovery": "1",
+      "wavuId": "Kazuya-f,n,d,DF",
+      "video": "File:t8-p2-kazuya-f,n,d,df.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2CDF"
+    },
+    {
+      "id": "kazuya-f-n-d-df-4",
+      "moveNumber": 83,
+      "command": "f,n,d,DF+4",
+      "name": "Spinning Demon",
+      "input": {
+        "notation": "f,n,d,DF+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "DF+4",
+            "direction": "df",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "15",
+      "startup": "i16",
+      "block": "-23",
+      "hit": "-3c",
+      "counterHit": "+20a",
+      "notes": "",
+      "recovery": "41",
+      "wavuId": "Kazuya-f,n,d,DF+4",
+      "video": "File:t8-p2-kazuya-f,n,d,df+4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2CDF%2B4"
+    },
+    {
+      "id": "kazuya-f-n-d-df-4-1",
+      "moveNumber": 84,
+      "command": "f,n,d,DF+4,1",
+      "name": "Spinning Demon > Left Hook",
+      "input": {
+        "notation": "f,n,d,DF+4,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "DF+4",
+            "direction": "df",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-5",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "L, m",
+      "damage": "15, 24 (16)",
+      "startup": "i16, i26",
+      "block": "-16",
+      "hit": "+16a (+7) / +17a (+10)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Airborne combo from first hit (+17a (+10))",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "34",
+      "wavuId": "Kazuya-f,n,d,DF+4,1",
+      "video": "File:t8-p2-kazuya-f,n,d,df+4,1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2CDF%2B4%2C1"
+    },
+    {
+      "id": "kazuya-f-n-d-df-4-4",
+      "moveNumber": 85,
+      "command": "f,n,d,DF+4,4",
+      "name": "Illusive Demon",
+      "input": {
+        "notation": "f,n,d,DF+4,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "DF+4",
+            "direction": "df",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-5",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "L, h",
+      "damage": "15, 27 (18)",
+      "startup": "i16, i30~31",
+      "block": "-9",
+      "hit": "+17a (+8) / +10a (+9)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* Airborne combo from first hit (+10a (+9))\n* Low crush 21~46\n* Floating state 47~49",
+      "tags": {
+        "bbr": "",
+        "js": "21~46",
+        "fs": "47~49"
+      },
+      "recovery": "32",
+      "wavuId": "Kazuya-f,n,d,DF+4,4",
+      "video": "File:t8-p2-kazuya-f,n,d,df+4,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2CDF%2B4%2C4"
+    },
+    {
+      "id": "kazuya-f-n-d-df2",
+      "moveNumber": 86,
+      "command": "f,n,d,df:2",
+      "name": "Electric Wind God Fist",
+      "input": {
+        "notation": "f,n,d,df:2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "df:2",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "23",
+      "startup": "i11~12",
+      "block": "+5",
+      "hit": "+39a (+29)",
+      "counterHit": "",
+      "notes": "* 5 chip damage on block \n* Actual startup i14 (i13 if done from Mist Step)",
+      "tags": {
+        "chp": "5"
+      },
+      "recovery": "24",
+      "wavuId": "Kazuya-f,n,d,df${justFrame}2",
+      "video": "File:t8-p2-kazuya-f,n,d,dfh2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2Cdf%3A2"
+    },
+    {
+      "id": "kazuya-f-n-d-df-1",
+      "moveNumber": 87,
+      "command": "f,n,d,df+1",
+      "name": "Thunder God Fist",
+      "input": {
+        "notation": "f,n,d,df+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "23",
+      "startup": "i20~22",
+      "block": "-16",
+      "hit": "+29a (+19)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Low crush 20~41\n* Floating state 42~44",
+      "tags": {
+        "trn": "",
+        "js": "20~41",
+        "fs": "42~44"
+      },
+      "recovery": "33",
+      "wavuId": "Kazuya-f,n,d,df+1",
+      "video": "File:t8-p2-kazuya-f,n,d,df+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2Cdf%2B1"
+    },
+    {
+      "id": "kazuya-f-n-d-df-2",
+      "moveNumber": 88,
+      "command": "f,n,d,df+2",
+      "name": "Wind God Fist",
+      "input": {
+        "notation": "f,n,d,df+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "df+2",
+            "direction": "df",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "20",
+      "startup": "i11~12",
+      "block": "-10",
+      "hit": "+39a (+29)",
+      "counterHit": "",
+      "notes": "Becomes Electric Wind God Fist during Heat (Consumes 60F of remaining Heat Time)",
+      "recovery": "28",
+      "wavuId": "Kazuya-f,n,d,df+2",
+      "video": "File:t8-p2-kazuya-f,n,d,df+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2Cdf%2B2"
+    },
+    {
+      "id": "kazuya-f-n-d-df-3",
+      "moveNumber": 89,
+      "command": "f,n,d,df+3",
+      "name": "Hell Lancer",
+      "input": {
+        "notation": "f,n,d,df+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "df+3",
+            "direction": "df",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "30",
+      "startup": "i18~27",
+      "block": "-9",
+      "hit": "+12a (+2)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* 12 chip damage on block\n* Low crush 9~31\n* Floating state 32~34",
+      "tags": {
+        "bbr": "",
+        "chp": "12",
+        "js": "9~31",
+        "fs": "32~34"
+      },
+      "recovery": "28",
+      "wavuId": "Kazuya-f,n,d,df+3",
+      "video": "File:t8-p2-kazuya-f,n,d,df+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2Cdf%2B3"
+    },
+    {
+      "id": "kazuya-f-n-d-df-1-2",
+      "moveNumber": 90,
+      "command": "f,n,d,df+1+2",
+      "name": "Parricide Fist",
+      "input": {
+        "notation": "f,n,d,df+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "df+1+2",
+            "direction": "df",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "33",
+      "startup": "i24",
+      "block": "+5",
+      "hit": "+25a (+15)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Balcony Break\n* 9 chip damage on block",
+      "tags": {
+        "trn": "",
+        "bbr": "",
+        "chp": "9"
+      },
+      "recovery": "30",
+      "wavuId": "Kazuya-f,n,d,df+1+2",
+      "video": "File:t8-p2-kazuya-f,n,d,df+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cn%2Cd%2Cdf%2B1%2B2"
+    },
+    {
+      "id": "kazuya-uf-n-4",
+      "moveNumber": 91,
+      "command": "uf,n,4",
+      "name": "Delayed Rising Toe Kick",
+      "input": {
+        "notation": "uf,n,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf",
+            "direction": "uf",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "20",
+      "startup": "i23",
+      "block": "-13",
+      "hit": "+32a(+22)",
+      "counterHit": "",
+      "notes": "* Low crush 9~",
+      "tags": {
+        "js": "9~"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-uf,n,4",
+      "video": "File:t8-p2-kazuya-uf,n,4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2Cn%2C4"
+    },
+    {
+      "id": "kazuya-f-f-f-3",
+      "moveNumber": 92,
+      "command": "f,f,F+3",
+      "name": "Leaping Side Kick",
+      "input": {
+        "notation": "f,f,F+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "N",
+            "direction": "N",
+            "buttons": []
+          },
+          {
+            "id": "step-3",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "F+3",
+            "direction": "f",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "30",
+      "startup": "i22~25",
+      "block": "+6",
+      "hit": "+13a (+3)",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* 9 chip damage on block\n* Low crush 3~25\n* Floating state 26~28",
+      "tags": {
+        "bbr": "",
+        "chp": "9",
+        "js": "3~25",
+        "fs": "26~28"
+      },
+      "recovery": "34",
+      "wavuId": "Kazuya-f,f,F+3",
+      "video": "File:t8-p2-kazuya-f,f,f+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2Cf%2CF%2B3"
+    },
+    {
+      "id": "kazuya-ws1",
+      "moveNumber": 93,
+      "command": "ws1",
+      "name": "Uppercut",
+      "input": {
+        "notation": "ws1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ws1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "condition": "whileStanding"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "10",
+      "startup": "i13~14",
+      "block": "-5",
+      "hit": "+5",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "24",
+      "wavuId": "Kazuya-ws1",
+      "video": "File:t8-p2-kazuya-ws1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ws1"
+    },
+    {
+      "id": "kazuya-ws1-2",
+      "moveNumber": 94,
+      "command": "ws1,2",
+      "name": "Twin Pistons",
+      "input": {
+        "notation": "ws1,2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ws1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "condition": "whileStanding"
+          },
+          {
+            "id": "step-2",
+            "notation": "2",
+            "buttons": [
+              "2"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "10, 12",
+      "startup": "i13~14, i22~23",
+      "block": "-12",
+      "hit": "+73a(+57)",
+      "counterHit": "",
+      "notes": "* Tornado\n* Combo from 1st hit\n* Interrupt with i2 from 1st block",
+      "tags": {
+        "trn": "",
+        "intr": "2"
+      },
+      "recovery": "30",
+      "wavuId": "Kazuya-ws1,2",
+      "video": "File:t8-p2-kazuya-ws1,2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ws1%2C2"
+    },
+    {
+      "id": "kazuya-ws2",
+      "moveNumber": 95,
+      "command": "ws2",
+      "name": "Demon God Fist",
+      "input": {
+        "notation": "ws2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ws2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "condition": "whileStanding"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "25",
+      "startup": "i16~17",
+      "block": "-18",
+      "hit": "+57a",
+      "counterHit": "",
+      "notes": "* Homing\n* Crumple stun\n* Recovers 5f faster on hit (t49 r32)",
+      "tags": {
+        "hom": ""
+      },
+      "recovery": "37",
+      "wavuId": "Kazuya-ws2",
+      "video": "File:t8-p2-kazuya-ws2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ws2"
+    },
+    {
+      "id": "kazuya-ws3",
+      "moveNumber": 96,
+      "command": "ws3",
+      "name": "Engetsusen",
+      "input": {
+        "notation": "ws3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ws3",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "condition": "whileStanding"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "24",
+      "startup": "i21~23",
+      "block": "-5",
+      "hit": "+20a (+11)",
+      "counterHit": "",
+      "notes": "* Homing\n* Balcony Break",
+      "tags": {
+        "hom": "",
+        "bbr": ""
+      },
+      "recovery": "28",
+      "wavuId": "Kazuya-ws3",
+      "video": "File:t8-p2-kazuya-ws3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ws3"
+    },
+    {
+      "id": "kazuya-ws4",
+      "moveNumber": 97,
+      "command": "ws4",
+      "name": "Toe Smash",
+      "input": {
+        "notation": "ws4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ws4",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "condition": "whileStanding"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "13",
+      "startup": "i11~12",
+      "block": "-3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "21",
+      "wavuId": "Kazuya-ws4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ws4"
+    },
+    {
+      "id": "kazuya-ws4-4",
+      "moveNumber": 98,
+      "command": "ws4,4",
+      "name": "Tsunami Kick",
+      "input": {
+        "notation": "ws4,4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ws4",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "condition": "whileStanding"
+          },
+          {
+            "id": "step-2",
+            "notation": "4",
+            "buttons": [
+              "4"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "13, 16",
+      "startup": "i11~12, i15~16",
+      "block": "-15",
+      "hit": "+0c",
+      "counterHit": "",
+      "notes": "* Jail from 1st block\n* Combo from 1st hit",
+      "recovery": "33",
+      "wavuId": "Kazuya-ws4,4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ws4%2C4"
+    },
+    {
+      "id": "kazuya-ws1-2",
+      "moveNumber": 99,
+      "command": "ws1+2",
+      "name": "Fujin Uraken",
+      "input": {
+        "notation": "ws1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "ws1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "condition": "whileStanding",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "25",
+      "startup": "i13~14",
+      "block": "-9",
+      "hit": "+8",
+      "counterHit": "+24a",
+      "notes": "",
+      "recovery": "28",
+      "wavuId": "Kazuya-ws1+2",
+      "video": "File:t8-p2-kazuya-ws1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/ws1%2B2"
+    },
+    {
+      "id": "kazuya-ss-3",
+      "moveNumber": 100,
+      "command": "SS.3",
+      "name": "Shattered Spine",
+      "input": {
+        "notation": "SS.3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SS.3",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "stance": "SS"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "23",
+      "startup": "i23",
+      "block": "-7",
+      "hit": "+16a (+7)",
+      "counterHit": "+50a",
+      "notes": "Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "29",
+      "wavuId": "Kazuya-SS.3",
+      "video": "File:t8-p2-kazuya-ss.3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/SS.3"
+    },
+    {
+      "id": "kazuya-ss-4",
+      "moveNumber": 101,
+      "command": "SS.4",
+      "name": "",
+      "input": {
+        "notation": "SS.4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SS.4",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "stance": "SS"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "14",
+      "startup": "i15",
+      "block": "-6",
+      "hit": "+4",
+      "counterHit": "",
+      "notes": "Balcony Break",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "26",
+      "wavuId": "Kazuya-SS.4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/SS.4"
+    },
+    {
+      "id": "kazuya-ss-4-1",
+      "moveNumber": 102,
+      "command": "SS.4,1",
+      "name": "Hanetoguro",
+      "input": {
+        "notation": "SS.4,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SS.4",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "stance": "SS"
+          },
+          {
+            "id": "step-2",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m, m",
+      "damage": "14, 22",
+      "startup": "i15, i21~22",
+      "block": "-13",
+      "hit": "+21a (+12)",
+      "counterHit": "",
+      "notes": "* Strong Aerial Tailspin\n* Elbow\n* Combo from 1st hit with 9f delay\n* Move can be delayed 9F\n* Recovers 5F faster on hit (t65 r28)",
+      "tags": {
+        "elb": ""
+      },
+      "recovery": "33",
+      "wavuId": "Kazuya-SS.4,1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/SS.4%2C1"
+    },
+    {
+      "id": "kazuya-ss-1-2",
+      "moveNumber": 103,
+      "command": "SS.1+2",
+      "name": "Elkeid",
+      "input": {
+        "notation": "SS.1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "SS.1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "SS",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "25",
+      "startup": "i19~20",
+      "block": "+5",
+      "hit": "+26g",
+      "counterHit": "",
+      "notes": "* Homing\n* 7 chip damage on block\n* Transition to r18 CD with DF\n** Transition to r19? forward dash with f,n,f (+4?/+25g?)",
+      "tags": {
+        "hom": "",
+        "chp": "7"
+      },
+      "transitions": [
+        "CD",
+        "forward"
+      ],
+      "recovery": "28",
+      "wavuId": "Kazuya-SS.1+2",
+      "video": "File:t8-p2-kazuya-ss.1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/SS.1%2B2"
+    },
+    {
+      "id": "kazuya-fc-df-3-4",
+      "moveNumber": 104,
+      "command": "FC.df+3+4",
+      "name": "Tombstone Crusher",
+      "input": {
+        "notation": "FC.df+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FC.df+3+4",
+            "direction": "df",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "stance": "FC",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "24",
+      "startup": "i23",
+      "block": "-11c",
+      "hit": "+11a",
+      "counterHit": "",
+      "notes": "* High crush 1~62\n* Floating state 13~53",
+      "tags": {
+        "cs": "1~62",
+        "fs": "13~53"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "39",
+      "wavuId": "Kazuya-FC.df+3+4",
+      "video": "File:t8-p2-kazuya-fc.df+3+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/FC.df%2B3%2B4"
+    },
+    {
+      "id": "kazuya-back-to-wall-b-b-ub",
+      "moveNumber": 105,
+      "command": "(back to wall).b,b,ub",
+      "name": "Wall Jumping Attack",
+      "input": {
+        "notation": "(back to wall).b,b,ub",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "(back to wall).b",
+            "direction": "b",
+            "buttons": [],
+            "holds": [],
+            "stance": "(back to wall)"
+          },
+          {
+            "id": "step-2",
+            "notation": "N",
+            "direction": "N",
+            "buttons": []
+          },
+          {
+            "id": "step-3",
+            "notation": "b",
+            "direction": "b",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "ub",
+            "direction": "ub",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "25",
+      "startup": "i29",
+      "block": "-1",
+      "hit": "+45d (-13)",
+      "counterHit": "",
+      "notes": "* Air Status 5F\n* is8~13",
+      "tags": {
+        "is": "8~13"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-(back to wall).b,b,ub",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/(back%20to%20wall).b%2Cb%2Cub"
+    },
+    {
+      "id": "kazuya-bt-1",
+      "moveNumber": 106,
+      "command": "BT.1",
+      "name": "",
+      "input": {
+        "notation": "BT.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "BT.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "BT"
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "15",
+      "startup": "i8",
+      "block": "-3",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "22",
+      "wavuId": "Kazuya-BT.1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/BT.1"
+    },
+    {
+      "id": "kazuya-bt-3",
+      "moveNumber": 107,
+      "command": "BT.3",
+      "name": "",
+      "input": {
+        "notation": "BT.3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "BT.3",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "stance": "BT"
+          }
+        ]
+      },
+      "hitLevel": "h",
+      "damage": "18",
+      "startup": "i10",
+      "block": "-8",
+      "hit": "+8",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "27",
+      "wavuId": "Kazuya-BT.3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/BT.3"
+    },
+    {
+      "id": "kazuya-bt-d-1",
+      "moveNumber": 108,
+      "command": "BT.d+1",
+      "name": "",
+      "input": {
+        "notation": "BT.d+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "BT.d+1",
+            "direction": "d",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "BT",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "sl",
+      "damage": "15",
+      "startup": "i10",
+      "block": "-5",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* High crush 1~",
+      "tags": {
+        "cs": "1~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "24",
+      "wavuId": "Kazuya-BT.d+1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/BT.d%2B1"
+    },
+    {
+      "id": "kazuya-bt-d-3",
+      "moveNumber": 109,
+      "command": "BT.d+3",
+      "name": "",
+      "input": {
+        "notation": "BT.d+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "BT.d+3",
+            "direction": "d",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "stance": "BT",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "6",
+      "startup": "i12",
+      "block": "-15",
+      "hit": "-4",
+      "counterHit": "",
+      "notes": "* High crush 1~",
+      "tags": {
+        "cs": "1~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "34",
+      "wavuId": "Kazuya-BT.d+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/BT.d%2B3"
+    },
+    {
+      "id": "kazuya-bt-u-3",
+      "moveNumber": 110,
+      "command": "BT.u+3",
+      "name": "",
+      "input": {
+        "notation": "BT.u+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "BT.u+3",
+            "direction": "u",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "stance": "BT",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "18",
+      "startup": "i9",
+      "block": "-12",
+      "hit": "+19a (+9)",
+      "counterHit": "",
+      "notes": "* Low crush 9~24\n* Floating state 25~27",
+      "tags": {
+        "js": "9~24",
+        "fs": "25~27"
+      },
+      "recovery": "31",
+      "wavuId": "Kazuya-BT.u+3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/BT.u%2B3"
+    },
+    {
+      "id": "kazuya-dvk-1-4",
+      "moveNumber": 111,
+      "command": "DVK.1+4",
+      "name": "Roar of the Devil",
+      "input": {
+        "notation": "DVK.1+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.1+4",
+            "buttons": [
+              "1",
+              "4"
+            ],
+            "holds": [],
+            "stance": "DVK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "M",
+      "damage": "27",
+      "startup": "i21~31",
+      "block": "-9",
+      "hit": "+3a",
+      "counterHit": "",
+      "notes": "* Tornado\n* Reversal Break\n* Balcony Breakif an attack is absorbed\n* Consumes 450F of remaining Heat time\n* -7 and 10 chip damage on block or +8a (-1) on hit after attack absorption\n* More evasive when performed from crouching state\n* Power crush 6~20",
+      "tags": {
+        "trn": "",
+        "rbr": "",
+        "pc": "6~20"
+      },
+      "recovery": "28",
+      "wavuId": "Kazuya-DVK.1+4",
+      "video": "File:t8-p2-kazuya-dvk.1+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.1%2B4"
+    },
+    {
+      "id": "kazuya-dvk-3-4",
+      "moveNumber": 112,
+      "command": "DVK.3+4",
+      "name": "Devil Blaster",
+      "input": {
+        "notation": "DVK.3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.3+4",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "stance": "DVK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "M!",
+      "damage": "30",
+      "startup": "i60~90",
+      "block": "",
+      "hit": "-49c~-19c",
+      "counterHit": "",
+      "notes": "* Balcony Break\n* -45c~-41c on average\n* Consumes 150F of remaining Heat time\n* Forces tech back roll on hit\n* Low crush 20~134\n* Floating state 135~137",
+      "tags": {
+        "bbr": "",
+        "js": "20~134",
+        "fs": "135~137"
+      },
+      "recovery": "67",
+      "wavuId": "Kazuya-DVK.3+4",
+      "video": "File:t8-p2-kazuya-dvk.3+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.3%2B4"
+    },
+    {
+      "id": "kazuya-dvk-otg-db-1-2",
+      "moveNumber": 113,
+      "command": "DVK.OTG.db+1+2",
+      "name": "Grand Inferno",
+      "input": {
+        "notation": "DVK.OTG.db+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.OTG.db+1+2",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "DVK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "20",
+      "startup": "i24~29",
+      "block": "-13~-8",
+      "hit": "+13a (+1)",
+      "counterHit": "+16d",
+      "notes": "* Balcony Break on airborne hit\n* +6c on standing normal hit\n* Consumes 90F of remaining Heat time",
+      "recovery": "27",
+      "wavuId": "Kazuya-DVK.OTG.db+1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.OTG.db%2B1%2B2"
+    },
+    {
+      "id": "kazuya-dvk-ss-2",
+      "moveNumber": 114,
+      "command": "DVK.SS.2",
+      "name": "Devil Twister",
+      "input": {
+        "notation": "DVK.SS.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.SS.2",
+            "buttons": [],
+            "holds": [],
+            "stance": "DVK"
+          }
+        ]
+      },
+      "hitLevel": "m",
+      "damage": "25",
+      "startup": "i17~18",
+      "block": "-15",
+      "hit": "+76a",
+      "counterHit": "",
+      "notes": "* Tornado\n* Sidestep adds 9f, effective move startup: i26\n* Consumes 150F of remaining Heat time",
+      "tags": {
+        "trn": ""
+      },
+      "recovery": "38",
+      "wavuId": "Kazuya-DVK.SS.2",
+      "video": "File:t8-p2-kazuya-dvk.ss.2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.SS.2"
+    },
+    {
+      "id": "kazuya-dvk-db-3-4",
+      "moveNumber": 115,
+      "command": "DVK.db+3+4",
+      "name": "Devil Impact",
+      "input": {
+        "notation": "DVK.db+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.db+3+4",
+            "direction": "db",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "stance": "DVK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "(10)",
+      "startup": "i24",
+      "block": "-19",
+      "hit": "+2",
+      "counterHit": "",
+      "notes": "* Deals 10 recoverable damage on hit - Cannot K.O\n* Unparryable (projectile?)\n* Consumes 150F? of remaining Heat time\n* Transition to r10 CD with DF (-10?/+11)\n** -10 on block when performing stance actions, cannot guard i23 moves\n** Transition to r22 forward dash with f,n,f (-21?/+0)",
+      "transitions": [
+        "CD",
+        "forward"
+      ],
+      "recovery": "38",
+      "wavuId": "Kazuya-DVK.db+3+4",
+      "video": "File:t8-p2-kazuya-dvk.db+3+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.db%2B3%2B4"
+    },
+    {
+      "id": "kazuya-dvk-f-f-2",
+      "moveNumber": 116,
+      "command": "DVK.f,F+2",
+      "name": "Chaos Inferno",
+      "input": {
+        "notation": "DVK.f,F+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.f",
+            "direction": "f",
+            "buttons": [],
+            "holds": [],
+            "stance": "DVK"
+          },
+          {
+            "id": "step-2",
+            "notation": "F+2",
+            "direction": "f",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,th",
+      "damage": "20,20",
+      "startup": "i16",
+      "block": "-9",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Transition to throw on hit\n* Consumes 150F? of remaining Heat time on throw hit\n* Increased tracking to left sidesteps during Heat\n* Throw can be canceled with B\n* 6 chip damage on block",
+      "tags": {
+        "chp": "6"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-DVK.f,F+2",
+      "video": "File:t8-p2-kazuya-dvk.f,f+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.f%2CF%2B2"
+    },
+    {
+      "id": "kazuya-dvk-f-n-d-df-1",
+      "moveNumber": 117,
+      "command": "DVK.f,n,d,df+1",
+      "name": "Damnation",
+      "input": {
+        "notation": "DVK.f,n,d,df+1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.f",
+            "direction": "f",
+            "buttons": [],
+            "holds": [],
+            "stance": "DVK"
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "df+1",
+            "direction": "df",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "m,th",
+      "damage": "23,15",
+      "startup": "i20~22",
+      "block": "-16",
+      "hit": "-5d",
+      "counterHit": "",
+      "notes": "* Floor Break\n* Consumes 120F of remaining Heat time on throw hit\n* Throw can be canceled with B\n* Opponent recovers FDFA\n* Low crush 20~41\n* Floating state 42~44",
+      "tags": {
+        "fbr": "",
+        "js": "20~41",
+        "fs": "42~44"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-DVK.f,n,d,df+1",
+      "video": "File:t8-p2-kazuya-dvk.f,n,d,df+1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.f%2Cn%2Cd%2Cdf%2B1"
+    },
+    {
+      "id": "kazuya-dvk-f-n-d-df-3",
+      "moveNumber": 118,
+      "command": "DVK.f,n,d,df+3",
+      "name": "Tempest Blaster",
+      "input": {
+        "notation": "DVK.f,n,d,df+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.f",
+            "direction": "f",
+            "buttons": [],
+            "holds": [],
+            "stance": "DVK"
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "df+3",
+            "direction": "df",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h,t",
+      "damage": "30,20",
+      "startup": "i18~27,i20~30",
+      "block": "-2~+8",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Consumes 180F of remaining Heat time\n* Extension available only on hit or block\n* Extension can be canceled with b\n* 16 chip damage on block\n* Low crush 9~",
+      "tags": {
+        "chp": "16",
+        "js": "9~"
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-DVK.f,n,d,df+3",
+      "video": "File:t8-p2-kazuya-dvk.f,n,d,df+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.f%2Cn%2Cd%2Cdf%2B3"
+    },
+    {
+      "id": "kazuya-dvk-ub-1-2",
+      "moveNumber": 119,
+      "command": "DVK.ub+1+2",
+      "name": "Inferno",
+      "input": {
+        "notation": "DVK.ub+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.ub+1+2",
+            "direction": "ub",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "DVK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h!",
+      "damage": "40",
+      "startup": "i41~56",
+      "block": "",
+      "hit": "-12c~+3c",
+      "counterHit": "",
+      "notes": "* Consumes 150F? of remaining Heat time\n* -12c~-7c on average\n* Forces backroll on hit",
+      "recovery": "45?",
+      "wavuId": "Kazuya-DVK.ub+1+2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.ub%2B1%2B2"
+    },
+    {
+      "id": "kazuya-dvk-u-1-2",
+      "moveNumber": 120,
+      "command": "DVK.u+1+2",
+      "name": "Air Inferno",
+      "input": {
+        "notation": "DVK.u+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.u+1+2",
+            "direction": "u",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "DVK",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "h!",
+      "damage": "27",
+      "startup": "i18~35",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "* Hits airborne opponents only\n* Consumes 60F? of remaining Heat time",
+      "recovery": "8",
+      "wavuId": "Kazuya-DVK.u+1+2",
+      "video": "File:t8-p2-kazuya-dvk.uf+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.u%2B1%2B2"
+    },
+    {
+      "id": "kazuya-otg-d-3-4",
+      "moveNumber": 121,
+      "command": "OTG.d+3+4",
+      "name": "Oni Stomp",
+      "input": {
+        "notation": "OTG.d+3+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "OTG.d+3+4",
+            "direction": "d",
+            "buttons": [
+              "3",
+              "4"
+            ],
+            "holds": [],
+            "stance": "OTG",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "25",
+      "startup": "i23",
+      "block": "-12",
+      "hit": "-1",
+      "counterHit": "",
+      "notes": "",
+      "recovery": "",
+      "wavuId": "Kazuya-OTG.d+3+4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/OTG.d%2B3%2B4"
+    },
+    {
+      "id": "kazuya-f-even-numbers-frames-n",
+      "moveNumber": 122,
+      "command": "f,(even numbers frames).n",
+      "name": "Mist Step (Right Side)",
+      "input": {
+        "notation": "f,(even numbers frames).n",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "(even numbers frames).n",
+            "direction": "N",
+            "buttons": [],
+            "holds": [],
+            "stance": "(even numbers frames)"
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "Sidesteps right",
+      "recovery": "",
+      "wavuId": "Kazuya-f,(even numbers frames).n",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2C(even%20numbers%20frames).n"
+    },
+    {
+      "id": "kazuya-f-odd-numbers-frames-n",
+      "moveNumber": 123,
+      "command": "f,(odd numbers frames).n",
+      "name": "Mist Step (Left Side)",
+      "input": {
+        "notation": "f,(odd numbers frames).n",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "f",
+            "direction": "f",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-2",
+            "notation": "(odd numbers frames).n",
+            "direction": "N",
+            "buttons": [],
+            "holds": [],
+            "stance": "(odd numbers frames)"
+          }
+        ]
+      },
+      "hitLevel": "sp",
+      "damage": "",
+      "startup": "",
+      "block": "",
+      "hit": "",
+      "counterHit": "",
+      "notes": "Sidesteps left",
+      "recovery": "",
+      "wavuId": "Kazuya-f,(odd numbers frames).n",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/f%2C(odd%20numbers%20frames).n"
+    },
+    {
+      "id": "kazuya-dvk-f-n-d-df-4-1-1",
+      "moveNumber": 124,
+      "command": "DVK.f,n,d,DF+4,1,1",
+      "name": "Abyss Damnation",
+      "input": {
+        "notation": "DVK.f,n,d,DF+4,1,1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.f",
+            "direction": "f",
+            "buttons": [],
+            "holds": [],
+            "stance": "DVK"
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "DF+4",
+            "direction": "df",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-5",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-6",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "L, m, m,th",
+      "damage": "15, 24 (16), 17,15",
+      "startup": "i16, ,i24~26",
+      "block": "-19",
+      "hit": "-5d",
+      "counterHit": "",
+      "notes": "* Floor Break\n* Consumes 600F of remaining Heat time on throw hit\n* Combo from 1st hit with 9F delay\n* Move can be delayed by 7F\n* Input can be delayed by 9F\n* Low crush 24~",
+      "tags": {
+        "fbr": "",
+        "js": "24~"
+      },
+      "recovery": "36?",
+      "wavuId": "Kazuya-f,n,d,DF+4,1,DVK.1",
+      "video": "File:t8-p2-kazuya-f,n,d,df+4,1,dvk.1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.f%2Cn%2Cd%2CDF%2B4%2C1%2C1"
+    },
+    {
+      "id": "kazuya-dvk-f-n-d-df-4-1-1-b",
+      "moveNumber": 125,
+      "command": "DVK.f,n,d,DF+4,1,1,B",
+      "name": "Spinning Demon to Left Hook > Thunder God Fist",
+      "input": {
+        "notation": "DVK.f,n,d,DF+4,1,1,B",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "DVK.f",
+            "direction": "f",
+            "buttons": [],
+            "holds": [],
+            "stance": "DVK"
+          },
+          {
+            "id": "step-2",
+            "notation": "n",
+            "direction": "N",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-3",
+            "notation": "d",
+            "direction": "d",
+            "buttons": [],
+            "holds": []
+          },
+          {
+            "id": "step-4",
+            "notation": "DF+4",
+            "direction": "df",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          },
+          {
+            "id": "step-5",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-6",
+            "notation": "1",
+            "buttons": [
+              "1"
+            ],
+            "holds": []
+          },
+          {
+            "id": "step-7",
+            "notation": "B",
+            "direction": "b",
+            "buttons": [],
+            "hold": "b",
+            "holds": [
+              "b"
+            ]
+          }
+        ]
+      },
+      "hitLevel": "L, m, m",
+      "damage": "15, 24 (16), 17",
+      "startup": "i16, ,i24~26",
+      "block": "-19",
+      "hit": "+26a (+16)",
+      "counterHit": "",
+      "notes": "* Low crush 24~",
+      "tags": {
+        "js": "24~"
+      },
+      "recovery": "36?",
+      "wavuId": "Kazuya-f,n,d,DF+4,1,DVK.1,B",
+      "video": "File:t8-p2-kazuya-f,n,d,df+4,1,dvk.1.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/DVK.f%2Cn%2Cd%2CDF%2B4%2C1%2C1%2CB"
+    },
+    {
+      "id": "kazuya-hfc-1",
+      "moveNumber": 126,
+      "command": "hFC.1",
+      "name": "Crouch Jab",
+      "input": {
+        "notation": "hFC.1",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "hFC.1",
+            "buttons": [
+              "1"
+            ],
+            "holds": [],
+            "stance": "hFC"
+          }
+        ]
+      },
+      "hitLevel": "sl",
+      "damage": "5",
+      "startup": "i10",
+      "block": "-5",
+      "hit": "+6",
+      "counterHit": "",
+      "notes": "* Transition to r24 with f\n* +6c on crouching hit\n* High crush 1~",
+      "tags": {
+        "cs": "1~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "24",
+      "wavuId": "Kazuya-FC.1",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/hFC.1"
+    },
+    {
+      "id": "kazuya-hfc-2",
+      "moveNumber": 127,
+      "command": "hFC.2",
+      "name": "Crouch Straight",
+      "input": {
+        "notation": "hFC.2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "hFC.2",
+            "buttons": [
+              "2"
+            ],
+            "holds": [],
+            "stance": "hFC"
+          }
+        ]
+      },
+      "hitLevel": "sl",
+      "damage": "8",
+      "startup": "i11",
+      "block": "-4",
+      "hit": "+7",
+      "counterHit": "",
+      "notes": "* +7c on crouching hit\n* High crush 1~",
+      "tags": {
+        "cs": "1~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "23",
+      "wavuId": "Kazuya-FC.2",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/hFC.2"
+    },
+    {
+      "id": "kazuya-hfc-3",
+      "moveNumber": 128,
+      "command": "hFC.3",
+      "name": "Crouch Spin Kick",
+      "input": {
+        "notation": "hFC.3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "hFC.3",
+            "buttons": [
+              "3"
+            ],
+            "holds": [],
+            "stance": "hFC"
+          }
+        ]
+      },
+      "hitLevel": "L",
+      "damage": "10",
+      "startup": "i16",
+      "block": "-17",
+      "hit": "-6",
+      "counterHit": "",
+      "notes": "* -6c on crouching hit\n* High crush 1~",
+      "tags": {
+        "cs": "1~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "36",
+      "wavuId": "Kazuya-FC.3",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/hFC.3"
+    },
+    {
+      "id": "kazuya-hfc-4",
+      "moveNumber": 129,
+      "command": "hFC.4",
+      "name": "Crouch Shin Kick",
+      "input": {
+        "notation": "hFC.4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "hFC.4",
+            "buttons": [
+              "4"
+            ],
+            "holds": [],
+            "stance": "hFC"
+          }
+        ]
+      },
+      "hitLevel": "l",
+      "damage": "6",
+      "startup": "i12",
+      "block": "-15",
+      "hit": "-4",
+      "counterHit": "",
+      "notes": "* -4c on crouching hit\n* High crush 1~",
+      "tags": {
+        "cs": "1~"
+      },
+      "transitions": [
+        "FC"
+      ],
+      "recovery": "34",
+      "wavuId": "Kazuya-FC.4",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/hFC.4"
+    },
+    {
+      "id": "kazuya-1-3",
+      "moveNumber": 130,
+      "command": "1+3",
+      "name": "Double High Sweep",
+      "input": {
+        "notation": "1+3",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "1+3",
+            "buttons": [
+              "1",
+              "3"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th(h)",
+      "damage": "35",
+      "startup": "i12~14",
+      "block": "+0",
+      "hit": "+2d",
+      "counterHit": "",
+      "notes": "* Homing\n* Throw break: 1 or 2\n* Recovers BT on break",
+      "tags": {
+        "hom": ""
+      },
+      "recovery": "31",
+      "wavuId": "Kazuya-1+3",
+      "video": "File:t8-p2-kazuya-1+3.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/1%2B3"
+    },
+    {
+      "id": "kazuya-2-4",
+      "moveNumber": 131,
+      "command": "2+4",
+      "name": "Lightning Crash",
+      "input": {
+        "notation": "2+4",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "2+4",
+            "buttons": [
+              "2",
+              "4"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th(h)",
+      "damage": "35",
+      "startup": "i12~14",
+      "block": "+0",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Homing\n* Throw break: 1 or 2",
+      "tags": {
+        "hom": ""
+      },
+      "recovery": "31",
+      "wavuId": "Kazuya-2+4",
+      "video": "File:t8-p2-kazuya-2+4.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/2%2B4"
+    },
+    {
+      "id": "kazuya-back-throw",
+      "moveNumber": 132,
+      "command": "Back throw",
+      "name": "Reverse Neck Throw",
+      "input": {
+        "notation": "Back throw",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "Back throw",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "th(h)",
+      "damage": "50",
+      "startup": "i12~14",
+      "block": "",
+      "hit": "+3d",
+      "counterHit": "",
+      "notes": "* Throw Break: none",
+      "recovery": "",
+      "wavuId": "Kazuya-Back throw",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/Back%20throw"
+    },
+    {
+      "id": "kazuya-fc-db-1-2",
+      "moveNumber": 133,
+      "command": "FC.db+1+2",
+      "name": "Gates of Hell",
+      "input": {
+        "notation": "FC.db+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "FC.db+1+2",
+            "direction": "db",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "stance": "FC",
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th(h)",
+      "damage": "40",
+      "startup": "i12~14",
+      "block": "-6",
+      "hit": "-3d",
+      "counterHit": "",
+      "notes": "Throw break: 1+2",
+      "recovery": "",
+      "wavuId": "Kazuya-FC.db+1+2",
+      "video": "File:t8-p2-kazuya-fc.db+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/FC.db%2B1%2B2"
+    },
+    {
+      "id": "kazuya-left-throw",
+      "moveNumber": 134,
+      "command": "Left throw",
+      "name": "Steel Pedal Drop",
+      "input": {
+        "notation": "Left throw",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "Left throw",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "th(h)",
+      "damage": "40",
+      "startup": "i12~14",
+      "block": "-3",
+      "hit": "+0d",
+      "counterHit": "",
+      "notes": "* Throw break: 1\n* Floor Break",
+      "tags": {
+        "fbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-Left throw",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/Left%20throw"
+    },
+    {
+      "id": "kazuya-right-throw",
+      "moveNumber": 135,
+      "command": "Right throw",
+      "name": "Skull Smash",
+      "input": {
+        "notation": "Right throw",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "Right throw",
+            "buttons": [],
+            "holds": []
+          }
+        ]
+      },
+      "hitLevel": "th(h)",
+      "damage": "40",
+      "startup": "i12~14",
+      "block": "-3",
+      "hit": "-4d",
+      "counterHit": "",
+      "notes": "Throw break: 2",
+      "recovery": "",
+      "wavuId": "Kazuya-Right throw",
+      "video": "",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/Right%20throw"
+    },
+    {
+      "id": "kazuya-uf-1-2",
+      "moveNumber": 136,
+      "command": "uf+1+2",
+      "name": "Stonehead",
+      "input": {
+        "notation": "uf+1+2",
+        "steps": [
+          {
+            "id": "step-1",
+            "notation": "uf+1+2",
+            "direction": "uf",
+            "buttons": [
+              "1",
+              "2"
+            ],
+            "holds": [],
+            "timing": {
+              "type": "simultaneous",
+              "toleranceFrames": 2
+            }
+          }
+        ]
+      },
+      "hitLevel": "th(h)",
+      "damage": "35",
+      "startup": "i12~14",
+      "block": "+0",
+      "hit": "+26d (+8)",
+      "counterHit": "",
+      "notes": "* Throw break: 1+2\n* Balcony Break\n* Side switch on break\n* 15 additional damage on wall hit",
+      "tags": {
+        "bbr": ""
+      },
+      "recovery": "",
+      "wavuId": "Kazuya-uf+1+2",
+      "video": "File:t8-p2-kazuya-uf+1+2.mp4",
+      "image": "",
+      "source": "https://tekkendocs.com/t8/kazuya/uf%2B1%2B2"
+    }
+  ]
+}
