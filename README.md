@@ -1,35 +1,32 @@
-# Tekken Interactive Combo Trainer
+# Combo Trainer
 
-A Vue 3 training tool for learning Tekken 8 execution step by step.
+A Vue 3 practice tool for Tekken 8 combos. Pick a fighter and a combo, then drill it with a
+controller or keyboard while every input is checked live.
 
-The project started as a rhythm-style combo trainer, but is being migrated toward an educational practice-mode experience. The current codebase keeps the legacy rhythm mode while adding a new interactive trainer built around semantic combo steps, input parsing, character state, and real frame data.
+See `PRODUCT.md` for what the product is for and `DESIGN.md` for the visual system.
 
-## Current Status
+## How practice works
 
-Implemented:
+- **Steps**: one move at a time. A clean input moves you to the next step.
+- **Segments**: short overlapping chunks of the route. Each one has to land a number of
+  times in a row (1, 3 or 5, set in Controls) before the next one starts.
+- **Full combo**: the whole route, repeated for streaks.
 
-- Character and combo selection.
-- Keyboard and Gamepad API input.
-- Configurable keyboard/gamepad bindings.
-- Control display layouts: Tekken, Xbox, PlayStation, Arcade, Keyboard.
-- Command parser for Tekken notation.
-- Central `InputEngine` and `InputBuffer`.
-- Move validation with useful diagnostics.
-- Character execution context for stance/posture validation.
-- `Learn`, `Practice`, and `Challenge` training modes.
-- Step-based interactive UI.
-- Command history with frame durations.
-- TekkenDocs frame data sync/cache for real move data.
-- Automated tests for parser, input buffer, validator, character state, and training engine.
+An attempt starts with your first input. Steps light up on the route rail as they land.
+If you stop inputting for longer than the drop timing (Tight 500 ms, Normal 800 ms,
+Relaxed 1.3 s) before the target is complete, the attempt counts as a drop at the step that
+did not land, and the app shows what it expected next to what you pressed.
 
-Still in progress:
+Attempts, clears, best streaks and drops per step are stored in localStorage per combo.
 
-- EWGF/PEWGF as structured techniques.
-- Just-frame validation.
-- Detailed stance/cancel timing windows.
-- Difficulty as assistance profiles.
-- Larger content migration.
-- Full replacement of the legacy rhythm mode.
+## Content
+
+- `src/data/training-exercises.ts`: hand-authored routes with explicit stance state
+  (shown as "Stance-checked").
+- `src/data/characterCombos.json`: community routes. `src/domain/content/notation-converter.ts`
+  turns their notation into validated steps (shown as "Community route"). Stance names and
+  wall or tornado markers are kept as notes; only buttons and directions are checked.
+- `src/data/catalog.ts` merges both.
 
 ## Run Locally
 
@@ -70,7 +67,7 @@ Fetches real Tekken 8 frame data from TekkenDocs and writes local cache files un
 src/data/frame-data/t8/
 ```
 
-Use this to sync every character present in the legacy combo JSON:
+Use this to sync every character present in the community combo JSON:
 
 ```bash
 npm run frame-data:sync -- --all
@@ -80,7 +77,7 @@ npm run frame-data:sync -- --all
 npm run combos:enrich-frame-data
 ```
 
-Legacy utility for enriching the old rhythm combo database with TekkenDocs matches.
+Utility that enriches the community combo database with TekkenDocs matches.
 
 ## Controls
 
@@ -203,22 +200,6 @@ Sources:
 - https://tekkendocs.com/
 - https://github.com/pbruvoll/tekkendocs
 
-## Content
-
-The new interactive content currently includes Steve pilot exercises in:
-
-```text
-src/data/training-exercises.ts
-```
-
-The legacy rhythm combo data still lives in:
-
-```text
-src/data/characterCombos.json
-```
-
-The two systems coexist during migration.
-
 ## Testing
 
 The current tests cover:
@@ -243,6 +224,6 @@ npm test
 
 Do not mix physical input state with character state. Stance, posture, Heat, Rage, and similar concepts belong in `ExecutionContext`, not `InputState`.
 
-Do not use frame data startup values as rhythm timing. Execution windows should be configured explicitly when reliable data exists.
+Do not use frame data startup values as input timing. Execution windows should be configured explicitly when reliable data exists.
 
 Prefer adding new exercises through `TrainingExercise` instead of hardcoding combos inside Vue components.

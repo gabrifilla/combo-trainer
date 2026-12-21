@@ -64,6 +64,10 @@ const steveSteps: ComboStep[] = [
     stanceBefore: 'LNH',
     stanceAfter: 'STANDING',
     preconditions: { stance: 'LNH' },
+    transition: {
+      trigger: { type: 'move', moveId: 'steve-lnh-2' },
+      to: { stance: null, posture: 'standing' },
+    },
     tags: ['Tornado', 'Stance'],
   }),
   step({
@@ -203,6 +207,7 @@ export const trainingExercises: TrainingExercise[] = [
     id: 'steve-ch-b1-bnb-interactive',
     characterId: 'steve',
     kind: 'combo',
+    origin: 'curated',
     title: 'CH b+1 B&B',
     difficulty: 'intermediate',
     tags: ['B&B', 'Counter Hit', 'Stance', 'Tornado'],
@@ -220,7 +225,8 @@ export const trainingExercises: TrainingExercise[] = [
     id: 'steve-stance-state-pilot',
     characterId: 'steve',
     kind: 'lesson',
-    title: 'Steve Stance State Pilot',
+    origin: 'curated',
+    title: 'Stance transitions: Lionheart, Flicker, Albatross',
     difficulty: 'beginner',
     tags: ['Stance', 'Lionheart', 'Flicker', 'Albatross'],
     description: 'Pilot lesson for validating semantic character state separately from physical input.',

@@ -61,8 +61,15 @@ function formatReceivedState(state?: InputState) {
   return parts.length > 0 ? parts.join('+') : 'N';
 }
 
+/** The most telling input after startIndex: the last one that pressed something, else the last state. */
 function nearestState(states: InputState[], startIndex: number) {
-  return states.slice(startIndex).at(-1) ?? states.at(-1);
+  const candidates = states.slice(startIndex).reverse();
+  return (
+    candidates.find((state) => state.buttons.length > 0) ??
+    candidates.find((state) => state.direction !== 'N') ??
+    candidates[0] ??
+    states.at(-1)
+  );
 }
 
 function createMismatchDiagnostic(step: InputStep, state?: InputState): InputDiagnostic {

@@ -14,6 +14,8 @@ export interface InteractiveInputOptions {
 export function useInteractiveInputEngine(options: InteractiveInputOptions = {}) {
   const inputSettings = useInputSettingsStore();
   const states = ref<InputState[]>([]);
+  // History survives attempt resets so the player can see what they pressed after a drop.
+  const historyStates = ref<InputState[]>([]);
   const currentState = ref<InputState>({
     timestamp: 0,
     direction: 'N',
@@ -46,12 +48,13 @@ export function useInteractiveInputEngine(options: InteractiveInputOptions = {})
       onState: (state) => {
         currentState.value = state;
         states.value = [...states.value, state];
+        historyStates.value = [...historyStates.value.slice(-199), state];
         options.onInput?.();
       },
     },
   );
 
-  const commandHistory = computed(() => buildCommandHistory(states.value).slice(-12).reverse());
+  const commandHistory = computed(() => buildCommandHistory(historyStates.value).slice(-12).reverse());
 
   function clear() {
     engine.buffer.clear();

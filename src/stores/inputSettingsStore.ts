@@ -5,6 +5,36 @@ import type { InputBindings, LogicalInput, PlayerSide } from '@/types/combo';
 const storageKey = 'combo-trainer-input-bindings';
 const sideStorageKey = 'combo-trainer-player-side';
 const layoutStorageKey = 'combo-trainer-control-display-layout';
+const practiceStorageKey = 'combo-trainer-practice-preferences';
+
+export const segmentRepOptions = [1, 3, 5] as const;
+export const dropDelayOptions = [
+  { label: 'Tight', ms: 500 },
+  { label: 'Normal', ms: 800 },
+  { label: 'Relaxed', ms: 1300 },
+] as const;
+
+export interface PracticePreferences {
+  segmentReps: number;
+  dropDelayMs: number;
+}
+
+function defaultPracticePreferences(): PracticePreferences {
+  return { segmentReps: 3, dropDelayMs: 800 };
+}
+
+function loadPracticePreferences(): PracticePreferences {
+  const defaults = defaultPracticePreferences();
+  try {
+    const saved = JSON.parse(localStorage.getItem(practiceStorageKey) ?? '{}') as Partial<PracticePreferences>;
+    return {
+      segmentReps: segmentRepOptions.includes(saved.segmentReps as 1 | 3 | 5) ? (saved.segmentReps as number) : defaults.segmentReps,
+      dropDelayMs: dropDelayOptions.some((option) => option.ms === saved.dropDelayMs) ? (saved.dropDelayMs as number) : defaults.dropDelayMs,
+    };
+  } catch {
+    return defaults;
+  }
+}
 export const inputCommands: LogicalInput[] = ['up', 'down', 'back', 'forward', '1', '2', '3', '4'];
 export const controlDisplayLayouts: ControlDisplayLayout[] = ['tekken', 'xbox', 'playstation', 'arcade', 'keyboard'];
 
@@ -103,8 +133,17 @@ export const useInputSettingsStore = defineStore('inputSettings', {
     bindings: loadBindings(),
     playerSide: loadPlayerSide(),
     controlDisplayLayout: loadControlDisplayLayout(),
+    practice: loadPracticePreferences(),
   }),
   actions: {
+    setPracticePreferences(preferences: Partial<PracticePreferences>) {
+      this.practice = { ...this.practice, ...preferences };
+      localStorage.setItem(practiceStorageKey, JSON.stringify(this.practice));
+    },
+    /** True when a keyboard code is bound to a game input, so app shortcuts must not use it. */
+    isKeyBound(code: string) {
+      return Object.values(this.bindings.keyboard).includes(code);
+    },
     setPlayerSide(side: PlayerSide) {
       this.playerSide = side;
       savePlayerSide(side);

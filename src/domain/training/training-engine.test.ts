@@ -85,3 +85,79 @@ describe('TrainingEngine', () => {
     assert.equal(evaluation.snapshot.report?.items.length, 2);
   });
 });
+
+const bOne = [state(0, 'b'), state(1, 'b', ['1'])];
+const bOneDfTwo = [...bOne, state(2, 'N'), state(3, 'd'), state(4, 'df'), state(5, 'df', ['2'])];
+
+describe('TrainingEngine attempts', () => {
+  it('reports live progress without failing while inputs are still arriving', () => {
+    const engine = new TrainingEngine(exercise);
+    engine.setMode('challenge');
+
+    const evaluation = engine.evaluate(bOne);
+
+    assert.equal(evaluation.matched, false);
+    assert.equal(evaluation.outcome, null);
+    assert.equal(evaluation.snapshot.phase, 'inProgress');
+    assert.equal(evaluation.snapshot.progress, 1);
+    assert.equal(evaluation.snapshot.lastDrop, null);
+  });
+
+  it('records a drop at the first step that did not land', () => {
+    const engine = new TrainingEngine(exercise);
+    engine.setMode('challenge');
+    engine.evaluate(bOne);
+
+    const outcome = engine.drop();
+    const snapshot = engine.getSnapshot();
+
+    assert.equal(outcome?.result, 'drop');
+    assert.equal(outcome?.dropStepId, 'two');
+    assert.equal(snapshot.phase, 'drop');
+    assert.equal(snapshot.lastDrop?.command, 'df+2');
+    assert.equal(snapshot.streak, 0);
+  });
+
+  it('ignores drop when no attempt is in progress', () => {
+    const engine = new TrainingEngine(exercise);
+    assert.equal(engine.drop(), null);
+  });
+
+  it('builds a streak in challenge mode and resets it on a drop', () => {
+    const engine = new TrainingEngine(exercise);
+    engine.setMode('challenge');
+
+    assert.equal(engine.evaluate(bOneDfTwo).outcome?.streak, 1);
+    engine.resetAttempt();
+    assert.equal(engine.evaluate(bOneDfTwo).outcome?.streak, 2);
+    engine.resetAttempt();
+    engine.evaluate(bOne);
+    engine.drop();
+
+    assert.equal(engine.getSnapshot().streak, 0);
+  });
+
+  it('requires consecutive clean reps before advancing a practice segment', () => {
+    const twoSegments: TrainingExercise = {
+      ...exercise,
+      practiceSegments: [
+        { id: 'a', title: 'A', stepIds: ['one'] },
+        { id: 'full', title: 'Full combo', stepIds: ['one', 'two'] },
+      ],
+    };
+    const engine = new TrainingEngine(twoSegments, { practice: 2 });
+    engine.setMode('practice');
+
+    const first = engine.evaluate(bOne);
+    assert.equal(first.shouldAdvance, false);
+    assert.equal(first.snapshot.streak, 1);
+
+    engine.resetAttempt();
+    const second = engine.evaluate(bOne);
+    assert.equal(second.shouldAdvance, true);
+
+    engine.next();
+    assert.equal(engine.getSnapshot().currentSegment?.id, 'full');
+    assert.equal(engine.getSnapshot().streak, 0);
+  });
+});
