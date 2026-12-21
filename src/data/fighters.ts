@@ -1,5 +1,4 @@
-import type { ComboDefinition, Fighter } from '@/types/combo';
-import comboDatabase from '@/data/combo-database';
+import type { Fighter } from '@/types/combo';
 
 export const fighters: Fighter[] = [
   { id: 'kazuya', name: 'Kazuya', archetype: 'Mishima power', accent: '#ef4444' },
@@ -45,18 +44,6 @@ export const fighters: Fighter[] = [
   { id: 'kunimitsu', name: 'Kunimitsu', archetype: 'Ninja thief', accent: '#f87171' },
 ];
 
-export const combos: ComboDefinition[] = fighters.flatMap((fighter) => {
-  return (comboDatabase[fighter.id] ?? []).map((combo) => ({
-    ...combo,
-    difficulty: combo.difficulty as ComboDefinition['difficulty'],
-    character: fighter.name,
-  }));
-});
-
-export function getCombosByCharacter(character: string) {
-  return combos.filter((combo) => combo.character === character);
-}
-
-export function getComboById(comboId: string) {
-  return combos.find((combo) => combo.id === comboId);
+export function getFighter(id: string) {
+  return fighters.find((fighter) => fighter.id === id);
 }

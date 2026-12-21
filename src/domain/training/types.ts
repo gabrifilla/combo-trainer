@@ -196,6 +196,8 @@ export interface ComboStep {
   stanceBefore?: string;
   stanceAfter?: string;
   tags?: string[];
+  /** Free-text cues from the source notation that are not validated as input (stance names, follow-ups). */
+  notes?: string[];
   timing?: InputTimingRequirement;
   frameData?: {
     hitLevel: string;
@@ -225,10 +227,17 @@ export interface PracticeSegment {
   stepIds: string[];
 }
 
+export type ExerciseOrigin = 'curated' | 'community';
+
 export interface TrainingExercise {
   id: string;
   characterId: string;
   kind: ExerciseKind;
+  /** curated: hand-authored with explicit stance state. community: converted from community notation. */
+  origin?: ExerciseOrigin;
+  source?: string;
+  notation?: string;
+  category?: string;
   title: string;
   difficulty: TrainingDifficulty;
   tags: string[];

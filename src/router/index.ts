@@ -1,17 +1,19 @@
 import { createRouter, createWebHistory } from 'vue-router';
-import HomeView from '@/views/HomeView.vue';
-import ComboSelectView from '@/views/ComboSelectView.vue';
-import InteractiveTrainingView from '@/views/InteractiveTrainingView.vue';
-import TrainingView from '@/views/TrainingView.vue';
+import FighterView from '@/views/FighterView.vue';
+import RosterView from '@/views/RosterView.vue';
+import TrainerView from '@/views/TrainerView.vue';
 
 const router = createRouter({
   history: createWebHistory(),
   routes: [
-    { path: '/', name: 'home', component: HomeView },
-    { path: '/fighters/:character', name: 'combos', component: ComboSelectView, props: true },
-    { path: '/interactive/:exerciseId', name: 'interactive-training', component: InteractiveTrainingView, props: true },
-    { path: '/train/:comboId', name: 'training', component: TrainingView, props: true },
+    { path: '/', name: 'roster', component: RosterView },
+    { path: '/fighters/:fighterId', name: 'fighter', component: FighterView, props: true },
+    { path: '/train/:exerciseId', name: 'trainer', component: TrainerView, props: true },
+    // Links from the previous version of the app.
+    { path: '/interactive/:exerciseId', redirect: (to) => ({ name: 'trainer', params: { exerciseId: String(to.params.exerciseId) } }) },
+    { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
+  scrollBehavior: () => ({ top: 0 }),
 });
 
 export default router;
